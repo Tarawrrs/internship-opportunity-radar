@@ -66,8 +66,7 @@
       "sourceName": "台大經濟系",
       "topics": [
         "其他學術活動"
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "8ff211deb201d0770c92",
@@ -136,8 +135,7 @@
       "sourceName": "台大經濟系",
       "topics": [
         "其他學術活動"
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "a95ef3a662f16badadb9",
@@ -188,8 +186,7 @@
       "sourceName": "台大經濟系",
       "topics": [
         "其他學術活動"
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "41cbb5d4a4d65dfb2b64",
@@ -257,8 +254,7 @@
       "sourceName": "台大經濟系",
       "topics": [
         "其他學術活動"
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "9e218732edaa1df60b4b",
@@ -275,8 +271,7 @@
       "sourceName": "台大經濟系",
       "topics": [
         "應用個經"
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "a3fb6970172c5cb1fcb0",
@@ -311,8 +306,7 @@
       "topics": [
         "實驗／行為經濟",
         "應用個經"
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "d799454f95563727eafd",
@@ -487,11 +481,13 @@
       "authors": [
         "Philip R. Neary"
       ],
-      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceName": "RePEc NEP · Game Theory",
       "sourceKeys": [
+        "nep-gth",
         "nep-mic"
       ],
       "topics": [
+        "賽局理論",
         "個體經濟"
       ]
     },
@@ -514,6 +510,27 @@
       ],
       "topics": [
         "實驗／行為經濟"
+      ]
+    },
+    {
+      "id": "1e7e1df9794899b0ff89",
+      "title": "Weak Atomic Continuity and Subgame Perfection",
+      "date": "2026-11-23",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2611.06620",
+      "type": "工作論文",
+      "authors": [
+        "Enxian Chen",
+        "Wei He",
+        "Yeneng Sun",
+        "Hanping Xu"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論"
       ]
     },
     {
@@ -553,6 +570,25 @@
       ],
       "topics": [
         "個體經濟"
+      ]
+    },
+    {
+      "id": "fbeb836b0015169c8580",
+      "title": "The Scale of Universalization in Multiplicative Kantian Equilibrium",
+      "date": "2026-11-23",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2610.28180",
+      "type": "工作論文",
+      "authors": [
+        "Igor Sloev",
+        "Gerasimos Lianos"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論"
       ]
     },
     {
@@ -674,6 +710,44 @@
       ]
     },
     {
+      "id": "50cf22a5310536d72ace",
+      "title": "Random Disclosure Costs: A Unified Theory of Disclosure",
+      "date": "2026-11-23",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2610.27627",
+      "type": "工作論文",
+      "authors": [
+        "Jeremy Bertomeu",
+        "Edwige Cheynel",
+        "Keri Hu"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論"
+      ]
+    },
+    {
+      "id": "dd5dfda280f392c6359a",
+      "title": "Polynomial-Time Computation of Extensive-Form Proper Equilibria in Two-Player Zero-Sum Games",
+      "date": "2026-11-23",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2611.07089",
+      "type": "工作論文",
+      "authors": [
+        "Sam Ganzfried"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論"
+      ]
+    },
+    {
       "id": "7d6f7687eecf21def484",
       "title": "Opportunity-sensitive social welfare",
       "date": "2026-11-23",
@@ -692,6 +766,24 @@
       ],
       "topics": [
         "個體經濟"
+      ]
+    },
+    {
+      "id": "8db533af3fdb789ea6fe",
+      "title": "Neural networks and games",
+      "date": "2026-11-23",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2611.05706",
+      "type": "工作論文",
+      "authors": [
+        "Philip R. Neary"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論"
       ]
     },
     {
@@ -815,6 +907,28 @@
       ]
     },
     {
+      "id": "75c5c44f0518950f99fd",
+      "title": "How Behavioral Heterogeneity Shapes Institution Formation and Cooperation: The Case of Cost-Sharing Alliances",
+      "date": "2026-11-23",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:pie:dsedps:2026/333",
+      "type": "工作論文",
+      "authors": [
+        "Andrej Angelovski",
+        "Irene Maria Buso",
+        "Daniela Di Cagno",
+        "Werner Gueth",
+        "Lorenzo Spadoni"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論"
+      ]
+    },
+    {
       "id": "7281c88965418d9a2428",
       "title": "Extending Mechanisms",
       "date": "2026-11-23",
@@ -857,6 +971,45 @@
       ]
     },
     {
+      "id": "c619e711cf1a0fdf9559",
+      "title": "Equilibria and Learning in Competitive Market Making",
+      "date": "2026-11-23",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2610.30891",
+      "type": "工作論文",
+      "authors": [
+        "Matteo Onger",
+        "Luigi Foscari"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論"
+      ]
+    },
+    {
+      "id": "31c525f574fa5659ace5",
+      "title": "Entry, Exit, and Technological Progress in Markov-Perfect Duopoly",
+      "date": "2026-11-23",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2610.28440",
+      "type": "工作論文",
+      "authors": [
+        "Jaap H. Abbring",
+        "Jeffrey R. Campbell",
+        "Nan Yang"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論"
+      ]
+    },
+    {
       "id": "7f31aacd8151f27adf99",
       "title": "Enforcing Vote-Buying: Experimental Evidence from Angola",
       "date": "2026-11-23",
@@ -874,6 +1027,25 @@
       ],
       "topics": [
         "實驗／行為經濟"
+      ]
+    },
+    {
+      "id": "c25a062e443886010e21",
+      "title": "Efficient Equilibrium Computation in Colonel Blotto Games",
+      "date": "2026-11-23",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2611.05221",
+      "type": "工作論文",
+      "authors": [
+        "Martin Bichler",
+        "Abheek Ghosh"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論"
       ]
     },
     {
@@ -914,6 +1086,48 @@
       ],
       "topics": [
         "個體經濟"
+      ]
+    },
+    {
+      "id": "ed9ca513e3928179145d",
+      "title": "Cores of $3$-distant convex games",
+      "date": "2026-11-23",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2611.07572",
+      "type": "工作論文",
+      "authors": [
+        "Keisuke Bando",
+        "Toshiyuki Hirai",
+        "Kenzo Imamura",
+        "Ryuhei Mizutani"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論"
+      ]
+    },
+    {
+      "id": "599a15961d1aaec43c82",
+      "title": "Centralized and Competitive Extraction of Distributed Renewable Resources on Networks with Nonlinear Aggregate Growth",
+      "date": "2026-11-23",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:gbl:wpaper:2026-06",
+      "type": "工作論文",
+      "authors": [
+        "Filippo De Feo",
+        "Giorgio Fabbri",
+        "Silvia Faggian",
+        "Giuseppe Freni"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論"
       ]
     },
     {
@@ -1014,6 +1228,45 @@
       ]
     },
     {
+      "id": "64575c8a503c14135ff4",
+      "title": "A Resource Allocation Tournament",
+      "date": "2026-11-23",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2610.31418",
+      "type": "工作論文",
+      "authors": [
+        "Adam Nathaniel",
+        "Refael Hassin"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論"
+      ]
+    },
+    {
+      "id": "23bae31066738518d4a6",
+      "title": "A Game-Theoretic Framework for Resource Allocation under Institutional Asymmetry",
+      "date": "2026-11-23",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2611.12534",
+      "type": "工作論文",
+      "authors": [
+        "Jorge David Casta\\~no-Yepes",
+        "Marcela Herrera",
+        "Javier Parra-Dom\\'inguez"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論"
+      ]
+    },
+    {
       "id": "72e28db2ef29ceb84eb2",
       "title": "Wirkt intensive Beratung nachhaltig? Soziale Ungleichheit im Bildungsweg 4, 5 Jahre nach dem Abitur",
       "date": "2026-11-16",
@@ -1055,7 +1308,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "9c0eaac36a571c331fc5",
@@ -1095,7 +1349,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "cba1d5e433c597ddc8e6",
@@ -1135,7 +1390,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "da0ff7363ff666221572",
@@ -1155,7 +1411,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "1a7bf2f01089d9ae8425",
@@ -1202,7 +1459,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "0c68eca51c9fe22ad57f",
@@ -1319,7 +1577,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "9ea7ca7c3d875e8feaa6",
@@ -1339,7 +1598,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "5bb3a3706600371cefcf",
@@ -1376,7 +1636,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "b5f0ad029a05df409069",
@@ -1394,7 +1655,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "1672445b26223530c5b7",
@@ -1412,7 +1674,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "b51dee9a502b73822f7a",
@@ -1451,7 +1714,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "e552f5ce3a98644bbd77",
@@ -1640,7 +1904,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "574dfa5c33051e826ebd",
@@ -1741,7 +2006,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "f23b6a522edf09a26585",
@@ -1760,7 +2026,8 @@
       "topics": [
         "賽局理論",
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "5ef77ac877efe4d3cb7a",
@@ -3191,7 +3458,8 @@
       "topics": [
         "數理經濟",
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "3fa35e0a6c51725d64b8",
@@ -3616,246 +3884,6 @@
         "應用個經"
       ],
       "stale": false
-    },
-    {
-      "id": "c86ef11cd48c8989aee2",
-      "title": "Can transparency mandates reduce the gender wage gap? Firm size discontinuity evidence",
-      "date": "2026-10-26",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:ptu:wpaper:w202610",
-      "type": "工作論文",
-      "authors": [
-        "Ana Melissa Ferreira",
-        "Pedro Brinca",
-        "João Duarte",
-        "João Pereira",
-        "Pedro Martins"
-      ],
-      "sourceName": "RePEc NEP · Labor Economics",
-      "sourceKeys": [
-        "nep-lab"
-      ],
-      "topics": [
-        "應用個經"
-      ],
-      "stale": false
-    },
-    {
-      "id": "09236c7d741b93bac594",
-      "title": "Stefana Garello, 2024, The enigma of metaphor: Philosophy, pragmatics, cognitive science. Cham, Switzerland: Springer, pp. xiii + 172.",
-      "date": "2026-10-23",
-      "dateLabel": "出版日期",
-      "url": "https://doi.org/10.1017/s0022226726101376",
-      "type": "期刊紀錄",
-      "authors": [
-        "Parsa Bamshadi"
-      ],
-      "sourceName": "Journal of Linguistics",
-      "sourceKeys": [
-        "0022-2267"
-      ],
-      "topics": [
-        "語言學"
-      ]
-    },
-    {
-      "id": "a4d2262dd53379392a4d",
-      "title": "Something borrowed, something new, something unexpectedly deverbal?: Latinate nominalisations in BCMS",
-      "date": "2026-10-21",
-      "dateLabel": "出版日期",
-      "url": "https://www.glossa-journal.org/article/id/29483/",
-      "type": "期刊紀錄",
-      "authors": [],
-      "sourceName": "Glossa · General Linguistics",
-      "sourceKeys": [
-        "glossa"
-      ],
-      "topics": [
-        "語言學"
-      ]
-    },
-    {
-      "id": "aa588cbf0f3f6f1f9020",
-      "title": "Islands satiate without change in backgroundedness",
-      "date": "2026-10-21",
-      "dateLabel": "出版日期",
-      "url": "https://www.glossa-journal.org/article/id/29677/",
-      "type": "期刊紀錄",
-      "authors": [],
-      "sourceName": "Glossa · General Linguistics",
-      "sourceKeys": [
-        "glossa"
-      ],
-      "topics": [
-        "語言學"
-      ]
-    },
-    {
-      "id": "c6835e88bdb49aebe467",
-      "title": "Assigning attributive properties without adnominal modification in Lakota",
-      "date": "2026-10-21",
-      "dateLabel": "出版日期",
-      "url": "https://www.glossa-journal.org/article/id/26297/",
-      "type": "期刊紀錄",
-      "authors": [],
-      "sourceName": "Glossa · General Linguistics",
-      "sourceKeys": [
-        "glossa"
-      ],
-      "topics": [
-        "語言學"
-      ]
-    },
-    {
-      "id": "c2bb5ce79cd04852030a",
-      "title": "Clausal nominalization in Ka(g)wahíva",
-      "date": "2026-10-15",
-      "dateLabel": "出版日期",
-      "url": "https://www.glossa-journal.org/article/id/27769/",
-      "type": "期刊紀錄",
-      "authors": [],
-      "sourceName": "Glossa · General Linguistics",
-      "sourceKeys": [
-        "glossa"
-      ],
-      "topics": [
-        "語言學"
-      ]
-    },
-    {
-      "id": "cc0771de8a3945eb8ab9",
-      "title": "One linker, many relations: unifying Mandarin de via qualia, events and crosslinguistic insights",
-      "date": "2026-10-08",
-      "dateLabel": "出版日期",
-      "url": "https://doi.org/10.1017/s002222672610139x",
-      "type": "期刊紀錄",
-      "authors": [
-        "Jo-Wang Lin"
-      ],
-      "sourceName": "Journal of Linguistics",
-      "sourceKeys": [
-        "0022-2267"
-      ],
-      "topics": [
-        "語言學"
-      ]
-    },
-    {
-      "id": "624e760eba9195c94dbe",
-      "title": "Who Profits from Amateurism? Rent Sharing in Modern College Sports",
-      "date": "2026-10-01",
-      "dateLabel": "出版日期",
-      "url": "https://doi.org/10.1257/app.20220595",
-      "type": "期刊紀錄",
-      "authors": [
-        "Craig Garthwaite",
-        "Nicole Holz",
-        "Jordan Keener",
-        "Matthew Notowidigdo"
-      ],
-      "sourceName": "AEJ · Applied Economics",
-      "sourceKeys": [
-        "1945-7782"
-      ],
-      "topics": [
-        "應用個經"
-      ]
-    },
-    {
-      "id": "331a3b77a0c7743fe3e9",
-      "title": "Who Gets a Family? The Consequences of Family and Congregate Care Allocation for Child Outcomes",
-      "date": "2026-10-01",
-      "dateLabel": "出版日期",
-      "url": "https://doi.org/10.1257/app.20210798",
-      "type": "期刊紀錄",
-      "authors": [
-        "Cameron Taylor"
-      ],
-      "sourceName": "AEJ · Applied Economics",
-      "sourceKeys": [
-        "1945-7782"
-      ],
-      "topics": [
-        "應用個經"
-      ]
-    },
-    {
-      "id": "6aa75e3c4733a57c8f88",
-      "title": "Value allocation in two-sided markets",
-      "date": "2026-10-01",
-      "dateLabel": "出版月份",
-      "url": "https://doi.org/10.1016/j.jmateco.2026.103292",
-      "type": "期刊紀錄",
-      "authors": [
-        "Wonki Jo Cho",
-        "Juan D. Moreno-Ternero"
-      ],
-      "sourceName": "Journal of Mathematical Economics",
-      "sourceKeys": [
-        "0304-4068"
-      ],
-      "topics": [
-        "數理經濟",
-        "個體經濟"
-      ]
-    },
-    {
-      "id": "8f9afe9ffd7567dca31b",
-      "title": "University as a Melting Pot: Long-Term Effects of Internationalization",
-      "date": "2026-10-01",
-      "dateLabel": "出版日期",
-      "url": "https://doi.org/10.1257/app.20250329",
-      "type": "期刊紀錄",
-      "authors": [
-        "Stanislav Avdeev"
-      ],
-      "sourceName": "AEJ · Applied Economics",
-      "sourceKeys": [
-        "1945-7782"
-      ],
-      "topics": [
-        "應用個經"
-      ]
-    },
-    {
-      "id": "b8fcebc2bd4acac47300",
-      "title": "The strong core of housing markets with partial order preferences",
-      "date": "2026-10-01",
-      "dateLabel": "出版月份",
-      "url": "https://doi.org/10.1016/j.jmateco.2026.103288",
-      "type": "期刊紀錄",
-      "authors": [
-        "Ildikó Schlotter",
-        "Mirabel Mendoza-Cadena"
-      ],
-      "sourceName": "Journal of Mathematical Economics",
-      "sourceKeys": [
-        "0304-4068"
-      ],
-      "topics": [
-        "數理經濟",
-        "個體經濟"
-      ]
-    },
-    {
-      "id": "3adc70f55a36942aba21",
-      "title": "Restrictions and agent selection",
-      "date": "2026-10-01",
-      "dateLabel": "出版月份",
-      "url": "https://doi.org/10.1016/j.jmateco.2026.103297",
-      "type": "期刊紀錄",
-      "authors": [
-        "Dongsoo Shin",
-        "Sungho Yun"
-      ],
-      "sourceName": "Journal of Mathematical Economics",
-      "sourceKeys": [
-        "0304-4068"
-      ],
-      "topics": [
-        "數理經濟",
-        "個體經濟"
-      ]
     }
   ],
   "sources": [
@@ -3864,24 +3892,20 @@
       "source": "台大經濟系",
       "url": "https://econ.ntu.edu.tw/",
       "group": "events",
-      "examined": 0,
-      "matches": 0,
-      "issues": [
-        "ValueError"
-      ],
-      "status": "error"
+      "examined": 674,
+      "matches": 6,
+      "issues": [],
+      "status": "ok"
     },
     {
       "sourceKey": "ntu-creta",
       "source": "台大 CRETA",
       "url": "https://www.creta.org.tw/",
       "group": "events",
-      "examined": 0,
+      "examined": 25,
       "matches": 0,
-      "issues": [
-        "ValueError"
-      ],
-      "status": "error"
+      "issues": [],
+      "status": "ok"
     },
     {
       "sourceKey": "ntu-gil",
@@ -3950,7 +3974,7 @@
       "source": "RePEc NEP · Game Theory",
       "url": "https://nep.repec.org/nep-gth",
       "group": "papers",
-      "examined": 25,
+      "examined": 21,
       "matches": 14,
       "issues": [],
       "status": "ok"
@@ -3981,7 +4005,7 @@
       "url": "https://www.sciencedirect.com/journal/journal-of-mathematical-economics",
       "group": "papers",
       "examined": 12,
-      "matches": 12,
+      "matches": 11,
       "issues": [],
       "status": "ok"
     },
@@ -4034,6 +4058,6 @@
     "應用個經",
     "語言學"
   ],
-  "last_scan_attempt": "2026-11-28T08:10:16.659258Z",
-  "run_id": "46124422214"
+  "last_scan_attempt": "2026-11-28T16:42:01.620511Z",
+  "run_id": "46166386614"
 }
