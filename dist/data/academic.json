@@ -49,7 +49,8 @@
       "sourceName": "中研院語言所",
       "topics": [
         "語言學"
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "5b963777dacdf5655f81",
@@ -171,7 +172,8 @@
       "sourceName": "中研院語言所",
       "topics": [
         "語言學"
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "2d6cb6dd55e97f9caaea",
@@ -223,7 +225,8 @@
       "sourceName": "中研院語言所",
       "topics": [
         "語言學"
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "240a661b22480b654086",
@@ -329,7 +332,8 @@
       "sourceName": "中研院語言所",
       "topics": [
         "語言學"
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "bf077a131546b9f83ea5",
@@ -346,7 +350,8 @@
       "sourceName": "中研院語言所",
       "topics": [
         "語言學"
-      ]
+      ],
+      "stale": true
     }
   ],
   "papers": [
@@ -3944,10 +3949,12 @@
       "source": "中研院語言所",
       "url": "https://www.ling.sinica.edu.tw/main/zh-tw",
       "group": "events",
-      "examined": 5,
-      "matches": 5,
-      "issues": [],
-      "status": "ok"
+      "examined": 0,
+      "matches": 0,
+      "issues": [
+        "URLError"
+      ],
+      "status": "error"
     },
     {
       "sourceKey": "sinica-calendar",
@@ -4068,6 +4075,6 @@
     "應用個經",
     "語言學"
   ],
-  "last_scan_attempt": "2026-11-29T07:46:39.498038Z",
-  "run_id": "46239408870"
+  "last_scan_attempt": "2026-11-29T16:42:01.082528Z",
+  "run_id": "46285329569"
 }

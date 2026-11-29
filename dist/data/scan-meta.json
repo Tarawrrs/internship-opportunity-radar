@@ -1,11 +1,11 @@
 {
-  "last_scan_attempt": "2026-11-29T07:46:22.757903Z",
-  "last_successful_scan": "2026-11-29T07:46:22.757903Z",
+  "last_scan_attempt": "2026-11-29T16:41:38.868306Z",
+  "last_successful_scan": "2026-11-29T16:41:38.868306Z",
   "interval_days": 1,
   "scan_status": "partial",
-  "job_count": 43,
-  "review_count": 37,
-  "archive_count": 42,
+  "job_count": 35,
+  "review_count": 35,
+  "archive_count": 52,
   "records_examined": 4527,
   "new_count": 0,
   "new_ids": [],
@@ -25,7 +25,7 @@
       "sourceKey": "taiwanjobs:taipei",
       "url": "https://data.gov.tw/dataset/44062",
       "status": "ok",
-      "examined": 2528,
+      "examined": 2534,
       "matches": 2,
       "issues": [],
       "active": 2,
@@ -36,10 +36,10 @@
       "sourceKey": "line:taiwan",
       "url": "https://careers.linecorp.com/jobs?ca=All&cp=LINE+Taiwan",
       "status": "ok",
-      "examined": 57,
-      "matches": 10,
+      "examined": 49,
+      "matches": 2,
       "issues": [],
-      "active": 10,
+      "active": 2,
       "review": 0
     },
     {
@@ -86,7 +86,7 @@
       "matches": 0,
       "issues": [],
       "active": 0,
-      "review": 2
+      "review": 1
     },
     {
       "source": "台大職涯中心｜實習公告",
@@ -214,7 +214,7 @@
       "matches": 21,
       "issues": [],
       "active": 0,
-      "review": 22
+      "review": 21
     },
     {
       "source": "Appier",
@@ -254,7 +254,7 @@
       "sourceKey": "greenhouse:agoda",
       "url": "https://job-boards.greenhouse.io/agoda",
       "status": "ok",
-      "examined": 328,
+      "examined": 329,
       "matches": 0,
       "issues": [],
       "active": 0,
@@ -287,7 +287,7 @@
       "sourceKey": "lever:shopback-2",
       "url": "https://jobs.lever.co/shopback-2",
       "status": "ok",
-      "examined": 61,
+      "examined": 62,
       "matches": 1,
       "issues": [],
       "active": 1,
@@ -318,6 +318,18 @@
   ],
   "winter_year": 2027,
   "history": [
+    {
+      "id": "46285329569",
+      "event": "repository_dispatch",
+      "finished": "2026-11-29T16:41:38.868306Z",
+      "scan_date": "2026-11-30",
+      "examined": 4527,
+      "new": 0,
+      "status": "partial",
+      "timer_run_id": "46166386296",
+      "academic_status": "partial",
+      "academic_examined": 248
+    },
     {
       "id": "46239408870",
       "event": "schedule",
@@ -443,40 +455,30 @@
       "status": "partial",
       "academic_status": "ok",
       "academic_examined": 958
-    },
-    {
-      "id": "45218972958",
-      "event": "repository_dispatch",
-      "finished": "2026-11-23T16:40:20.435797Z",
-      "scan_date": "2026-11-24",
-      "examined": 4536,
-      "new": 1,
-      "status": "partial",
-      "timer_run_id": "45045043733",
-      "academic_status": "ok",
-      "academic_examined": 964
     }
   ],
   "run": {
-    "id": "46239408870",
-    "event": "schedule",
-    "finished": "2026-11-29T07:46:22.757903Z",
-    "scan_date": "2026-11-29",
+    "id": "46285329569",
+    "event": "repository_dispatch",
+    "finished": "2026-11-29T16:41:38.868306Z",
+    "scan_date": "2026-11-30",
     "examined": 4527,
     "new": 0,
     "status": "partial",
+    "timer_run_id": "46166386296",
     "academic_status": "partial",
-    "academic_examined": 253
+    "academic_examined": 248
   },
   "last_schedule": {
-    "id": "46239408870",
-    "event": "schedule",
-    "finished": "2026-11-29T07:46:22.757903Z",
-    "scan_date": "2026-11-29",
+    "id": "46285329569",
+    "event": "repository_dispatch",
+    "finished": "2026-11-29T16:41:38.868306Z",
+    "scan_date": "2026-11-30",
     "examined": 4527,
     "new": 0,
     "status": "partial",
+    "timer_run_id": "46166386296",
     "academic_status": "partial",
-    "academic_examined": 253
+    "academic_examined": 248
   }
 }
