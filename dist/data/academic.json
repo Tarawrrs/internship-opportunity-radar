@@ -49,8 +49,7 @@
       "sourceName": "中研院語言所",
       "topics": [
         "語言學"
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "5b963777dacdf5655f81",
@@ -67,8 +66,7 @@
       "sourceName": "台大經濟系",
       "topics": [
         "其他學術活動"
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "8ff211deb201d0770c92",
@@ -137,8 +135,7 @@
       "sourceName": "台大經濟系",
       "topics": [
         "其他學術活動"
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "a95ef3a662f16badadb9",
@@ -172,8 +169,7 @@
       "sourceName": "中研院語言所",
       "topics": [
         "語言學"
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "2d6cb6dd55e97f9caaea",
@@ -190,8 +186,7 @@
       "sourceName": "台大經濟系",
       "topics": [
         "其他學術活動"
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "41cbb5d4a4d65dfb2b64",
@@ -225,8 +220,7 @@
       "sourceName": "中研院語言所",
       "topics": [
         "語言學"
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "240a661b22480b654086",
@@ -260,8 +254,7 @@
       "sourceName": "台大經濟系",
       "topics": [
         "其他學術活動"
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "9e218732edaa1df60b4b",
@@ -278,8 +271,7 @@
       "sourceName": "台大經濟系",
       "topics": [
         "應用個經"
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "a3fb6970172c5cb1fcb0",
@@ -314,8 +306,7 @@
       "topics": [
         "實驗／行為經濟",
         "應用個經"
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "d799454f95563727eafd",
@@ -332,8 +323,7 @@
       "sourceName": "中研院語言所",
       "topics": [
         "語言學"
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "bf077a131546b9f83ea5",
@@ -350,11 +340,292 @@
       "sourceName": "中研院語言所",
       "topics": [
         "語言學"
-      ],
-      "stale": true
+      ]
     }
   ],
   "papers": [
+    {
+      "id": "1d8b499660c40e58c631",
+      "title": "Who Observes Whom: Network Rationalizability and Its Complexity",
+      "date": "2026-11-30",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2611.20110",
+      "type": "工作論文",
+      "authors": [
+        "Mojtaba Fayaz-Bakhsh",
+        "MohammadAmin Fazli"
+      ],
+      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceKeys": [
+        "nep-mic"
+      ],
+      "topics": [
+        "個體經濟"
+      ]
+    },
+    {
+      "id": "5d20cc65561b0b860bfc",
+      "title": "When Is Mediated Communication Possible?",
+      "date": "2026-11-30",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2611.10300",
+      "type": "工作論文",
+      "authors": [
+        "Yifan Dai",
+        "Anna Merotto"
+      ],
+      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceKeys": [
+        "nep-mic"
+      ],
+      "topics": [
+        "個體經濟"
+      ]
+    },
+    {
+      "id": "30d3b4d1df13c3528036",
+      "title": "Opportunity-Sensitive Social Welfare",
+      "date": "2026-11-30",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:hka:wpaper:2026-014",
+      "type": "工作論文",
+      "authors": [
+        "Tim Wienand",
+        "Brice Magdalou",
+        "Richard Nock",
+        "Paul Hufe"
+      ],
+      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceKeys": [
+        "nep-mic"
+      ],
+      "topics": [
+        "個體經濟"
+      ]
+    },
+    {
+      "id": "21e996fc98ca1e68f848",
+      "title": "Nonzero-Sum Stochastic Exit Games with Singular Belief Dynamics",
+      "date": "2026-11-30",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2611.13841",
+      "type": "工作論文",
+      "authors": [
+        "Yukun Cao",
+        "Jan Palczewski"
+      ],
+      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceKeys": [
+        "nep-mic"
+      ],
+      "topics": [
+        "個體經濟"
+      ]
+    },
+    {
+      "id": "bd35ff3fea27de62e80d",
+      "title": "Moral Consumers and the Environment",
+      "date": "2026-11-30",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2611.09515",
+      "type": "工作論文",
+      "authors": [
+        "Mogens Fosgerau",
+        "J\\\"orgen Weibull"
+      ],
+      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceKeys": [
+        "nep-mic"
+      ],
+      "topics": [
+        "個體經濟"
+      ]
+    },
+    {
+      "id": "dfd6e730e2658b80c82a",
+      "title": "Lyk , skyn and blyk : evidential, epistemic and mirative meaning in Afrikaans",
+      "date": "2026-11-30",
+      "dateLabel": "出版日期",
+      "url": "https://doi.org/10.1017/s0022226726101406",
+      "type": "期刊紀錄",
+      "authors": [
+        "Adri Breed",
+        "Yolande Botha"
+      ],
+      "sourceName": "Journal of Linguistics",
+      "sourceKeys": [
+        "0022-2267"
+      ],
+      "topics": [
+        "語言學"
+      ]
+    },
+    {
+      "id": "b2199d6fb8b605bdc5ab",
+      "title": "Inequality-Aware Regulation",
+      "date": "2026-11-30",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2611.12301",
+      "type": "工作論文",
+      "authors": [
+        "Mikael M\\\"akimattila"
+      ],
+      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceKeys": [
+        "nep-mic"
+      ],
+      "topics": [
+        "個體經濟"
+      ]
+    },
+    {
+      "id": "901b98c7ca94e5cc680a",
+      "title": "Individual incentives and uniform gains under symmetric constraints",
+      "date": "2026-11-30",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2611.12151",
+      "type": "工作論文",
+      "authors": [
+        "Siwei Chen"
+      ],
+      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceKeys": [
+        "nep-mic"
+      ],
+      "topics": [
+        "個體經濟"
+      ]
+    },
+    {
+      "id": "3d8406f3de2952b02641",
+      "title": "Herding with Multiple States: When the Prior Matters",
+      "date": "2026-11-30",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2611.13632",
+      "type": "工作論文",
+      "authors": [
+        "Xiaoyu Chen"
+      ],
+      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceKeys": [
+        "nep-mic"
+      ],
+      "topics": [
+        "個體經濟"
+      ]
+    },
+    {
+      "id": "301ebc7a28d1d027235f",
+      "title": "Finding Win-Win Policy in Platform-Price Regulation under Network Externalities, with an Application to Media Advertisement",
+      "date": "2026-11-30",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:osk:wpaper:2505r",
+      "type": "工作論文",
+      "authors": [
+        "Yukihiro Nishimura"
+      ],
+      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceKeys": [
+        "nep-mic"
+      ],
+      "topics": [
+        "個體經濟"
+      ]
+    },
+    {
+      "id": "640de75b342bd83df93a",
+      "title": "Feedback Design in the Shadow of Strategic Communication",
+      "date": "2026-11-30",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2611.13450",
+      "type": "工作論文",
+      "authors": [
+        "Daiki Kishishita",
+        "Tomoki Tsujita"
+      ],
+      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceKeys": [
+        "nep-mic"
+      ],
+      "topics": [
+        "個體經濟"
+      ]
+    },
+    {
+      "id": "c95015b8da400f19671e",
+      "title": "Fair Combinatorial Auctions",
+      "date": "2026-11-30",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2611.11143",
+      "type": "工作論文",
+      "authors": [
+        "Karan Maniyar"
+      ],
+      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceKeys": [
+        "nep-mic"
+      ],
+      "topics": [
+        "個體經濟",
+        "賽局理論"
+      ]
+    },
+    {
+      "id": "5469539dc1d52b83f279",
+      "title": "Disenfranchisement in Spatial Voting Games",
+      "date": "2026-11-30",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2611.18468",
+      "type": "工作論文",
+      "authors": [
+        "Vincent Lageschulte",
+        "Joel Nishimura"
+      ],
+      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceKeys": [
+        "nep-mic"
+      ],
+      "topics": [
+        "個體經濟"
+      ]
+    },
+    {
+      "id": "f4700a3745f29293bed7",
+      "title": "Designing Information in a Forest: Algorithmic Aspects",
+      "date": "2026-11-30",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2611.16327",
+      "type": "工作論文",
+      "authors": [
+        "Konstantin Zabarnyi"
+      ],
+      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceKeys": [
+        "nep-mic"
+      ],
+      "topics": [
+        "個體經濟"
+      ]
+    },
+    {
+      "id": "13be282e0cad8d0ff456",
+      "title": "Decomposing the Cost of Complexity Under Risk",
+      "date": "2026-11-30",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2611.09381",
+      "type": "工作論文",
+      "authors": [
+        "Xiaoge Dong",
+        "Lasse Mononen"
+      ],
+      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceKeys": [
+        "nep-mic"
+      ],
+      "topics": [
+        "個體經濟"
+      ]
+    },
     {
       "id": "97690d538d73714e4a3d",
       "title": "Making inferences: What do participants take away from being in linguistics experiments?",
@@ -494,12 +765,10 @@
       ],
       "sourceName": "RePEc NEP · Game Theory",
       "sourceKeys": [
-        "nep-gth",
-        "nep-mic"
+        "nep-gth"
       ],
       "topics": [
-        "賽局理論",
-        "個體經濟"
+        "賽局理論"
       ]
     },
     {
@@ -563,7 +832,8 @@
       ],
       "topics": [
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "0c0af39c5c4ce895df94",
@@ -581,7 +851,8 @@
       ],
       "topics": [
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "fbeb836b0015169c8580",
@@ -619,7 +890,8 @@
       ],
       "topics": [
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "48e48d70e8d97ed0fc22",
@@ -639,7 +911,8 @@
       ],
       "topics": [
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "6decc60dd1afe1d04f57",
@@ -657,7 +930,8 @@
       ],
       "topics": [
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "062fe2cc4ec9e3d3e763",
@@ -676,7 +950,8 @@
       ],
       "topics": [
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "741012fdfaf02ab3bd98",
@@ -718,7 +993,8 @@
       ],
       "topics": [
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "50cf22a5310536d72ace",
@@ -777,7 +1053,8 @@
       ],
       "topics": [
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "8db533af3fdb789ea6fe",
@@ -897,7 +1174,8 @@
       ],
       "topics": [
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "745d498513af01e42824",
@@ -956,7 +1234,8 @@
       ],
       "topics": [
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "e0c4b1673062a0cf23fc",
@@ -1097,7 +1376,8 @@
       ],
       "topics": [
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "ed9ca513e3928179145d",
@@ -1177,7 +1457,8 @@
       "topics": [
         "個體經濟",
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "a6e407839d4ed1f74ead",
@@ -1216,7 +1497,8 @@
       ],
       "topics": [
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "52cd873eba1a6dd39e6c",
@@ -3587,314 +3869,6 @@
       "topics": [
         "語言學"
       ]
-    },
-    {
-      "id": "709a530c03a8d7308d42",
-      "title": "(Everyone) Everywhere All at Once: A relational account of quantified impersonal -where in English",
-      "date": "2026-10-29",
-      "dateLabel": "出版日期",
-      "url": "https://www.glossa-journal.org/article/id/29715/",
-      "type": "期刊紀錄",
-      "authors": [],
-      "sourceName": "Glossa · General Linguistics",
-      "sourceKeys": [
-        "glossa"
-      ],
-      "topics": [
-        "語言學"
-      ]
-    },
-    {
-      "id": "3fdcb2989a33bd028423",
-      "title": "Understanding Migration Responses to Local Shocks",
-      "date": "2026-10-26",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:nbr:nberwo:35921",
-      "type": "工作論文",
-      "authors": [
-        "Kirill Borusyak",
-        "Rafael Dix-Carneiro",
-        "Brian K. Kovak"
-      ],
-      "sourceName": "RePEc NEP · Labor Economics",
-      "sourceKeys": [
-        "nep-lab"
-      ],
-      "topics": [
-        "應用個經"
-      ],
-      "stale": false
-    },
-    {
-      "id": "af3560ab94b326b4720f",
-      "title": "The Long-Run Effects of Parental Homeownership and Housing Quality on Later Life Outcomes",
-      "date": "2026-10-26",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:cen:wpaper:26-54",
-      "type": "工作論文",
-      "authors": [
-        "Garret Christensen",
-        "John Voorheis"
-      ],
-      "sourceName": "RePEc NEP · Labor Economics",
-      "sourceKeys": [
-        "nep-lab"
-      ],
-      "topics": [
-        "應用個經"
-      ],
-      "stale": false
-    },
-    {
-      "id": "506e2babbe6ec9c69bff",
-      "title": "The Intergenerational Cost of Parental Illness: Childrens' School Engagement in Chile",
-      "date": "2026-10-26",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:idb:brikps:14777",
-      "type": "工作論文",
-      "authors": [
-        "Brito Rebolledo, Emilia Javiera",
-        "Contreras, Dante",
-        "Libuy, Nicolás"
-      ],
-      "sourceName": "RePEc NEP · Labor Economics",
-      "sourceKeys": [
-        "nep-lab"
-      ],
-      "topics": [
-        "應用個經"
-      ],
-      "stale": false
-    },
-    {
-      "id": "fe2353685b32ba4ec50c",
-      "title": "The Impacts of Unauthorized Immigration on U.S. Labor and Housing Markets: New Evidence from Administrative Microdata",
-      "date": "2026-10-26",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:fip:fedfwp:103940",
-      "type": "工作論文",
-      "authors": [
-        "Daniel J. Wilson",
-        "Xiaoqing Zhou"
-      ],
-      "sourceName": "RePEc NEP · Labor Economics",
-      "sourceKeys": [
-        "nep-lab"
-      ],
-      "topics": [
-        "應用個經"
-      ],
-      "stale": false
-    },
-    {
-      "id": "7e0e1a64fc27261f4dcd",
-      "title": "The Effects of a Shorter Workweek on Employment, Output, and Productivity",
-      "date": "2026-10-26",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:nbr:nberwo:35917",
-      "type": "工作論文",
-      "authors": [
-        "Pauline Carry",
-        "Claire Montialoux",
-        "Elio Nimier-David",
-        "Alexandra Roulet",
-        "Nina Roussille"
-      ],
-      "sourceName": "RePEc NEP · Labor Economics",
-      "sourceKeys": [
-        "nep-lab"
-      ],
-      "topics": [
-        "應用個經"
-      ],
-      "stale": false
-    },
-    {
-      "id": "c17602b7c29565d773c9",
-      "title": "Like a Good Neighbor: Childhood Neighbors Influence Occupation Choice",
-      "date": "2026-10-26",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:ces:ceswps:_13051",
-      "type": "工作論文",
-      "authors": [
-        "Michael Andrews",
-        "Ryan Hill",
-        "Joseph Price",
-        "Riley Wilson"
-      ],
-      "sourceName": "RePEc NEP · Labor Economics",
-      "sourceKeys": [
-        "nep-lab"
-      ],
-      "topics": [
-        "應用個經"
-      ],
-      "stale": false
-    },
-    {
-      "id": "c8ac8f7eff0785f65173",
-      "title": "Labor-market drivers of intergenerational earnings persistence",
-      "date": "2026-10-26",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:hhs:ifauwp:2026_021",
-      "type": "工作論文",
-      "authors": [
-        "Forsberg, Erika",
-        "Nybom, Martin",
-        "Stuhler, Jan"
-      ],
-      "sourceName": "RePEc NEP · Labor Economics",
-      "sourceKeys": [
-        "nep-lab"
-      ],
-      "topics": [
-        "應用個經"
-      ],
-      "stale": false
-    },
-    {
-      "id": "364fb0820a747623c97f",
-      "title": "Labor Market Dynamics and Teacher Spatial Sorting",
-      "date": "2026-10-26",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:ces:ceswps:_13063",
-      "type": "工作論文",
-      "authors": [
-        "Tim Ederer"
-      ],
-      "sourceName": "RePEc NEP · Labor Economics",
-      "sourceKeys": [
-        "nep-lab"
-      ],
-      "topics": [
-        "應用個經"
-      ],
-      "stale": false
-    },
-    {
-      "id": "f457c25377bc847e5013",
-      "title": "Job Characteristics That Matter for Women : Evidence from a Large-Scale Experiment in Pakistan",
-      "date": "2026-10-26",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:wbk:wbrwps:11484",
-      "type": "工作論文",
-      "authors": [
-        "Matsuda, Norihiko",
-        "Fasih, Tazeen",
-        "Nomura, Shinsaku",
-        "Tas, Emcet Oktay"
-      ],
-      "sourceName": "RePEc NEP · Labor Economics",
-      "sourceKeys": [
-        "nep-lab"
-      ],
-      "topics": [
-        "應用個經"
-      ],
-      "stale": false
-    },
-    {
-      "id": "24a6d5a4cb938fae80fb",
-      "title": "Heritability and Social Interaction in Labor Market Outcomes: Evidence From the Population of Twins in the United States",
-      "date": "2026-10-26",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:cen:wpaper:26-57",
-      "type": "工作論文",
-      "authors": [
-        "David Card",
-        "Jesse Rothstein",
-        "Moises Yi"
-      ],
-      "sourceName": "RePEc NEP · Labor Economics",
-      "sourceKeys": [
-        "nep-lab"
-      ],
-      "topics": [
-        "應用個經"
-      ],
-      "stale": false
-    },
-    {
-      "id": "5697ed48f875016c3d3c",
-      "title": "Graduating Into Disruption: Labor Market Outcomes for AI-Exposed College Majors",
-      "date": "2026-10-26",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:cen:wpaper:26-56",
-      "type": "工作論文",
-      "authors": [
-        "Cody Orr",
-        "Lee C. Tucker",
-        "Lawrence Warren"
-      ],
-      "sourceName": "RePEc NEP · Labor Economics",
-      "sourceKeys": [
-        "nep-lab"
-      ],
-      "topics": [
-        "應用個經"
-      ],
-      "stale": false
-    },
-    {
-      "id": "1b1a6724cbfed07664cb",
-      "title": "Gender Differences in the Returns to Double Majoring: A Case of Signaling?",
-      "date": "2026-10-26",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:cen:wpaper:26-60",
-      "type": "工作論文",
-      "authors": [
-        "Andrew Smith",
-        "Alfonso Flores-Lagunes",
-        "Maria Zhu"
-      ],
-      "sourceName": "RePEc NEP · Labor Economics",
-      "sourceKeys": [
-        "nep-lab"
-      ],
-      "topics": [
-        "應用個經"
-      ],
-      "stale": false
-    },
-    {
-      "id": "86d15a54a67d95336a71",
-      "title": "Crosslinguistic effects in the priming of novel grammatical structures and the psycholinguistic mechanisms of language change",
-      "date": "2026-10-26",
-      "dateLabel": "出版日期",
-      "url": "https://doi.org/10.1017/s0097850726000172",
-      "type": "期刊紀錄",
-      "authors": [
-        "Holger Hopp",
-        "Chantal van Dijk",
-        "Duygu F. Şafak"
-      ],
-      "sourceName": "Language",
-      "sourceKeys": [
-        "0097-8507"
-      ],
-      "topics": [
-        "語言學"
-      ]
-    },
-    {
-      "id": "1f683daf951cc03f77ca",
-      "title": "Committee Deliberation and Gender Differences in Influence",
-      "date": "2026-10-26",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:ces:ceswps:_13064",
-      "type": "工作論文",
-      "authors": [
-        "Jonas Radbruch",
-        "Amelie Schiprowski"
-      ],
-      "sourceName": "RePEc NEP · Labor Economics",
-      "sourceKeys": [
-        "nep-lab"
-      ],
-      "topics": [
-        "應用個經"
-      ],
-      "stale": false
     }
   ],
   "sources": [
@@ -3903,24 +3877,20 @@
       "source": "台大經濟系",
       "url": "https://econ.ntu.edu.tw/",
       "group": "events",
-      "examined": 0,
-      "matches": 0,
-      "issues": [
-        "ValueError"
-      ],
-      "status": "error"
+      "examined": 674,
+      "matches": 6,
+      "issues": [],
+      "status": "ok"
     },
     {
       "sourceKey": "ntu-creta",
       "source": "台大 CRETA",
       "url": "https://www.creta.org.tw/",
       "group": "events",
-      "examined": 0,
+      "examined": 25,
       "matches": 0,
-      "issues": [
-        "ValueError"
-      ],
-      "status": "error"
+      "issues": [],
+      "status": "ok"
     },
     {
       "sourceKey": "ntu-gil",
@@ -3949,12 +3919,10 @@
       "source": "中研院語言所",
       "url": "https://www.ling.sinica.edu.tw/main/zh-tw",
       "group": "events",
-      "examined": 0,
-      "matches": 0,
-      "issues": [
-        "URLError"
-      ],
-      "status": "error"
+      "examined": 5,
+      "matches": 5,
+      "issues": [],
+      "status": "ok"
     },
     {
       "sourceKey": "sinica-calendar",
@@ -4001,7 +3969,7 @@
       "source": "RePEc NEP · Microeconomics",
       "url": "https://nep.repec.org/nep-mic",
       "group": "papers",
-      "examined": 34,
+      "examined": 30,
       "matches": 14,
       "issues": [],
       "status": "ok"
@@ -4041,8 +4009,8 @@
       "source": "Journal of Linguistics",
       "url": "https://www.cambridge.org/core/journals/journal-of-linguistics",
       "group": "papers",
-      "examined": 10,
-      "matches": 10,
+      "examined": 11,
+      "matches": 11,
       "issues": [],
       "status": "ok"
     },
@@ -4075,6 +4043,6 @@
     "應用個經",
     "語言學"
   ],
-  "last_scan_attempt": "2026-11-29T16:42:01.082528Z",
-  "run_id": "46285329569"
+  "last_scan_attempt": "2026-11-30T08:46:58.937122Z",
+  "run_id": "46384432422"
 }
