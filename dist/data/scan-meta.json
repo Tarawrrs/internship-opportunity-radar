@@ -1,23 +1,16 @@
 {
-  "last_scan_attempt": "2026-11-30T08:46:42.360207Z",
-  "last_successful_scan": "2026-11-30T08:46:42.360207Z",
+  "last_scan_attempt": "2026-11-30T16:41:39.565656Z",
+  "last_successful_scan": "2026-11-30T16:41:39.565656Z",
   "interval_days": 1,
   "scan_status": "partial",
-  "job_count": 45,
-  "review_count": 34,
-  "archive_count": 43,
-  "records_examined": 4527,
+  "job_count": 28,
+  "review_count": 35,
+  "archive_count": 60,
+  "records_examined": 4484,
   "new_count": 0,
   "new_ids": [],
-  "recent_ids": [
-    "taiwanjobs-14835337",
-    "taiwanjobs-14832887",
-    "sinica-12255",
-    "line-3159",
-    "line-3158",
-    "nccu-career-4385"
-  ],
-  "new_review_count": 0,
+  "recent_ids": [],
+  "new_review_count": 1,
   "location_policy": "taipei-taiwan-remote-v1",
   "sources": [
     {
@@ -25,7 +18,7 @@
       "sourceKey": "taiwanjobs:taipei",
       "url": "https://data.gov.tw/dataset/44062",
       "status": "ok",
-      "examined": 2525,
+      "examined": 2508,
       "matches": 2,
       "issues": [],
       "active": 2,
@@ -36,10 +29,10 @@
       "sourceKey": "line:taiwan",
       "url": "https://careers.linecorp.com/jobs?ca=All&cp=LINE+Taiwan",
       "status": "ok",
-      "examined": 56,
-      "matches": 10,
+      "examined": 48,
+      "matches": 2,
       "issues": [],
-      "active": 10,
+      "active": 2,
       "review": 0
     },
     {
@@ -58,10 +51,10 @@
       "sourceKey": "sinica:research",
       "url": "https://www.sinica.edu.tw/recruitment/53?Datas_Query.workType=3",
       "status": "ok",
-      "examined": 119,
-      "matches": 11,
+      "examined": 114,
+      "matches": 8,
       "issues": [],
-      "active": 10,
+      "active": 7,
       "review": 1
     },
     {
@@ -84,14 +77,14 @@
       "matches": 0,
       "issues": [],
       "active": 0,
-      "review": 1
+      "review": 0
     },
     {
       "source": "台大職涯中心｜實習公告",
       "sourceKey": "campus:ntu-career",
       "url": "https://career.ntu.edu.tw/board/index/tab/2",
       "status": "ok",
-      "examined": 12,
+      "examined": 9,
       "matches": 2,
       "issues": [],
       "active": 2,
@@ -127,8 +120,8 @@
       "examined": 19,
       "matches": 18,
       "issues": [],
-      "active": 10,
-      "review": 9
+      "active": 7,
+      "review": 11
     },
     {
       "source": "渣打銀行｜官方職缺",
@@ -158,14 +151,14 @@
       "source": "資誠 PwC",
       "sourceKey": "workday:pwc",
       "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers",
-      "status": "partial",
-      "examined": 6,
-      "matches": 1,
+      "status": "error",
+      "examined": 0,
+      "matches": 0,
       "issues": [
-        "-2027_767890WD · HTTPError"
+        "HTTPError"
       ],
-      "active": 1,
-      "review": 0
+      "active": 0,
+      "review": 1
     },
     {
       "source": "Mastercard",
@@ -185,10 +178,10 @@
       "sourceKey": "reviewed:capital-winter-2027",
       "url": "https://career.ntu.edu.tw/board/detail/sn/4775",
       "status": "ok",
-      "examined": 1,
-      "matches": 2,
+      "examined": 0,
+      "matches": 0,
       "issues": [],
-      "active": 2,
+      "active": 0,
       "review": 0
     },
     {
@@ -208,11 +201,11 @@
       "sourceKey": "himalayas:tw",
       "url": "https://himalayas.app/",
       "status": "ok",
-      "examined": 28,
+      "examined": 29,
       "matches": 20,
       "issues": [],
       "active": 0,
-      "review": 21
+      "review": 20
     },
     {
       "source": "Appier",
@@ -230,7 +223,7 @@
       "sourceKey": "greenhouse:point72",
       "url": "https://job-boards.greenhouse.io/point72",
       "status": "ok",
-      "examined": 200,
+      "examined": 201,
       "matches": 0,
       "issues": [],
       "active": 0,
@@ -252,7 +245,7 @@
       "sourceKey": "greenhouse:agoda",
       "url": "https://job-boards.greenhouse.io/agoda",
       "status": "ok",
-      "examined": 322,
+      "examined": 321,
       "matches": 0,
       "issues": [],
       "active": 0,
@@ -263,7 +256,7 @@
       "sourceKey": "greenhouse:anthropic",
       "url": "https://job-boards.greenhouse.io/anthropic",
       "status": "ok",
-      "examined": 634,
+      "examined": 629,
       "matches": 0,
       "issues": [],
       "active": 0,
@@ -285,7 +278,7 @@
       "sourceKey": "lever:shopback-2",
       "url": "https://jobs.lever.co/shopback-2",
       "status": "ok",
-      "examined": 62,
+      "examined": 63,
       "matches": 1,
       "issues": [],
       "active": 1,
@@ -316,6 +309,18 @@
   ],
   "winter_year": 2027,
   "history": [
+    {
+      "id": "46464623807",
+      "event": "repository_dispatch",
+      "finished": "2026-11-30T16:41:39.565656Z",
+      "scan_date": "2026-12-01",
+      "examined": 4484,
+      "new": 0,
+      "status": "partial",
+      "timer_run_id": "46285329645",
+      "academic_status": "ok",
+      "academic_examined": 963
+    },
     {
       "id": "46384432422",
       "event": "schedule",
@@ -441,40 +446,30 @@
       "status": "partial",
       "academic_status": "ok",
       "academic_examined": 961
-    },
-    {
-      "id": "45439706560",
-      "event": "repository_dispatch",
-      "finished": "2026-11-24T16:40:51.217573Z",
-      "scan_date": "2026-11-25",
-      "examined": 4515,
-      "new": 0,
-      "status": "partial",
-      "timer_run_id": "45218968035",
-      "academic_status": "ok",
-      "academic_examined": 959
     }
   ],
   "run": {
-    "id": "46384432422",
-    "event": "schedule",
-    "finished": "2026-11-30T08:46:42.360207Z",
-    "scan_date": "2026-11-30",
-    "examined": 4527,
+    "id": "46464623807",
+    "event": "repository_dispatch",
+    "finished": "2026-11-30T16:41:39.565656Z",
+    "scan_date": "2026-12-01",
+    "examined": 4484,
     "new": 0,
     "status": "partial",
-    "academic_status": "partial",
-    "academic_examined": 949
+    "timer_run_id": "46285329645",
+    "academic_status": "ok",
+    "academic_examined": 963
   },
   "last_schedule": {
-    "id": "46384432422",
-    "event": "schedule",
-    "finished": "2026-11-30T08:46:42.360207Z",
-    "scan_date": "2026-11-30",
-    "examined": 4527,
+    "id": "46464623807",
+    "event": "repository_dispatch",
+    "finished": "2026-11-30T16:41:39.565656Z",
+    "scan_date": "2026-12-01",
+    "examined": 4484,
     "new": 0,
     "status": "partial",
-    "academic_status": "partial",
-    "academic_examined": 949
+    "timer_run_id": "46285329645",
+    "academic_status": "ok",
+    "academic_examined": 963
   }
 }
