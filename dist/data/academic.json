@@ -1,23 +1,6 @@
 {
   "events": [
     {
-      "id": "4c7d7920566ecdf2a8fa",
-      "title": "Searchable Menus",
-      "date": "2026-12-01",
-      "time": "14:30",
-      "endTime": "",
-      "venue": "Conference Room B110",
-      "speaker": "Professor Frank Yang",
-      "url": "https://www.econ.sinica.edu.tw/4d49b1b1-d551-4956-84a5-6bbf392d8417/posts/8405",
-      "type": "演講／研討會",
-      "institution": "中研院",
-      "sourceKey": "sinica-econ-seminars",
-      "sourceName": "中研院經濟所",
-      "topics": [
-        "個體經濟"
-      ]
-    },
-    {
       "id": "ac6df17683cb4161c16d",
       "title": "Perfect, already, and the case against iamitives",
       "date": "2026-12-03",
@@ -273,6 +256,23 @@
       ]
     },
     {
+      "id": "a7163ec6d4b0878735c0",
+      "title": "Zoning: Externalities or Misallocation?",
+      "date": "2026-12-11",
+      "time": "12:10",
+      "endTime": "",
+      "venue": "Conference Room B110",
+      "speaker": "Professor Wen-Tai Hsu (許文泰)",
+      "url": "https://www.econ.sinica.edu.tw/4d49b1b1-d551-4956-84a5-6bbf392d8417/posts/8350",
+      "type": "演講／研討會",
+      "institution": "中研院",
+      "sourceKey": "sinica-econ-seminars",
+      "sourceName": "中研院經濟所",
+      "topics": [
+        "其他學術活動"
+      ]
+    },
+    {
       "id": "2a548a04f87c2d409891",
       "title": "Applied Economics Workshop – Environmental Keynote: “Reducing Chemical Dependence Through Biological Control: A Randomized Controlled Trial of Nature-Based Solutions”",
       "date": "2026-12-15",
@@ -291,15 +291,66 @@
       ]
     },
     {
+      "id": "884dd2d2424134186d16",
+      "title": "Optimal Asset Market Operations",
+      "date": "2026-12-15",
+      "time": "14:30",
+      "endTime": "",
+      "venue": "Conference Room B110",
+      "speaker": "Dr. Yu-Ting Chiang",
+      "url": "https://www.econ.sinica.edu.tw/4d49b1b1-d551-4956-84a5-6bbf392d8417/posts/8285",
+      "type": "演講／研討會",
+      "institution": "中研院",
+      "sourceKey": "sinica-econ-seminars",
+      "sourceName": "中研院經濟所",
+      "topics": [
+        "其他學術活動"
+      ]
+    },
+    {
+      "id": "f8435970f5777c2ff997",
+      "title": "When Peace Made the State: Song China in Comparative Perspective",
+      "date": "2026-12-17",
+      "time": "14:30",
+      "endTime": "",
+      "venue": "Conference Room B110",
+      "speaker": "Professor Tuan-Hwee Sng (孫傳煒)",
+      "url": "https://www.econ.sinica.edu.tw/4d49b1b1-d551-4956-84a5-6bbf392d8417/posts/8408",
+      "type": "演講／研討會",
+      "institution": "中研院",
+      "sourceKey": "sinica-econ-seminars",
+      "sourceName": "中研院經濟所",
+      "topics": [
+        "應用個經"
+      ]
+    },
+    {
       "id": "d799454f95563727eafd",
       "title": "Experimental studies of Tagalog child language: Relative clauses and wh- questions",
       "date": "2026-12-18",
       "time": "10:30",
       "endTime": "12:00",
-      "venue": "519會議室",
+      "venue": "語言學研究所519會議室（中央研究院人文社會科學館南棟五樓）",
       "speaker": "田中望（Nozomi TANAKA）",
       "url": "https://www.ling.sinica.edu.tw/main/zh-tw?/sign/tagalog",
       "type": "演講",
+      "institution": "中研院",
+      "sourceKey": "sinica-ling-seminars",
+      "sourceName": "中研院語言所",
+      "topics": [
+        "語言學"
+      ]
+    },
+    {
+      "id": "35534dfe99dd7eb9c105",
+      "title": "AI與語言學的跨域對談座談會",
+      "date": "2027-01-15",
+      "time": "",
+      "endTime": "",
+      "venue": "",
+      "speaker": "",
+      "url": "https://www.ling.sinica.edu.tw/main/zh-tw?/sign/20270115",
+      "type": "研討會",
       "institution": "中研院",
       "sourceKey": "sinica-ling-seminars",
       "sourceName": "中研院語言所",
@@ -344,6 +395,24 @@
       "topics": [
         "數理經濟",
         "個體經濟"
+      ]
+    },
+    {
+      "id": "6ba995bcabea745737c7",
+      "title": "Stavros Assimakopoulos, Speech Act Theory: Between Narrow and Broad Pragmatics (Elements in Pragmatics). Cambridge: Cambridge University Press, 2025. Pp. iv + 74.",
+      "date": "2026-12-01",
+      "dateLabel": "出版日期",
+      "url": "https://doi.org/10.1017/s0022226726101522",
+      "type": "期刊紀錄",
+      "authors": [
+        "Runyu Zhai"
+      ],
+      "sourceName": "Journal of Linguistics",
+      "sourceKeys": [
+        "0022-2267"
+      ],
+      "topics": [
+        "語言學"
       ]
     },
     {
@@ -3847,25 +3916,6 @@
         "賽局理論"
       ],
       "stale": false
-    },
-    {
-      "id": "40f2b85e834395a33d83",
-      "title": "Price competition and managerial delegation under partial cooperation",
-      "date": "2026-11-02",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:pra:mprapa:129402",
-      "type": "工作論文",
-      "authors": [
-        "Ohnishi, Kazuhiro"
-      ],
-      "sourceName": "RePEc NEP · Game Theory",
-      "sourceKeys": [
-        "nep-gth"
-      ],
-      "topics": [
-        "賽局理論"
-      ],
-      "stale": false
     }
   ],
   "sources": [
@@ -3904,8 +3954,8 @@
       "source": "中研院經濟所",
       "url": "https://www.econ.sinica.edu.tw/pages/29",
       "group": "events",
-      "examined": 26,
-      "matches": 7,
+      "examined": 25,
+      "matches": 9,
       "issues": [],
       "status": "ok"
     },
@@ -3914,8 +3964,8 @@
       "source": "中研院語言所",
       "url": "https://www.ling.sinica.edu.tw/main/zh-tw",
       "group": "events",
-      "examined": 5,
-      "matches": 5,
+      "examined": 6,
+      "matches": 6,
       "issues": [],
       "status": "ok"
     },
@@ -3934,7 +3984,7 @@
       "source": "中研院資訊所",
       "url": "https://www.iis.sinica.edu.tw/zh/page/Events/seminar.html",
       "group": "events",
-      "examined": 61,
+      "examined": 62,
       "matches": 0,
       "issues": [],
       "status": "ok"
@@ -4004,8 +4054,8 @@
       "source": "Journal of Linguistics",
       "url": "https://www.cambridge.org/core/journals/journal-of-linguistics",
       "group": "papers",
-      "examined": 11,
-      "matches": 11,
+      "examined": 12,
+      "matches": 12,
       "issues": [],
       "status": "ok"
     },
@@ -4038,6 +4088,6 @@
     "應用個經",
     "語言學"
   ],
-  "last_scan_attempt": "2026-11-30T16:41:45.811212Z",
-  "run_id": "46464623807"
+  "last_scan_attempt": "2026-12-01T16:20:32.682324Z",
+  "run_id": "46689664522"
 }
