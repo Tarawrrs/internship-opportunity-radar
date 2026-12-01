@@ -1,22 +1,19 @@
 {
-  "last_scan_attempt": "2026-12-01T16:20:23.481440Z",
-  "last_successful_scan": "2026-12-01T16:20:23.481440Z",
+  "last_scan_attempt": "2026-12-01T16:41:44.582767Z",
+  "last_successful_scan": "2026-12-01T16:41:44.582767Z",
   "interval_days": 1,
   "scan_status": "partial",
   "job_count": 28,
   "review_count": 33,
   "archive_count": 65,
-  "records_examined": 4447,
-  "new_count": 2,
-  "new_ids": [
-    "nccu-career-4391",
-    "nccu-career-4390"
-  ],
+  "records_examined": 4504,
+  "new_count": 0,
+  "new_ids": [],
   "recent_ids": [
     "nccu-career-4391",
     "nccu-career-4390"
   ],
-  "new_review_count": 1,
+  "new_review_count": 0,
   "location_policy": "taipei-taiwan-remote-v1",
   "sources": [
     {
@@ -24,7 +21,7 @@
       "sourceKey": "taiwanjobs:taipei",
       "url": "https://data.gov.tw/dataset/44062",
       "status": "ok",
-      "examined": 2468,
+      "examined": 2524,
       "matches": 2,
       "issues": [],
       "active": 2,
@@ -262,7 +259,7 @@
       "sourceKey": "greenhouse:anthropic",
       "url": "https://job-boards.greenhouse.io/anthropic",
       "status": "ok",
-      "examined": 631,
+      "examined": 632,
       "matches": 0,
       "issues": [],
       "active": 0,
@@ -315,6 +312,18 @@
   ],
   "winter_year": 2027,
   "history": [
+    {
+      "id": "46694103719",
+      "event": "repository_dispatch",
+      "finished": "2026-12-01T16:41:44.582767Z",
+      "scan_date": "2026-12-02",
+      "examined": 4504,
+      "new": 0,
+      "status": "partial",
+      "timer_run_id": "46464622481",
+      "academic_status": "ok",
+      "academic_examined": 965
+    },
     {
       "id": "46689664522",
       "event": "schedule",
@@ -440,39 +449,29 @@
       "status": "partial",
       "academic_status": "ok",
       "academic_examined": 961
-    },
-    {
-      "id": "45656332662",
-      "event": "repository_dispatch",
-      "finished": "2026-11-25T16:41:17.903254Z",
-      "scan_date": "2026-11-26",
-      "examined": 4557,
-      "new": 1,
-      "status": "partial",
-      "timer_run_id": "45439705792",
-      "academic_status": "ok",
-      "academic_examined": 960
     }
   ],
   "run": {
-    "id": "46689664522",
-    "event": "schedule",
-    "finished": "2026-12-01T16:20:23.481440Z",
+    "id": "46694103719",
+    "event": "repository_dispatch",
+    "finished": "2026-12-01T16:41:44.582767Z",
     "scan_date": "2026-12-02",
-    "examined": 4447,
-    "new": 2,
+    "examined": 4504,
+    "new": 0,
     "status": "partial",
+    "timer_run_id": "46464622481",
     "academic_status": "ok",
     "academic_examined": 965
   },
   "last_schedule": {
-    "id": "46689664522",
-    "event": "schedule",
-    "finished": "2026-12-01T16:20:23.481440Z",
+    "id": "46694103719",
+    "event": "repository_dispatch",
+    "finished": "2026-12-01T16:41:44.582767Z",
     "scan_date": "2026-12-02",
-    "examined": 4447,
-    "new": 2,
+    "examined": 4504,
+    "new": 0,
     "status": "partial",
+    "timer_run_id": "46464622481",
     "academic_status": "ok",
     "academic_examined": 965
   }
