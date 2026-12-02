@@ -18,6 +18,57 @@
       ]
     },
     {
+      "id": "b9c801f065bfb05df41f",
+      "title": "My service collaboration with IBC research groups on biomolecular NMR and structural biology",
+      "date": "2026-12-03",
+      "time": "11:00",
+      "endTime": "12:00",
+      "venue": "",
+      "speaker": "",
+      "url": "https://www.sinica.edu.tw/calendar_content/57/7736",
+      "type": "演講／研討會",
+      "institution": "中研院",
+      "sourceKey": "sinica-calendar",
+      "sourceName": "中研院近期活動",
+      "topics": [
+        "應用個經"
+      ]
+    },
+    {
+      "id": "970936c683635358b7a7",
+      "title": "On Lasso and other variable selection algorithms with sparse and/or dense coefficients",
+      "date": "2026-12-03",
+      "time": "13:30",
+      "endTime": "15:00",
+      "venue": "社科503",
+      "speaker": "冼芻蕘",
+      "url": "https://econ.ntu.edu.tw/archives/18955",
+      "type": "演講／研討會",
+      "institution": "台大",
+      "sourceKey": "ntu-econ-seminars",
+      "sourceName": "台大經濟系",
+      "topics": [
+        "應用個經"
+      ]
+    },
+    {
+      "id": "c02186ac6297ba921a6a",
+      "title": "Searchable Menus",
+      "date": "2026-12-03",
+      "time": "13:30",
+      "endTime": "15:00",
+      "venue": "社科608",
+      "speaker": "個/Frank Yang (Stanford University)",
+      "url": "https://econ.ntu.edu.tw/archives/18955",
+      "type": "演講／研討會",
+      "institution": "台大",
+      "sourceKey": "ntu-econ-seminars",
+      "sourceName": "台大經濟系",
+      "topics": [
+        "其他學術活動"
+      ]
+    },
+    {
       "id": "5b963777dacdf5655f81",
       "title": "The Cost of Housework:Part-Time Penalties and Gender Pay Gap",
       "date": "2026-12-03",
@@ -32,6 +83,23 @@
       "sourceName": "台大經濟系",
       "topics": [
         "其他學術活動"
+      ]
+    },
+    {
+      "id": "e3396399f860e0e86c00",
+      "title": "Neutron Stars as Laboratories: Prospects and Challenges in the Multi-Messenger Era",
+      "date": "2026-12-03",
+      "time": "14:00",
+      "endTime": "16:30",
+      "venue": "",
+      "speaker": "",
+      "url": "https://www.sinica.edu.tw/calendar_content/57/7601",
+      "type": "演講／研討會",
+      "institution": "中研院",
+      "sourceKey": "sinica-calendar",
+      "sourceName": "中研院近期活動",
+      "topics": [
+        "應用個經"
       ]
     },
     {
@@ -222,6 +290,23 @@
       ]
     },
     {
+      "id": "cbf1a5cee4521df5237e",
+      "title": "Potentiating Places? Tax Incentives and Migration Barriers in Vietnam",
+      "date": "2026-12-10",
+      "time": "13:30",
+      "endTime": "15:00",
+      "venue": "COSS 402",
+      "speaker": "Nghiem Huynh (University of Oklahoma)",
+      "url": "https://econ.ntu.edu.tw/archives/18955",
+      "type": "演講／研討會",
+      "institution": "台大",
+      "sourceKey": "ntu-econ-seminars",
+      "sourceName": "台大經濟系",
+      "topics": [
+        "其他學術活動"
+      ]
+    },
+    {
       "id": "9e218732edaa1df60b4b",
       "title": "清代珠江流域的糧價結構：數據可信度與市場整合度分析，1737-1911",
       "date": "2026-12-10",
@@ -308,6 +393,23 @@
       ]
     },
     {
+      "id": "74fd7886faaa23202aeb",
+      "title": "Protection versus Differentiation: Trademarks, Marketing, and Firm Performance",
+      "date": "2026-12-17",
+      "time": "13:30",
+      "endTime": "15:00",
+      "venue": "COSS 402 *Co-organized by CRETA",
+      "speaker": "Hongsong Zhang (University of Hong Kong)",
+      "url": "https://econ.ntu.edu.tw/archives/18955",
+      "type": "演講／研討會",
+      "institution": "台大",
+      "sourceKey": "ntu-econ-seminars",
+      "sourceName": "台大經濟系",
+      "topics": [
+        "其他學術活動"
+      ]
+    },
+    {
       "id": "f8435970f5777c2ff997",
       "title": "When Peace Made the State: Song China in Comparative Perspective",
       "date": "2026-12-17",
@@ -330,7 +432,7 @@
       "date": "2026-12-18",
       "time": "10:30",
       "endTime": "12:00",
-      "venue": "語言學研究所519會議室（中央研究院人文社會科學館南棟五樓）",
+      "venue": "中央研究院語言學研究所519會議室（人文社會科學館南棟五樓）",
       "speaker": "田中望（Nozomi TANAKA）",
       "url": "https://www.ling.sinica.edu.tw/main/zh-tw?/sign/tagalog",
       "type": "演講",
@@ -377,6 +479,72 @@
     }
   ],
   "papers": [
+    {
+      "id": "19720a8bf7998e3e9831",
+      "title": "Language change in a substance-free framework",
+      "date": "2026-12-02",
+      "dateLabel": "出版日期",
+      "url": "https://www.glossa-journal.org/article/id/27907/",
+      "type": "期刊紀錄",
+      "authors": [],
+      "sourceName": "Glossa · General Linguistics",
+      "sourceKeys": [
+        "glossa"
+      ],
+      "topics": [
+        "語言學"
+      ]
+    },
+    {
+      "id": "87116085ee18463fb887",
+      "title": "Indexical shift and allocutive agreement in Korean: Evidence from two types of embedded reports",
+      "date": "2026-12-02",
+      "dateLabel": "出版日期",
+      "url": "https://www.glossa-journal.org/article/id/24406/",
+      "type": "期刊紀錄",
+      "authors": [],
+      "sourceName": "Glossa · General Linguistics",
+      "sourceKeys": [
+        "glossa"
+      ],
+      "topics": [
+        "語言學"
+      ]
+    },
+    {
+      "id": "088bb5145536341bd1e9",
+      "title": "Disentangling syntactic ergativity from constraints on ergative displacement",
+      "date": "2026-12-02",
+      "dateLabel": "出版日期",
+      "url": "https://doi.org/10.1017/s0097850726000184",
+      "type": "期刊紀錄",
+      "authors": [
+        "Ksenia Ershova"
+      ],
+      "sourceName": "Language",
+      "sourceKeys": [
+        "0097-8507"
+      ],
+      "topics": [
+        "語言學"
+      ]
+    },
+    {
+      "id": "ab758df5535866629fe8",
+      "title": "Datives of agent in Latin: A case for the distinction between conceptual and grammatical agentivity",
+      "date": "2026-12-02",
+      "dateLabel": "出版日期",
+      "url": "https://www.glossa-journal.org/article/id/10712/",
+      "type": "期刊紀錄",
+      "authors": [],
+      "sourceName": "Glossa · General Linguistics",
+      "sourceKeys": [
+        "glossa"
+      ],
+      "topics": [
+        "語言學"
+      ]
+    },
     {
       "id": "68e1b009f2a18200f96d",
       "title": "The trade-off between minimal instability and larger improvements over deferred acceptance",
@@ -3832,90 +4000,6 @@
         "賽局理論"
       ],
       "stale": false
-    },
-    {
-      "id": "2d0996490480b406e37e",
-      "title": "Skill Certifications and Migrant Labor Market Integration: Experimental Evidence from Colombia",
-      "date": "2026-11-02",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:idb:brikps:14806",
-      "type": "工作論文",
-      "authors": [
-        "Busso, Matías",
-        "González-Velosa, Carolina",
-        "Muñoz-Morales, Juan S.",
-        "Ruiz, Juanita",
-        "Valencia Romero, Juan Diego",
-        "van der Werf, Cynthia"
-      ],
-      "sourceName": "RePEc NEP · Labor Economics",
-      "sourceKeys": [
-        "nep-lab"
-      ],
-      "topics": [
-        "應用個經"
-      ]
-    },
-    {
-      "id": "cbf9c3fa6bd915ca7179",
-      "title": "Self-Confirming Equilibrium under Model Misspecification",
-      "date": "2026-11-02",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:arx:papers:2610.35692",
-      "type": "工作論文",
-      "authors": [
-        "Riccardo Formenti"
-      ],
-      "sourceName": "RePEc NEP · Game Theory",
-      "sourceKeys": [
-        "nep-gth"
-      ],
-      "topics": [
-        "賽局理論"
-      ],
-      "stale": false
-    },
-    {
-      "id": "43cbb241714f17109575",
-      "title": "Quantitative Local Persistence Certificates for Symmetric Nash Equilibria in Common-Kernel Coordinates",
-      "date": "2026-11-02",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:zbw:esprep:344195",
-      "type": "工作論文",
-      "authors": [
-        "Gondauri, Davit",
-        "Müller, Karsten"
-      ],
-      "sourceName": "RePEc NEP · Game Theory",
-      "sourceKeys": [
-        "nep-gth"
-      ],
-      "topics": [
-        "賽局理論",
-        "數理經濟"
-      ],
-      "stale": false
-    },
-    {
-      "id": "27d8a9de09b8c6889e00",
-      "title": "Producing to Signal: Private Information in Dynamic Quantity Competition",
-      "date": "2026-11-02",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:nbr:nberwo:35883",
-      "type": "工作論文",
-      "authors": [
-        "Andrew Sweeting",
-        "Xuezhen Tao",
-        "Qian Wang"
-      ],
-      "sourceName": "RePEc NEP · Game Theory",
-      "sourceKeys": [
-        "nep-gth"
-      ],
-      "topics": [
-        "賽局理論"
-      ],
-      "stale": false
     }
   ],
   "sources": [
@@ -3925,7 +4009,7 @@
       "url": "https://econ.ntu.edu.tw/",
       "group": "events",
       "examined": 674,
-      "matches": 6,
+      "matches": 10,
       "issues": [],
       "status": "ok"
     },
@@ -3975,7 +4059,7 @@
       "url": "https://www.sinica.edu.tw/#Calendars",
       "group": "events",
       "examined": 12,
-      "matches": 0,
+      "matches": 2,
       "issues": [],
       "status": "ok"
     },
@@ -4064,8 +4148,8 @@
       "source": "Language",
       "url": "https://www.cambridge.org/core/journals/language",
       "group": "papers",
-      "examined": 3,
-      "matches": 3,
+      "examined": 4,
+      "matches": 4,
       "issues": [],
       "status": "ok"
     },
@@ -4088,6 +4172,6 @@
     "應用個經",
     "語言學"
   ],
-  "last_scan_attempt": "2026-12-01T16:41:50.660878Z",
-  "run_id": "46694103719"
+  "last_scan_attempt": "2026-12-02T16:52:43.188263Z",
+  "run_id": "46929251422"
 }
