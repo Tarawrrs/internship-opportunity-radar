@@ -1,125 +1,6 @@
 {
   "events": [
     {
-      "id": "ac6df17683cb4161c16d",
-      "title": "Perfect, already, and the case against iamitives",
-      "date": "2026-12-03",
-      "time": "10:00",
-      "endTime": "12:00",
-      "venue": "",
-      "speaker": "Jozina Vander Klok",
-      "url": "https://www.ling.sinica.edu.tw/main/zh-tw?act=activity_list&c=list&type=1",
-      "type": "演講",
-      "institution": "中研院",
-      "sourceKey": "sinica-ling-seminars",
-      "sourceName": "中研院語言所",
-      "topics": [
-        "語言學"
-      ]
-    },
-    {
-      "id": "b9c801f065bfb05df41f",
-      "title": "My service collaboration with IBC research groups on biomolecular NMR and structural biology",
-      "date": "2026-12-03",
-      "time": "11:00",
-      "endTime": "12:00",
-      "venue": "",
-      "speaker": "",
-      "url": "https://www.sinica.edu.tw/calendar_content/57/7736",
-      "type": "演講／研討會",
-      "institution": "中研院",
-      "sourceKey": "sinica-calendar",
-      "sourceName": "中研院近期活動",
-      "topics": [
-        "應用個經"
-      ]
-    },
-    {
-      "id": "970936c683635358b7a7",
-      "title": "On Lasso and other variable selection algorithms with sparse and/or dense coefficients",
-      "date": "2026-12-03",
-      "time": "13:30",
-      "endTime": "15:00",
-      "venue": "社科503",
-      "speaker": "冼芻蕘",
-      "url": "https://econ.ntu.edu.tw/archives/18955",
-      "type": "演講／研討會",
-      "institution": "台大",
-      "sourceKey": "ntu-econ-seminars",
-      "sourceName": "台大經濟系",
-      "topics": [
-        "應用個經"
-      ]
-    },
-    {
-      "id": "c02186ac6297ba921a6a",
-      "title": "Searchable Menus",
-      "date": "2026-12-03",
-      "time": "13:30",
-      "endTime": "15:00",
-      "venue": "社科608",
-      "speaker": "個/Frank Yang (Stanford University)",
-      "url": "https://econ.ntu.edu.tw/archives/18955",
-      "type": "演講／研討會",
-      "institution": "台大",
-      "sourceKey": "ntu-econ-seminars",
-      "sourceName": "台大經濟系",
-      "topics": [
-        "其他學術活動"
-      ]
-    },
-    {
-      "id": "5b963777dacdf5655f81",
-      "title": "The Cost of Housework:Part-Time Penalties and Gender Pay Gap",
-      "date": "2026-12-03",
-      "time": "13:30",
-      "endTime": "15:00",
-      "venue": "社科302",
-      "speaker": "Terry Cheung (Institute of Economics, Academia Sinica)",
-      "url": "https://econ.ntu.edu.tw/archives/18955",
-      "type": "演講／研討會",
-      "institution": "台大",
-      "sourceKey": "ntu-econ-seminars",
-      "sourceName": "台大經濟系",
-      "topics": [
-        "其他學術活動"
-      ]
-    },
-    {
-      "id": "e3396399f860e0e86c00",
-      "title": "Neutron Stars as Laboratories: Prospects and Challenges in the Multi-Messenger Era",
-      "date": "2026-12-03",
-      "time": "14:00",
-      "endTime": "16:30",
-      "venue": "",
-      "speaker": "",
-      "url": "https://www.sinica.edu.tw/calendar_content/57/7601",
-      "type": "演講／研討會",
-      "institution": "中研院",
-      "sourceKey": "sinica-calendar",
-      "sourceName": "中研院近期活動",
-      "topics": [
-        "應用個經"
-      ]
-    },
-    {
-      "id": "8ff211deb201d0770c92",
-      "title": "Fintech Credit and Economic Growth: Insights from Direct Quantitative Measures",
-      "date": "2026-12-03",
-      "time": "14:30",
-      "endTime": "",
-      "venue": "Conference Room B110",
-      "speaker": "Professor Yong Wang (汪 勇)",
-      "url": "https://www.econ.sinica.edu.tw/4d49b1b1-d551-4956-84a5-6bbf392d8417/posts/8542",
-      "type": "演講／研討會",
-      "institution": "中研院",
-      "sourceKey": "sinica-econ-seminars",
-      "sourceName": "中研院經濟所",
-      "topics": [
-        "應用個經"
-      ]
-    },
-    {
       "id": "588de8a14a2097e833b1",
       "title": "專題演講｜Language, Cognition and Communication Across the Lifespan",
       "date": "2026-12-04",
@@ -219,6 +100,23 @@
       "sourceName": "台大經濟系",
       "topics": [
         "其他學術活動"
+      ]
+    },
+    {
+      "id": "667434d7f659e766b1bd",
+      "title": "【語言所學術演講】Reconstructing Unknown Languages: Formosan Languages",
+      "date": "2026-12-09",
+      "time": "14:00",
+      "endTime": "16:30",
+      "venue": "人文館3樓337教室",
+      "speaker": "李壬癸 | 中央研究院語言學研究所",
+      "url": "https://linguistics.ntu.edu.tw/announcement/events#lct0tvi8heofc8d6cshz0v9l",
+      "type": "演講／研討會",
+      "institution": "台大",
+      "sourceKey": "ntu-gil",
+      "sourceName": "台大語言所",
+      "topics": [
+        "語言學"
       ]
     },
     {
@@ -393,6 +291,40 @@
       ]
     },
     {
+      "id": "f9a8e6a92c3096af4afd",
+      "title": "【語言所學術演講】When Germany Goes Digital (or Doesn’t): Internet Memes as Multimodal Constructions",
+      "date": "2026-12-16",
+      "time": "10:00",
+      "endTime": "12:00",
+      "venue": "人文館B113-2",
+      "speaker": "Prof. Bin Zhang | Technische Universität Dresden",
+      "url": "https://linguistics.ntu.edu.tw/announcement/events#c71bh3mltnu7molfly4emhgb",
+      "type": "演講／研討會",
+      "institution": "台大",
+      "sourceKey": "ntu-gil",
+      "sourceName": "台大語言所",
+      "topics": [
+        "語言學"
+      ]
+    },
+    {
+      "id": "975694d68b955ce7d507",
+      "title": "【語言所學術演講】Generational shift as a window into phonological learning biases",
+      "date": "2026-12-16",
+      "time": "14:00",
+      "endTime": "15:00",
+      "venue": "人文館3樓336教室",
+      "speaker": "Prof. Jennifer Kuo | Cornell University",
+      "url": "https://linguistics.ntu.edu.tw/announcement/events#v1edb7egdmol08nl5zcvq7d3",
+      "type": "演講／研討會",
+      "institution": "台大",
+      "sourceKey": "ntu-gil",
+      "sourceName": "台大語言所",
+      "topics": [
+        "語言學"
+      ]
+    },
+    {
       "id": "74fd7886faaa23202aeb",
       "title": "Protection versus Differentiation: Trademarks, Marketing, and Firm Performance",
       "date": "2026-12-17",
@@ -435,6 +367,23 @@
       "venue": "中央研究院語言學研究所519會議室（人文社會科學館南棟五樓）",
       "speaker": "田中望（Nozomi TANAKA）",
       "url": "https://www.ling.sinica.edu.tw/main/zh-tw?/sign/tagalog",
+      "type": "演講",
+      "institution": "中研院",
+      "sourceKey": "sinica-ling-seminars",
+      "sourceName": "中研院語言所",
+      "topics": [
+        "語言學"
+      ]
+    },
+    {
+      "id": "58a8e3afdae950db1bad",
+      "title": "A historical analysis of the Western Plains languages",
+      "date": "2026-12-21",
+      "time": "10:00",
+      "endTime": "12:00",
+      "venue": "中央研究院人文社會科學館(南棟5樓519會議室)",
+      "speaker": "柴田海 助研究員",
+      "url": "https://www.ling.sinica.edu.tw/main/zh-tw?/sign/1221",
       "type": "演講",
       "institution": "中研院",
       "sourceKey": "sinica-ling-seminars",
@@ -4009,7 +3958,7 @@
       "url": "https://econ.ntu.edu.tw/",
       "group": "events",
       "examined": 674,
-      "matches": 10,
+      "matches": 7,
       "issues": [],
       "status": "ok"
     },
@@ -4029,7 +3978,7 @@
       "url": "https://linguistics.ntu.edu.tw/announcement/events",
       "group": "events",
       "examined": 10,
-      "matches": 1,
+      "matches": 4,
       "issues": [],
       "status": "ok"
     },
@@ -4038,8 +3987,8 @@
       "source": "中研院經濟所",
       "url": "https://www.econ.sinica.edu.tw/pages/29",
       "group": "events",
-      "examined": 25,
-      "matches": 9,
+      "examined": 24,
+      "matches": 8,
       "issues": [],
       "status": "ok"
     },
@@ -4059,7 +4008,7 @@
       "url": "https://www.sinica.edu.tw/#Calendars",
       "group": "events",
       "examined": 12,
-      "matches": 2,
+      "matches": 0,
       "issues": [],
       "status": "ok"
     },
@@ -4172,6 +4121,6 @@
     "應用個經",
     "語言學"
   ],
-  "last_scan_attempt": "2026-12-02T21:47:33.647327Z",
-  "run_id": "46977884734"
+  "last_scan_attempt": "2026-12-03T16:49:12.824699Z",
+  "run_id": "47154858315"
 }
