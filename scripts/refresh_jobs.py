@@ -15,6 +15,7 @@ import sys
 
 from job_sources import SOURCES, SOURCE_ERRORS, TAIPEI, Posting, Source, deadline_in, read_source
 from location_rules import POLICY_VERSION, classify_location
+from opportunity_sources import FLEXIBLE_WORK, WATCH_NOTES, add_listing_notes
 from winter_rules import winter_details, winter_year
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
@@ -123,6 +124,7 @@ def iso(value: dt.date | None) -> str | None:
 
 
 def make_job(post: Posting, source: Source, today: dt.date, now: dt.datetime | None = None) -> dict | None:
+    post = add_listing_notes(post)
     kind = role_kind(post)
     if not kind or (post.posted and post.posted > today):
         return None
@@ -206,6 +208,9 @@ def make_job(post: Posting, source: Source, today: dt.date, now: dt.datetime | N
                                           f"{post.company} {post.title}", re.I) else "industry"),
         "winterStatus": post.winter_status or winter_status, "winterYear": winter_year(today),
         "period": post.period or period, "note": post.note, "applicationUrl": post.application_url,
+        "startup": post.startup,
+        "flexibleWork": post.flexible_work or (kind in {"intern", "research-intern", "part-time-ra"}
+                                                and bool(FLEXIBLE_WORK.search(post.description))),
         "score": score,
         "priority": "待查核" if status == "pending" else "優先查核" if score >= 88 else "值得看看" if score >= 72 else "備選",
         "priorityType": "watch" if status == "pending" else "priority" if score >= 88 else "watch",
@@ -253,12 +258,15 @@ def campus_identity(job: dict):
 
 
 def refresh_source(source: Source, today: dt.date, now: dt.datetime | None = None):
+    tracking = {"watch": True, "note": WATCH_NOTES[source.board]} if source.kind == "watch" else {}
     try:
         result = read_source(source, today)
         candidates = [job for post in result.postings if (job := make_job(post, source, today, now))]
         status = "partial" if result.issues else "ok"
         summary = {"source": source.name, "sourceKey": source.key, "url": source.url, "status": status,
-                   "examined": result.examined, "matches": len(candidates), "issues": result.issues[:12]}
+                   "examined": result.examined, "matches": len(candidates), "issues": result.issues[:12], **tracking}
+        if tracking:
+            summary["announcements"] = result.announcements
         if source.kind == "manual-leads":
             summary["manual"] = True
             for job in candidates:
@@ -269,7 +277,7 @@ def refresh_source(source: Source, today: dt.date, now: dt.datetime | None = Non
     except SOURCE_ERRORS as error:
         return source, {"source": source.name, "sourceKey": source.key, "url": source.url,
                         "status": "error", "examined": 0, "matches": 0,
-                        "issues": [type(error).__name__]}, [], set()
+                        "issues": [type(error).__name__], **tracking}, [], set()
 
 
 def reconcile(previous: list[dict], history: list[dict], scans: list, today: dt.date, now: dt.datetime | None = None):

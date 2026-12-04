@@ -56,6 +56,8 @@ class Posting:
     deadline_time: str = ""
     location_needs_check: bool = False
     verification_note: str = ""
+    startup: bool = False
+    flexible_work: bool = False
 
 
 @dataclass
@@ -63,6 +65,7 @@ class Batch:
     postings: list[Posting] = field(default_factory=list)
     examined: int = 0
     issues: list[str] = field(default_factory=list)
+    announcements: list[dict[str, str]] = field(default_factory=list)
 
 
 def greenhouse(board: str, name: str) -> Source:
@@ -87,6 +90,13 @@ NCU_BOARD = "https://careercenter.ncu.edu.tw/internship"
 NYCU_BOARD = "https://openhouse.osa.nycu.edu.tw/recruit_news/"
 NCCU_BOARD = "https://cd.nccu.edu.tw/domestic_internship/job"
 SC_BOARD = "https://jobs.standardchartered.com/"
+CAKE_INTERNS = "https://www.cake.me/jobs?job_types=internship&locations=Taipei%20City%2CTaiwan&locale=zh-TW"
+CAKE_FLEX = CAKE_INTERNS + "&remote=full_remote_work%2Cpartial_remote_work"
+FSC_JOBS = "https://www.fsc.gov.tw/ch/home.jsp?id=100&parentpath=0,2"
+CBC_JOBS = "https://www.cbc.gov.tw/tw/sp-onre-list-1.html"
+STAT_INTERNS = "https://www.stat.sinica.edu.tw/cht/index.php?code=list&ids=102"
+NTU_BDSRC = "https://bdsrc.ntu.edu.tw/zh_tw/news"
+IRISGO_CAREERS = "https://irisgo.ai/en/careers"
 SOURCES = (
     Source("taiwanjobs", "taipei", "台灣就業通（台北 12 區）", "https://data.gov.tw/dataset/44062",
            "https://free.taiwanjobs.gov.tw/webservice_taipei/Webservice.ashx"),
@@ -116,6 +126,13 @@ SOURCES = (
     greenhouse("worldquant", "WorldQuant"), greenhouse("agoda", "Agoda"),
     greenhouse("anthropic", "Anthropic"), greenhouse("mercari", "Mercari"),
     lever("shopback-2", "ShopBack"), lever("ninjavan", "Ninja Van"), lever("portcast", "Portcast"),
+    Source("market", "cake", "Cake｜台北與台灣遠端實習", CAKE_FLEX, CAKE_FLEX, True),
+    Source("market", "sudo", "SuDo Research Labs｜研究實習", "https://www.yourator.co/companies/sudoresearch", ""),
+    Source("watch", "fsc", "金管會｜徵才資訊", FSC_JOBS, FSC_JOBS),
+    Source("watch", "cbc", "央行｜徵才公告", CBC_JOBS, CBC_JOBS),
+    Source("watch", "sinica-stat", "中研院統計所｜暑期實習", STAT_INTERNS, STAT_INTERNS),
+    Source("watch", "ntu-bdsrc", "台大行資中心｜實習合作公告", NTU_BDSRC, NTU_BDSRC),
+    Source("watch", "irisgo", "IrisGo｜職缺", IRISGO_CAREERS, IRISGO_CAREERS),
 )
 
 
@@ -453,6 +470,9 @@ READERS = {"greenhouse": read_greenhouse, "lever": read_lever, "taiwanjobs": rea
 
 
 def read_source(source: Source, today: dt.date) -> Batch:
+    if source.kind in {"market", "watch"}:
+        from opportunity_sources import read_market, read_watch
+        return (read_market if source.kind == "market" else read_watch)(source, today)
     if source.kind in {"campus", "bank", "reviewed", "manual-leads", "workday"}:
         from recruiting_notices import NOTICE_READERS
         return NOTICE_READERS[source.kind](source, today)

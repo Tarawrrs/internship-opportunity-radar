@@ -75,6 +75,8 @@ h3 { font-size: 1rem; font-weight: 720; line-height: 1.4; }
 .tag.warn { color: var(--warn); background: var(--warn-bg); }
 .row-detail { font-size: .86rem; margin-top: .34rem; color: var(--muted); }
 .subnav { margin-bottom: .85rem; }
+.career-tabs, .quick-links { display: flex; flex-wrap: wrap; gap: .4rem; }
+.quick-links { justify-content: flex-end; }
 .subnav a { border: 1px solid var(--line); background: var(--paper); }
 .subnav a[aria-current] { border-color: #bdddd4; }
 
@@ -119,6 +121,8 @@ summary { cursor: pointer; color: var(--teal-dark); font-weight: 650; }
 .source-row { align-items: baseline; justify-content: space-between; font-size: .87rem; }
 .source-row .tag { flex-shrink: 0; }
 .source-row p { font-size: .78rem; }
+.tracking-panel { margin: 1rem 0; }
+.source-announcements { margin: .35rem 0 0; padding-inline-start: 1.15rem; }
 .footer { display: flex; flex-wrap: wrap; gap: .55rem 1.1rem; padding: 1.05rem 0 1.45rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .8rem; }
 .footer span { margin-left: auto; }
 

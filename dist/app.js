@@ -6,6 +6,11 @@ const timeZone = "Asia/Taipei";
 const winterLabels = {
   "winter-only": "寒假限定", extends: "寒假開始、延續到學期", flexible: "起聘或結束日待確認",
 };
+const careerRoutes = {
+  career: ["active", "winter"], startup: ["active", "all", "startup"],
+  "flexible-work": ["active", "flexible-work"], "career-new": ["new", "all"],
+  archive: ["archive", "all"], "winter-review": ["review", "winter"],
+};
 const actionLabels = { saved: "收藏", applied: "已申請", dismissed: "略過" };
 const state = {
   career: null, academic: null, actions: loadActions(), route: "", paperLimit: 20, feedbackTimer: 0,
@@ -144,7 +149,7 @@ function renderOverview() {
   $("overview-papers").innerHTML = (state.academic?.papers || []).slice(0, 3).map(item => paperRow(item, true)).join("") ||
     empty(state.academic ? "目前沒有新研究紀錄。" : "讀取研究紀錄中。");
   const jobs = (state.career?.jobs || []).filter(job => isOpen(job, today) && state.actions[job.id] !== "dismissed");
-  const winter = jobs.filter(isWinter).sort(compareDeadlines);
+  const winter = jobs.filter(isWinter).sort(compareSchedule);
   const winterReview = (state.career?.review || []).filter(job => isOpen(job, today) && isWinter(job) && state.actions[job.id] !== "dismissed");
   const firstSeen = jobs.filter(job => wasRecentlyFound(job, today)).sort(compareDiscovery);
   const year = state.career?.meta.winter_year;
@@ -195,6 +200,16 @@ function compareDiscovery(a, b) {
   return (b.firstSeen || "").localeCompare(a.firstSeen || "") || compareDeadlines(a, b);
 }
 
+function compareSchedule(a, b) {
+  const rank = job => {
+    if (isWinter(job) && job.winterStatus === "winter-only") return 0;
+    if (job.flexibleWork) return 1;
+    if (isWinter(job) && job.winterStatus === "flexible") return 2;
+    return 3;
+  };
+  return rank(a) - rank(b) || compareDeadlines(a, b);
+}
+
 function wasRecentlyFound(job, today) {
   const elapsed = Date.parse(today) - Date.parse(job.firstSeen);
   return elapsed >= 0 && elapsed < 7 * 86400000;
@@ -215,6 +230,8 @@ function jobCard(job, archived, showActions) {
     tag(job.track === "research" ? "研究型" : "商業型"),
     job.jobType && tag(job.jobType),
     isWinter(job) && tag(winterLabels[job.winterStatus], "accent"),
+    job.startup && tag("新創／成長公司"),
+    job.flexibleWork && tag("彈性／少量工時", "accent"),
     job.verificationStatus === "pending" && !archived && tag("待查核", "warn"),
     archived && tag("歷史紀錄"),
   ];
@@ -266,19 +283,24 @@ function renderCareer() {
       review: active && review && status !== "dismissed", active: active && !review && status !== "dismissed",
       new: active && !review && status !== "dismissed" && wasRecentlyFound(job, today),
     };
-    const season = controls.season === "all" || (isWinter(job) && (controls.season === "winter" || job.winterStatus === controls.season));
-    const track = !controls.track || controls.track === (job.track === "research" ? "research" : "business");
+    const season = controls.season === "all" || (controls.season === "flexible-work" && job.flexibleWork) ||
+      (isWinter(job) && (controls.season === "winter" || job.winterStatus === controls.season));
+    const track = !controls.track || (controls.track === "startup" ? job.startup :
+      controls.track === (job.track === "research" ? "research" : "business"));
     const location = !controls.location || job.locationKey === controls.location;
-    const text = [job.title, job.company, job.location, job.jobType, job.period, ...(job.skills || [])].join(" ").toLocaleLowerCase();
+    const text = [job.title, job.company, job.location, job.jobType, job.period, job.note, ...(job.skills || [])].join(" ").toLocaleLowerCase();
     return lists[controls.list] && season && track && location && text.includes(controls.query);
   });
-  const sorting = { deadline: compareDeadlines, new: compareDiscovery, fit: (a, b) => (b.score || 0) - (a.score || 0) };
+  const sorting = { schedule: compareSchedule, deadline: compareDeadlines, new: compareDiscovery,
+    fit: (a, b) => (b.score || 0) - (a.score || 0) };
   if (controls.list !== "archive") shown.sort(sorting[controls.sort]);
   $("job-list-heading").textContent = $("job-state").selectedOptions[0].textContent;
   $("job-count").textContent = data ? `${shown.length} 筆` : "";
   const year = data?.meta.winter_year;
   let note = "收藏、已申請和略過狀態儲存在這個瀏覽器。";
-  if (year && controls.season !== "all") {
+  if (controls.season === "flexible-work") {
+    note = "公告有可協調的排班或較少工時。每週時數、到班日與最短期間以原公告為準。";
+  } else if (year && controls.season !== "all") {
     note = year === 2027 ? "2027 寒假依台大行事曆（12/28–2/19）。" : `${year} 寒假以 1–2 月估計。`;
   }
   $("career-note").textContent = note;
@@ -290,10 +312,17 @@ function renderCareer() {
 function sourceRow(source) {
   const status = source.manual ? "人工查核" : { ok: "已讀取", partial: "部分讀取", error: "讀取失敗" }[source.status] || "無狀態";
   const found = source.group ? source.matches : (source.active || 0);
-  const count = source.manual ? `待查核 ${source.review || 0} 筆` : source.status === "error" ? "" : `讀取 ${source.examined || 0} 筆 · 收錄 ${found || 0} 筆`;
+  const announcements = source.announcements || [];
+  const count = source.status === "error" ? "" : source.watch ?
+    (announcements.length ? `${announcements.length} 則候選公告` : "本輪未見新一屆實習公告") :
+    source.manual ? `待查核 ${source.review || 0} 筆` : `讀取 ${source.examined || 0} 筆 · 收錄 ${found || 0} 筆`;
   const issues = (source.issues || []).join("；");
   return `<div class="row source-row">
-    <div class="row-main">${link(source.url, source.source, "row-title")}<p class="meta">${meta([count, issues])}</p></div>
+    <div class="row-main">${link(source.url, source.source, "row-title")}<p class="meta">${meta([count, issues])}</p>
+      ${source.note ? `<p class="meta">${escapeHtml(source.note)}</p>` : ""}
+      ${announcements.length ? `<ul class="source-announcements">${announcements.map(item =>
+        `<li>${link(item.url, item.title)}</li>`).join("")}</ul>` : ""}
+    </div>
     ${tag(status, source.status === "ok" ? "accent" : "warn")}
   </div>`;
 }
@@ -316,7 +345,9 @@ function renderSources() {
   $("scan-label").textContent = !timestamp ? "掃描紀錄" :
     overdue ? "資料逾時 · 查看紀錄" : scheduleOverdue ? "排程逾時 · 查看紀錄" :
     sourceIssues ? `${sourceIssues} 個來源異常` : !schedule ? "排程待驗證" : `${trigger} ${scanTime(timestamp)}`;
-  $("job-sources").innerHTML = careerSources.map(sourceRow).join("") || empty("尚無職涯來源紀錄。");
+  $("job-sources").innerHTML = careerSources.filter(source => !source.watch).map(sourceRow).join("") || empty("尚無職涯來源紀錄。");
+  $("recruitment-sources").innerHTML = careerSources.filter(source => source.watch).map(sourceRow).join("") ||
+    empty("尚無招募追蹤紀錄。");
   $("academic-sources").innerHTML = academicSources.map(sourceRow).join("") || empty("尚無學術來源紀錄。");
   const history = (career?.history || []).map(run => `<tr>
     <td>${escapeHtml(scanTime(run.finished))}</td><td>${eventLabel(run)}</td>
@@ -335,26 +366,33 @@ function renderSources() {
   `;
 }
 
+function applyCareerRoute(name) {
+  const [list, season, track = ""] = careerRoutes[name];
+  $("job-state").value = list;
+  $("job-season").value = season;
+  $("job-track").value = track;
+}
+
 function route() {
   const fragment = location.hash.slice(1);
   if (fragment === "main") return;
-  const careerRoutes = { career: ["active", "winter"], "career-new": ["new", "all"],
-    archive: ["archive", "all"], "winter-review": ["review", "winter"] };
-  const valid = ["overview", "events", "papers", "sources", ...Object.keys(careerRoutes)];
+  const valid = ["overview", "events", "papers", "sources", "tracking", ...Object.keys(careerRoutes)];
   const next = valid.includes(fragment) ? fragment : "overview";
   if (next === state.route) return;
   const old = state.route;
   state.route = next;
-  const page = ["events", "papers"].includes(next) ? "academic" : careerRoutes[next] ? "career" : next;
+  const page = ["events", "papers"].includes(next) ? "academic" : careerRoutes[next] ? "career" :
+    next === "tracking" ? "sources" : next;
   for (const view of document.querySelectorAll("[data-view]")) view.hidden = view.dataset.view !== page;
   setCurrent("[data-nav]", "nav", page);
+  setCurrent("[data-career]", "career", next);
   if (page === "career") {
-    const [list, season] = careerRoutes[next];
-    $("job-state").value = list;
-    $("job-season").value = season;
+    applyCareerRoute(next);
   }
   render();
-  if (old) {
+  if (next === "tracking") {
+    $("tracking-heading").focus();
+  } else if (old) {
     $(`${page}-heading`).focus({ preventScroll: true });
     window.scrollTo(0, 0);
   }
@@ -364,7 +402,7 @@ function render() {
   renderSources();
   if (state.route === "overview") renderOverview();
   else if (["events", "papers"].includes(state.route)) renderAcademic();
-  else if (["career", "career-new", "archive", "winter-review"].includes(state.route)) renderCareer();
+  else if (careerRoutes[state.route]) renderCareer();
 }
 
 async function readData(file) {
@@ -459,9 +497,8 @@ document.addEventListener("click", event => {
   if (target === "#main") return;
   event.preventDefault();
   if (location.hash !== target) history.pushState(null, "", target);
-  if (target === "#career" && state.route === "career") {
-    $("job-state").value = "active";
-    $("job-season").value = "winter";
+  if (target === `#${state.route}` && careerRoutes[state.route]) {
+    applyCareerRoute(state.route);
     renderCareer();
   }
   route();

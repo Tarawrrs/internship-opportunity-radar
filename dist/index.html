@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#f5f7f8">
   <meta name="description" content="台大與中研院學術活動、經濟與語言學新研究、台北和台灣可遠端的實習及研究機會。">
   <title>學術與職涯資訊中心</title>
-  <link rel="stylesheet" href="./style.css?v=1">
-  <script src="./app.js?v=5" defer></script>
+  <link rel="stylesheet" href="./style.css?v=2">
+  <script src="./app.js?v=6" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">跳至主要內容</a>
@@ -41,7 +41,10 @@
         <section class="panel">
           <div class="panel-heading">
             <div><h2>寒假機會與截止日</h2><p><span id="winter-overview"></span><a id="winter-review-link" href="#winter-review" hidden></a></p></div>
-            <a class="section-link" href="#career">全部寒假機會 <span aria-hidden="true">→</span></a>
+            <div class="quick-links">
+              <a class="section-link" href="#career">寒假機會 <span aria-hidden="true">→</span></a>
+              <a class="section-link" href="#startup">新創實習 <span aria-hidden="true">→</span></a>
+            </div>
           </div>
           <div id="overview-jobs" class="rows"></div>
         </section>
@@ -85,12 +88,19 @@
       <div class="page-heading">
         <div><h1 id="career-heading" tabindex="-1">職涯</h1><p>台北實體／混合辦公，或可從台灣全遠端</p></div>
       </div>
+      <nav class="subnav career-tabs" aria-label="職涯分類">
+        <a href="#career" data-career="career">寒假機會</a>
+        <a href="#startup" data-career="startup">新創與成長公司</a>
+        <a href="#flexible-work" data-career="flexible-work">彈性／少量工時</a>
+        <a href="#tracking">招募追蹤</a>
+      </nav>
       <div class="filters career-filters" role="search" aria-label="篩選職缺">
         <label class="search"><span>搜尋</span><input type="search" id="job-query" placeholder="職稱、雇主或技能"></label>
-        <label><span>職務類型</span><select id="job-track"><option value="">全部類型</option><option value="research">研究型</option><option value="business">商業型</option></select></label>
-        <label><span>實習期間</span><select id="job-season">
+        <label><span>職務類型</span><select id="job-track"><option value="">全部類型</option><option value="research">研究型</option><option value="business">商業型</option><option value="startup">新創與成長公司</option></select></label>
+        <label><span>期間／排班</span><select id="job-season">
           <option value="winter">寒假機會</option><option value="winter-only">寒假限定</option>
           <option value="extends">寒假開始、延續到學期</option><option value="flexible">起聘或結束日待確認</option>
+          <option value="flexible-work">彈性／少量工時</option>
           <option value="all">所有期間</option>
         </select></label>
         <label><span>工作位置</span><select id="job-location"><option value="">全部位置</option><option value="taipei">台北</option><option value="remote">台灣可全遠端</option></select></label>
@@ -99,7 +109,7 @@
           <option value="saved">收藏</option><option value="applied">已申請</option><option value="dismissed">已略過</option>
           <option value="archive">Archive／歷史紀錄</option>
         </select></label>
-        <label><span>排序</span><select id="job-sort"><option value="deadline">截止日優先</option><option value="new">新發現優先</option><option value="fit">契合度優先</option></select></label>
+        <label><span>排序</span><select id="job-sort"><option value="schedule">期間／排班優先</option><option value="deadline">截止日優先</option><option value="new">新發現優先</option><option value="fit">契合度優先</option></select></label>
       </div>
       <p class="filter-note" id="career-note"></p>
       <div class="results-head"><h2 id="job-list-heading">目前機會</h2><span id="job-count" aria-live="polite"></span></div>
@@ -112,6 +122,10 @@
         <button class="button" id="reload" type="button">讀取已發布的資料</button>
       </div>
       <div id="source-scan-summary" class="panel scan-summary"></div>
+      <section id="recruitment-tracking" class="panel tracking-panel" aria-labelledby="tracking-heading">
+        <div class="panel-heading"><h2 id="tracking-heading" tabindex="-1">招募追蹤</h2></div>
+        <div id="recruitment-sources" class="rows"></div>
+      </section>
       <div class="dashboard sources-grid">
         <section class="panel">
           <div class="panel-heading"><h2>職涯來源</h2></div>
