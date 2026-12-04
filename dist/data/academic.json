@@ -18,6 +18,23 @@
       ]
     },
     {
+      "id": "b847ad6efa124a64957e",
+      "title": "第五屆實驗設計與分析國際研討會暨鄭清水院士紀念研討會",
+      "date": "2026-12-05",
+      "time": "09:00",
+      "endTime": "17:20",
+      "venue": "",
+      "speaker": "",
+      "url": "https://www.sinica.edu.tw/calendar_content/57/7579",
+      "type": "演講／研討會",
+      "institution": "中研院",
+      "sourceKey": "sinica-calendar",
+      "sourceName": "中研院近期活動",
+      "topics": [
+        "實驗／行為經濟"
+      ]
+    },
+    {
       "id": "52c9facbf8b45b9ba23a",
       "title": "Consistent Moment Selection Procedures for Many Moments",
       "date": "2026-12-07",
@@ -83,6 +100,23 @@
       "sourceName": "中研院語言所",
       "topics": [
         "語言學"
+      ]
+    },
+    {
+      "id": "4aca26090eb0a9ecfd1b",
+      "title": "Charitable Giving in Wartime: Evidence from Ukraine's War Fundraising",
+      "date": "2026-12-09",
+      "time": "09:00",
+      "endTime": "",
+      "venue": "Online",
+      "speaker": "Professor Andrew Kosenko",
+      "url": "https://www.econ.sinica.edu.tw/4d49b1b1-d551-4956-84a5-6bbf392d8417/posts/8602",
+      "type": "演講／研討會",
+      "institution": "中研院",
+      "sourceKey": "sinica-econ-seminars",
+      "sourceName": "中研院經濟所",
+      "topics": [
+        "其他學術活動"
       ]
     },
     {
@@ -193,8 +227,26 @@
       "date": "2026-12-10",
       "time": "13:30",
       "endTime": "15:00",
-      "venue": "COSS 402",
+      "venue": "社科402",
       "speaker": "Nghiem Huynh (University of Oklahoma)",
+      "url": "https://econ.ntu.edu.tw/archives/18955",
+      "type": "演講／研討會",
+      "institution": "台大",
+      "sourceKey": "ntu-econ-seminars",
+      "sourceName": "台大經濟系",
+      "topics": [
+        "個體經濟",
+        "應用個經"
+      ]
+    },
+    {
+      "id": "d49421de1e8476f01cfb",
+      "title": "Reputation with Frequent Actions",
+      "date": "2026-12-10",
+      "time": "13:30",
+      "endTime": "15:00",
+      "venue": "社科608",
+      "speaker": "個/Allen Vong (National University of Singapore)",
       "url": "https://econ.ntu.edu.tw/archives/18955",
       "type": "演講／研討會",
       "institution": "台大",
@@ -256,21 +308,21 @@
       ]
     },
     {
-      "id": "2a548a04f87c2d409891",
-      "title": "Applied Economics Workshop – Environmental Keynote: “Reducing Chemical Dependence Through Biological Control: A Randomized Controlled Trial of Nature-Based Solutions”",
+      "id": "0933d846695bfd935dda",
+      "title": "Applied Economics Workshop – Keynote: “Reducing Chemical Dependence Through Biological Control: A Randomized Controlled Trial of Nature-Based Solutions”",
       "date": "2026-12-15",
       "time": "08:30",
       "endTime": "10:30",
       "venue": "線上｜活動公告",
-      "speaker": "Eyal Frank (University of Chicago)",
+      "speaker": "Eyal Frank (Harris School of Public Policy, UChicago)",
       "url": "https://econ.ntu.edu.tw/archives/18955",
       "type": "演講／研討會",
       "institution": "台大",
       "sourceKey": "ntu-econ-seminars",
       "sourceName": "台大經濟系",
       "topics": [
-        "實驗／行為經濟",
-        "應用個經"
+        "應用個經",
+        "實驗／行為經濟"
       ]
     },
     {
@@ -330,8 +382,26 @@
       "date": "2026-12-17",
       "time": "13:30",
       "endTime": "15:00",
-      "venue": "COSS 402 *Co-organized by CRETA",
+      "venue": "社科402",
       "speaker": "Hongsong Zhang (University of Hong Kong)",
+      "url": "https://econ.ntu.edu.tw/archives/18955",
+      "type": "演講／研討會",
+      "institution": "台大",
+      "sourceKey": "ntu-econ-seminars",
+      "sourceName": "台大經濟系",
+      "topics": [
+        "個體經濟",
+        "應用個經"
+      ]
+    },
+    {
+      "id": "d353598d55b6c4aa3faa",
+      "title": "The Organizational Effects of Artificial Intelligence",
+      "date": "2026-12-17",
+      "time": "13:30",
+      "endTime": "15:00",
+      "venue": "社科608(CRETA協辦)",
+      "speaker": "個/Alvin Chen (Stockholm School of Economics)",
       "url": "https://econ.ntu.edu.tw/archives/18955",
       "type": "演講／研討會",
       "institution": "台大",
@@ -428,6 +498,24 @@
     }
   ],
   "papers": [
+    {
+      "id": "f222012fb4a36df62012",
+      "title": "Faruk Akkuş, David Embick & Mohammed A. Salih, Case and the Syntax of Argument Indexation: Sorani Kurdish and Beyond (Oxford Studies in Theoretical Linguistics 88 ). Oxford: Oxford University Press, 2025. Pp. xiii + 326.",
+      "date": "2026-12-03",
+      "dateLabel": "出版日期",
+      "url": "https://doi.org/10.1017/s0022226726101534",
+      "type": "期刊紀錄",
+      "authors": [
+        "Seda Öztürk"
+      ],
+      "sourceName": "Journal of Linguistics",
+      "sourceKeys": [
+        "0022-2267"
+      ],
+      "topics": [
+        "語言學"
+      ]
+    },
     {
       "id": "19720a8bf7998e3e9831",
       "title": "Language change in a substance-free framework",
@@ -3929,26 +4017,6 @@
       "topics": [
         "應用個經"
       ]
-    },
-    {
-      "id": "2a4c1cdbdcd2290bfe8c",
-      "title": "Strategic Complementarity and Persistence in Linear-Quadratic Mean Field Games",
-      "date": "2026-11-02",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:nbr:nberwo:35892",
-      "type": "工作論文",
-      "authors": [
-        "Fernando E. Alvarez",
-        "David Argente"
-      ],
-      "sourceName": "RePEc NEP · Game Theory",
-      "sourceKeys": [
-        "nep-gth"
-      ],
-      "topics": [
-        "賽局理論"
-      ],
-      "stale": false
     }
   ],
   "sources": [
@@ -3957,8 +4025,8 @@
       "source": "台大經濟系",
       "url": "https://econ.ntu.edu.tw/",
       "group": "events",
-      "examined": 674,
-      "matches": 7,
+      "examined": 676,
+      "matches": 10,
       "issues": [],
       "status": "ok"
     },
@@ -3987,8 +4055,8 @@
       "source": "中研院經濟所",
       "url": "https://www.econ.sinica.edu.tw/pages/29",
       "group": "events",
-      "examined": 24,
-      "matches": 8,
+      "examined": 25,
+      "matches": 9,
       "issues": [],
       "status": "ok"
     },
@@ -4008,7 +4076,7 @@
       "url": "https://www.sinica.edu.tw/#Calendars",
       "group": "events",
       "examined": 12,
-      "matches": 0,
+      "matches": 1,
       "issues": [],
       "status": "ok"
     },
@@ -4121,6 +4189,6 @@
     "應用個經",
     "語言學"
   ],
-  "last_scan_attempt": "2026-12-04T01:16:43.076874Z",
-  "run_id": "47241785743"
+  "last_scan_attempt": "2026-12-04T15:25:15.769002Z",
+  "run_id": "47364321397"
 }
