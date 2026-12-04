@@ -3,8 +3,10 @@ from dataclasses import replace
 from html import escape
 import unittest
 from unittest.mock import patch
+from urllib.error import HTTPError
 
 from job_sources import SOURCES, Posting, deadline_in, parse_taiwanjobs, read_rss, sinica_fields
+from opportunity_sources import YOURATOR_URL, SUDO_PINNED
 from refresh_jobs import make_job, reconcile, refresh_source
 from winter_rules import winter_details
 
@@ -13,6 +15,7 @@ NTU = next(s for s in SOURCES if s.board == "ntu-econ")
 APP = next(s for s in SOURCES if s.board == "appier")
 REMOTE = next(s for s in SOURCES if s.kind == "himalayas")
 PORTCAST = next(s for s in SOURCES if s.board == "portcast")
+SUDO = next(s for s in SOURCES if s.board == "sudo")
 
 
 class DiscoveryTest(unittest.TestCase):
@@ -46,6 +49,24 @@ class DiscoveryTest(unittest.TestCase):
         active, review, archive, *_ = reconcile(review, [], [(NTU, {"status": "ok"}, [], set())], TODAY + timedelta(days=3))
         self.assertEqual((len(active), len(review), len(archive)), (0, 0, 1))
         self.assertIn("截止日", archive[0]["archiveReason"])
+
+    def test_blocked_post_keeps_manual_check_date_and_closed_post_is_not_restored(self):
+        url, closed_url = (YOURATOR_URL + path for path in SUDO_PINNED)
+        checked = TODAY - timedelta(days=1)
+        posting = Posting("market-post", "Research Intern", "Testing", url, "台北市",
+                          commitment="intern", checked_manually=checked)
+
+        def unavailable(link):
+            raise HTTPError(link, 410 if link == closed_url else 403, "Unavailable", None, None)
+
+        with patch("opportunity_sources.fetch_text", side_effect=unavailable), \
+             patch("opportunity_sources.reviewed_market_postings", return_value={url: posting, closed_url: posting}):
+            scan = refresh_source(SUDO, TODAY)
+        active, _, _, _, _, summaries = reconcile([], [], [scan], TODAY)
+        self.assertEqual(summaries[0]["manual_matches"], 1)
+        self.assertEqual(summaries[0]["status"], "partial")
+        self.assertTrue(active[0]["checkedManually"])
+        self.assertEqual(active[0]["lastSeen"], checked.isoformat())
 
     def test_employer_location_overrules_remote_aggregator(self):
         lead = Posting("lead", "Data Analyst Intern", "Portcast", REMOTE.url, "Remote — Taiwan",

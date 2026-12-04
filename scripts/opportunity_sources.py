@@ -5,6 +5,7 @@ from dataclasses import replace
 import datetime as dt
 import html
 import json
+from pathlib import Path
 import re
 from urllib.error import HTTPError
 from urllib.parse import urljoin, urlsplit
@@ -13,6 +14,7 @@ from job_sources import Batch, Posting, SOURCE_ERRORS, clean_html, date_value, f
 
 ANCHOR = r"""<a\b[^>]*\bhref=["']([^"']+)["'][^>]*>(.*?)</a>"""
 STRUCTURED = r"""<script\b[^>]*type=["']application/ld\+json["'][^>]*>(.*?)</script>"""
+CAKE_PAYLOAD = r"""<script\b[^>]*id=["']__NEXT_DATA__["'][^>]*>(.*?)</script>"""
 INTERNSHIP = re.compile(r"實習|見習|學生.{0,10}工讀|\bintern(?:ship)?\b", re.I)
 RELEVANT = re.compile(
     r"分析|資料|數據|研究|策略|企劃|產品|專案|市場|行銷|營運|永續|電商|風險|財務|"
@@ -39,6 +41,7 @@ CAKE_PINNED = (
     "unme-design/jobs/podcast-intern-4f0",
 )
 SUDO_PINNED = ("sudoresearch/jobs/46536", "sudoresearch/jobs/26012")
+REVIEWED_POSTINGS = Path(__file__).with_name("reviewed_market_postings.json")
 MARKET_NOTES = {
     TAIWANBAR: {
         "period": "預計 2027/1/4 到職 · 每週 15–20 小時、進辦 2 天 · 至少 3 個月",
@@ -73,6 +76,7 @@ MARKET_NOTES = {
     "sudoresearch/jobs/46536": {
         "period": "學期每週至少 2–3 天 · 工時可談，部分可遠端",
         "note": "量化市場狀態、資料分析和策略驗證。偏交易研究，需能完成研究題與現場報告。",
+        "workplace": "hybrid",
         "flexible_work": True,
     },
     "sudoresearch/jobs/26012": {
@@ -134,6 +138,7 @@ def structured_posting(url):
         page = fetch_text(url)
     except HTTPError as error:
         if error.code in {404, 410}:
+            error.close()
             return None
         raise
     entries = [json.loads(raw) for raw in re.findall(STRUCTURED, page, re.S | re.I)]
@@ -156,6 +161,14 @@ def structured_posting(url):
         ))) for address in addresses
     )).strip(" /")
     workplace = ""
+    updated = None
+    if url.startswith(CAKE_URL) and (match := re.search(CAKE_PAYLOAD, page, re.S | re.I)):
+        details = json.loads(match[1]).get("props", {}).get("pageProps", {}).get("job") or {}
+        if details.get("aasm_state", "listed") != "listed":
+            return None
+        updated = date_value(details.get("content_updated_at"))
+        if details.get("remote") in {"partial_remote_work", "optional_remote_work"}:
+            workplace = "hybrid"
     if entry.get("jobLocationType") == "TELECOMMUTE":
         areas = entry.get("applicantLocationRequirements") or []
         if isinstance(areas, dict):
@@ -165,19 +178,44 @@ def structured_posting(url):
         workplace = "remote"
     elif re.search(r"混合式工作|部分遠端|partial remote|hybrid work", description, re.I):
         workplace = "hybrid"
-    path = urlsplit(url).path.split("/companies/", 1)[1]
-    employer = path.split("/")[0].lower()
     deadline = date_value(entry.get("validThrough"))
     # Some boards use a sentinel year to represent an unspecified closing date.
     if deadline and deadline.year >= 2099:
         deadline = None
+    return market_posting(url, title, entry["hiringOrganization"]["name"], location, description,
+                          workplace=workplace, posted=date_value(entry.get("datePosted")),
+                          deadline=deadline, updated=updated)
+
+
+def market_posting(url, title, company, location, description, **fields):
+    path = urlsplit(url).path.split("/companies/", 1)[1]
+    employer = path.split("/")[0].lower()
     key = "cake" if url.startswith(CAKE_URL) else "yourator"
     posting = Posting(
-        f"{key}-{path}", title, entry["hiringOrganization"]["name"], url, location,
-        description, commitment="intern", workplace=workplace, posted=date_value(entry.get("datePosted")),
-        deadline=deadline, startup=employer in STARTUPS, flexible_work=bool(FLEXIBLE_WORK.search(description)),
+        f"{key}-{path}", title, company, url, location, description, commitment="intern",
+        startup=employer in STARTUPS, flexible_work=bool(FLEXIBLE_WORK.search(description)), **fields,
     )
-    return replace(posting, **MARKET_NOTES.get(path, {}))
+    return replace(posting, **MARKET_NOTES.get(path.lower(), {}))
+
+
+def reviewed_market_postings(today):
+    data = json.loads(REVIEWED_POSTINGS.read_text(encoding="utf-8"))
+    checked = dt.date.fromisoformat(data["checked"])
+    if not 0 <= (today - checked).days < 7:
+        return {}
+    return {
+        url: market_posting(url, role["title"], role["company"], role["location"], role["summary"],
+                            workplace=role.get("workplace", ""), posted=date_value(role.get("posted")),
+                            updated=date_value(role.get("updated")), checked_manually=checked)
+        for url, role in data["postings"].items()
+    }
+
+
+def source_issue(error):
+    if isinstance(error, HTTPError):
+        error.close()
+        return f"HTTP {error.code}"
+    return type(error).__name__
 
 
 def read_market(source, today):
@@ -190,11 +228,12 @@ def read_market(source, today):
             if not candidates:
                 raise ValueError("No job links in the public listing")
         except SOURCE_ERRORS as error:
-            result.issues.append(f"刊登清單：{type(error).__name__}")
+            result.issues.append(f"刊登清單：{source_issue(error)}")
             candidates = {}
         urls = list(dict.fromkeys(pinned + list(candidates)))[:26]
     else:
         urls = [YOURATOR_URL + path for path in SUDO_PINNED]
+    reviewed = reviewed_market_postings(today)
     with ThreadPoolExecutor(max_workers=5) as workers:
         for url, pending in zip(urls, [workers.submit(structured_posting, url) for url in urls]):
             try:
@@ -203,9 +242,9 @@ def read_market(source, today):
                 if post:
                     result.postings.append(post)
             except SOURCE_ERRORS as error:
-                result.issues.append(f"{urlsplit(url).path.rsplit('/', 1)[-1]}：{type(error).__name__}")
-    if not result.examined and result.issues:
-        raise ValueError("Could not read any posting")
+                result.issues.append(f"{urlsplit(url).path.rsplit('/', 1)[-1]}：{source_issue(error)}")
+                if url in reviewed:
+                    result.postings.append(reviewed[url])
     return result
 
 

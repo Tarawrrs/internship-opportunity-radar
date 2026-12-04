@@ -221,9 +221,10 @@ function jobCard(job, archived, showActions) {
     ${Object.entries(actionLabels).filter(([key]) => !archived || key === status).map(([key, label]) =>
       `<button type="button" class="action" data-job="${escapeHtml(job.id)}" data-action="${key}" aria-pressed="${status === key}">${label}</button>`).join("")}
   </div>`;
+  const checkedManually = job.checkedManually || job.sourceKey?.startsWith("manual-leads:");
   const dates = [
     job.postedAt && `刊登 ${job.postedAt}`, job.firstSeen && `首次找到 ${job.firstSeen}`,
-    job.sourceKey?.startsWith("manual-leads:") ? job.checked && `人工查核 ${job.checked}` : job.lastSeen && `最後查到 ${job.lastSeen}`,
+    checkedManually ? job.checked && `人工查核 ${job.checked}` : job.lastSeen && `最後查到 ${job.lastSeen}`,
     job.sourceUpdatedAt && !job.sourceKey?.startsWith("manual-leads:") && `來源更新 ${job.sourceUpdatedAt}`,
   ];
   const tags = [
@@ -232,6 +233,7 @@ function jobCard(job, archived, showActions) {
     isWinter(job) && tag(winterLabels[job.winterStatus], "accent"),
     job.startup && tag("新創／成長公司"),
     job.flexibleWork && tag("彈性／少量工時", "accent"),
+    job.checkedManually && !archived && tag(`人工查核 ${job.checked}`),
     job.verificationStatus === "pending" && !archived && tag("待查核", "warn"),
     archived && tag("歷史紀錄"),
   ];
@@ -317,8 +319,9 @@ function sourceRow(source) {
     (announcements.length ? `${announcements.length} 則候選公告` : "本輪未見新一屆實習公告") :
     source.manual ? `待查核 ${source.review || 0} 筆` : `讀取 ${source.examined || 0} 筆 · 收錄 ${found || 0} 筆`;
   const issues = (source.issues || []).join("；");
+  const manual = source.manual_matches ? `另有人工查核 ${source.manual_matches} 筆` : "";
   return `<div class="row source-row">
-    <div class="row-main">${link(source.url, source.source, "row-title")}<p class="meta">${meta([count, issues])}</p>
+    <div class="row-main">${link(source.url, source.source, "row-title")}<p class="meta">${meta([count, manual, issues])}</p>
       ${source.note ? `<p class="meta">${escapeHtml(source.note)}</p>` : ""}
       ${announcements.length ? `<ul class="source-announcements">${announcements.map(item =>
         `<li>${link(item.url, item.title)}</li>`).join("")}</ul>` : ""}

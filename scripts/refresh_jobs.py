@@ -179,6 +179,8 @@ def make_job(post: Posting, source: Source, today: dt.date, now: dt.datetime | N
         timing = f"公告截止：{iso(deadline)}。如提前額滿，以原公告為準。"
     elif post.rolling_open:
         timing = "公告採隨到隨審或額滿為止，投遞前確認尚有名額。"
+    elif post.checked_manually:
+        timing = "人工核對時原公告未列截止日，請見雇主最新招募狀態。"
     else:
         timing = "本輪仍列於招募清單，來源未提供明確截止日。"
 
@@ -218,7 +220,8 @@ def make_job(post: Posting, source: Source, today: dt.date, now: dt.datetime | N
         "skills": skills, "timing": timing, "eligibility": eligibility,
         "risk": ("從台灣全程線上仍須符合雇主的聘僱、工時與時區要求。"
                  if location["locationKey"] != "taipei" else "請核對每週工時、到班要求和實際分析／研究工作比重。"),
-        "checked": iso(today), "postedAt": iso(post.posted), "sourceUpdatedAt": iso(post.updated),
+        "checked": iso(post.checked_manually or today), "checkedManually": bool(post.checked_manually),
+        "postedAt": iso(post.posted), "sourceUpdatedAt": iso(post.updated),
         "deadline": iso(deadline), "deadlineTime": cutoff, "verificationStatus": status, "verificationNote": reason,
     }
 
@@ -262,11 +265,13 @@ def refresh_source(source: Source, today: dt.date, now: dt.datetime | None = Non
     try:
         result = read_source(source, today)
         candidates = [job for post in result.postings if (job := make_job(post, source, today, now))]
-        status = "partial" if result.issues else "ok"
+        status = ("partial" if result.examined else "error") if result.issues else "ok"
         summary = {"source": source.name, "sourceKey": source.key, "url": source.url, "status": status,
                    "examined": result.examined, "matches": len(candidates), "issues": result.issues[:12], **tracking}
         if tracking:
             summary["announcements"] = result.announcements
+        if source.kind == "market":
+            summary["manual_matches"] = sum(job["checkedManually"] for job in candidates)
         if source.kind == "manual-leads":
             summary["manual"] = True
             for job in candidates:
@@ -303,7 +308,7 @@ def reconcile(previous: list[dict], history: list[dict], scans: list, today: dt.
                 campus_keys.add(key)
             old = previous_by_id.get(job["id"]) or archived.get(job["id"], {})
             job["firstSeen"] = old.get("firstSeen") or old.get("checked") or iso(today)
-            job["lastSeen"] = job["checked"] if src.kind == "manual-leads" else iso(today)
+            job["lastSeen"] = job["checked"] if src.kind == "manual-leads" or job.get("checkedManually") else iso(today)
             job["status"] = "active" if job["verificationStatus"] == "confirmed" else "review"
             current[job["id"]] = job
             archived.pop(job["id"], None)

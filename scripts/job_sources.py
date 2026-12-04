@@ -58,6 +58,7 @@ class Posting:
     verification_note: str = ""
     startup: bool = False
     flexible_work: bool = False
+    checked_manually: dt.date | None = None
 
 
 @dataclass
