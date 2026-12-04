@@ -132,7 +132,7 @@ def add_listing_notes(post):
         return replace(
             post, flexible_work=True,
             period="起聘彈性，2027/1/1 前為佳 · 初聘 3 個月 · 台大或遠距",
-            note="做歷史資料清理、OCR、資料串聯與 R／GIS。純寒假需與老師談妥縮短期間。",
+            note="台灣經濟史、都市計畫與區域發展。做歷史資料清理、OCR、資料串聯與 R／GIS。純寒假需與老師談妥縮短期間。",
         )
     return post
 

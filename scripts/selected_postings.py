@@ -8,6 +8,8 @@ from job_sources import Batch, Posting, SOURCE_ERRORS, clean_html, fetch_text
 
 
 VERIFIED_ON = date(2026, 12, 4)
+TOPIC_NOTICES_CHECKED = date(2026, 12, 5)
+MAPS_PROJECT_ID = "a78aee97-c92d-4837-b1da-10c361e4d2de"
 POSTINGS = {
     "sinica-econ": (
         (
@@ -98,14 +100,81 @@ POSTINGS = {
             ("Product Copywriter Intern", "至少三個工作天", "Taipei, Taiwan"),
         ),
     ),
+    "interdisciplinary": (
+        (
+            Posting(
+                "sinica-gis-20261130", "空間資訊與永續決策｜碩士獎助生", "中研院人社中心 GIS 專題中心",
+                "https://gis.rchss.sinica.edu.tw/recruit_20261130/", "台北市南港區中研院人社中心",
+                "地理資訊科學、空間分析與永續政策決策支援。",
+                commitment="research-award", posted=date(2026, 11, 30), deadline=date(2026, 12, 20),
+                flexible_work=True, winter_status="extends",
+                period="原訂 2027/1/1 起至 12/31 · 實際到職日為準 · 原則平均每週至少 1 天到院",
+                note="兩名。做地理知識基礎設施或永續決策支援，與論文方向相關者優先。每月獎助 NT$10,000–18,000，公告另列兼職酬金合計上限。",
+                eligibility="國內在學碩士、不限科系、須具中華民國國籍且無專職工作。附碩士論文計畫書，推薦信選附。",
+            ),
+            ("GIS專題中心誠徵碩士獎助生2名", "115年12月20日", "平均每週不少於一天"),
+        ),
+        (
+            Posting(
+                "taipei-metro-116-2-2", "主題研究實習｜捷運運量數據分析", "臺北捷運公司",
+                "https://www.metro.taipei/cp.aspx?n=8960798E525E9FC8", "台北市大同區交九行控中心",
+                "捷運站周邊活動前後的運量、SQL／Python 資料處理、報表最佳化與視覺化。",
+                commitment="research-intern", deadline=date(2026, 12, 18), winter_status="other",
+                period="2027/3–8，共 24 週 · 可協商到班與公司外研究時數，後者每日最多 4 小時",
+                note="項目 2-2，時薪 NT$230。整理站別運量、比較活動前後使用量和改進報表。學術使用實習成果須依簡章申請授權。",
+                eligibility="大三以上在學生。簡章列運輸、資工、資管、統計及其他理工等相關科系，需 SQL 或 Python 基礎。",
+                verification_note="項目有公開名額。經濟所背景可否作為相關科系申請，請向招募窗口確認。",
+            ),
+            ("116年臺北捷運公司大專院校學生實習計畫", "115年12月18日"),
+        ),
+        (
+            Posting(
+                "supergeo-7sa5e", "GIS 圖資與語言模型實習", "崧旭資訊 Supergeo",
+                "https://www.104.com.tw/company/5y61n4w", "台北市南港區",
+                "地理圖資整理、數化、品質檢查及系統測試。也可選語言模型檢索與評估或資訊專案。",
+                commitment="intern", flexible_work=True,
+                period="每週至少 1 天，可討論排班 · 能配合半年以上優先 · 未列截止日",
+                note="同一公告列四個方向。可直接選圖資與 GIS 測試，或語言模型的知識庫與輸出評估。",
+                application_url="https://www.104.com.tw/job/7sa5e",
+            ),
+            ("GIS圖資數化及測試", "每週可配合 1 天以上", "台北市南港區"),
+        ),
+        (
+            Posting(
+                "sinica-iis-11723-part", "自然語言處理與情感分析｜兼任研究助理／獎助生", "中研院資科所古倫維實驗室",
+                "https://www.sinica.edu.tw/recruitment_content/53/11723", "台北市南港區中研院資訊科學研究所",
+                "語言模型、文字資料分析、情緒與觀點辨識、程式與模型實驗。",
+                commitment="part-time", posted=date(2026, 7, 14), deadline=date(2027, 5, 31),
+                period="可選兼任 · 工時與起迄日請和實驗室協調",
+                eligibility="兼任為大學生以上。具程式或機器學習相關背景，投遞時註明兼任與可到職日。",
+                note="語言與人類行為相關的技術研究。可先問能否負責語料或行為評估，及所需程式能力。",
+            ),
+            ("古倫維老師", "專任或兼任", "2027-05-31"),
+        ),
+        (
+            Posting(
+                f"welo-{MAPS_PROJECT_ID}", "台灣中文地圖搜尋評估｜遠端接案", "Welo Data",
+                f"https://jobs.lever.co/weloglobal/{MAPS_PROJECT_ID}", "Remote — Taiwan", "依指引評估中文地圖搜尋和地點推薦的相關性與實用性。",
+                commitment="freelance-project", workplace="remote", flexible_work=True,
+                period="預估 8–10 小時，依案按週通知 · 最多 3 輪 · 任務量未保證",
+                eligibility="須居住在台灣並符合工作資格。申請需有至少六個月台灣 Google Maps 使用紀錄的常用 Gmail。",
+                note="語言在地化與地圖產品測評。參加需同意計畫有限度存取活動紀錄，以正式同意書為準。",
+                application_url=f"https://jobs.lever.co/weloglobal/{MAPS_PROJECT_ID}/apply",
+            ),
+            ("Maps Personalization Relevance Rater", "Freelance", "Taiwan"),
+        ),
+    ),
 }
 
 
 def read_selected_postings(source, today):
     result = Batch()
+    reviewed = TOPIC_NOTICES_CHECKED if source.board == "interdisciplinary" else VERIFIED_ON
     for posting, expected in POSTINGS[source.board]:
+        url = (f"https://api.lever.co/v0/postings/weloglobal/{MAPS_PROJECT_ID}"
+               if posting.id == f"welo-{MAPS_PROJECT_ID}" else posting.url)
         try:
-            page = fetch_text(posting.url)
+            page = fetch_text(url)
         except SOURCE_ERRORS as error:
             if isinstance(error, HTTPError):
                 error.close()
@@ -113,8 +182,8 @@ def read_selected_postings(source, today):
                     result.examined += 1
                     continue
             result.issues.append(f"{posting.title}：{type(error).__name__}")
-            if 0 <= (today - VERIFIED_ON).days < 7:
-                result.postings.append(replace(posting, checked_manually=VERIFIED_ON))
+            if 0 <= (today - reviewed).days < 7:
+                result.postings.append(replace(posting, checked_manually=reviewed))
             continue
         result.examined += 1
         if source.board == "shopline" and 'id="form_submit_new_resume"' not in page:

@@ -132,6 +132,7 @@ SOURCES = (
     Source("selected", "sinica-econ", "中研院經濟所｜Predoc 與研究計畫", "https://www.econ.sinica.edu.tw/predoc/posts/5824", ""),
     Source("selected", "campus-research", "各校系所｜研究與實習公告", "https://finc.ntpu.edu.tw/data/15?cate=59", ""),
     Source("selected", "shopline", "SHOPLINE｜官方實習職缺", "https://shopline.applytojob.com/apply", ""),
+    Source("selected", "interdisciplinary", "空間、交通與語言｜個別公開招募", "https://gis.rchss.sinica.edu.tw/category/news/recruit/", ""),
     Source("watch", "fsc", "金管會｜徵才資訊", FSC_JOBS, FSC_JOBS),
     Source("watch", "cbc", "央行｜徵才公告", CBC_JOBS, CBC_JOBS),
     Source("watch", "sinica-stat", "中研院統計所｜暑期實習", STAT_INTERNS, STAT_INTERNS),

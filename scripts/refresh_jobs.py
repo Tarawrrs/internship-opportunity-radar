@@ -55,6 +55,8 @@ def role_kind(post: Posting) -> str | None:
     title = post.title.strip()
     if UNRELATED_TITLE.search(title):
         return None
+    if post.commitment in {"research-award", "research-intern", "freelance-project"}:
+        return post.commitment
     body = post.description
     # Ignore internships mentioned only in boilerplate or an ordinary employee's qualifications.
     internship = INTERNSHIP.search(f"{title} {post.commitment}")
@@ -85,7 +87,7 @@ def role_kind(post: Posting) -> str | None:
 def fit_score(post: Posting, kind: str) -> tuple[int, list[str]]:
     text = post.title + "\n" + post.description
     score = {"intern": 59, "research-intern": 62, "part-time-ra": 65, "predoc": 64,
-             "full-time-ra": 52, "research": 55}[kind]
+             "full-time-ra": 52, "research": 55, "research-award": 65, "freelance-project": 57}[kind]
     skills = []
     for pattern, points, label in [
         (r"econometric|applied micro|causal inference|empirical economics|因果|計量|實證|經濟史", 15, "實證／因果"),
@@ -148,13 +150,14 @@ def make_job(post: Posting, source: Source, today: dt.date, now: dt.datetime | N
     # Publish the job-location and work-mode fields, not prose or contact details from the source.
     location["locationEvidence"] = location["locationEvidence"][:1 + bool(post.workplace)]
     score, skills = fit_score(post, kind)
-    if kind not in {"intern", "research-intern"} and score < 58 and not re.search(
+    if kind not in {"intern", "research-intern", "freelance-project"} and score < 58 and not re.search(
         r"經濟研究所|經濟系|economics|語言學|linguistics", f"{post.company} {post.title}", re.I
     ):
         return None
     job_type = {"intern": "工讀" if "工讀" in post.title else "實習", "research-intern": "研究實習",
                 "part-time-ra": "兼任研究助理", "full-time-ra": "全職研究助理",
-                "predoc": "Predoc", "research": "研究職缺"}[kind]
+                "predoc": "Predoc", "research": "研究職缺", "research-award": "碩士獎助生",
+                "freelance-project": "接案合作"}[kind]
     status = "confirmed"
     reason = ""
     if post.verification_note:
@@ -205,7 +208,7 @@ def make_job(post: Posting, source: Source, today: dt.date, now: dt.datetime | N
         "id": safe_id(post.id), "sourceKey": source.key, "sourceName": source.name,
         "source": post.url, "title": post.title.strip(), "company": post.company.strip(),
         "location": post.location, **location, "jobType": job_type,
-        "track": ("research" if kind != "intern" else
+        "track": ("research" if kind not in {"intern", "freelance-project"} else
                   "finance" if re.search(r"risk|credit|compliance|bank|finance|風控|風險|金融|證券|銀行",
                                           f"{post.company} {post.title}", re.I) else "industry"),
         "winterStatus": post.winter_status or winter_status, "winterYear": winter_year(today),
