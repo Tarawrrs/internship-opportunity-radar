@@ -4128,10 +4128,12 @@
       "source": "AEJ · Applied Economics",
       "url": "https://www.aeaweb.org/journals/applied-economics",
       "group": "papers",
-      "examined": 12,
-      "matches": 11,
-      "issues": [],
-      "status": "ok"
+      "examined": 0,
+      "matches": 0,
+      "issues": [
+        "TimeoutError"
+      ],
+      "status": "error"
     },
     {
       "sourceKey": "0022-2267",
@@ -4172,6 +4174,6 @@
     "應用個經",
     "語言學"
   ],
-  "last_scan_attempt": "2026-12-04T16:28:18.586749Z",
-  "run_id": "47375971535"
+  "last_scan_attempt": "2026-12-04T16:50:32.289445Z",
+  "run_id": "47380005524"
 }
