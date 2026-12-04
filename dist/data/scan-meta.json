@@ -1,17 +1,36 @@
 {
-  "last_scan_attempt": "2026-12-04T15:25:05.824400Z",
-  "last_successful_scan": "2026-12-04T15:25:05.824400Z",
+  "last_scan_attempt": "2026-12-04T15:35:06.395993Z",
+  "last_successful_scan": "2026-12-04T15:35:06.395993Z",
   "interval_days": 1,
   "scan_status": "partial",
-  "job_count": 27,
+  "job_count": 36,
   "review_count": 39,
   "archive_count": 61,
-  "records_examined": 4527,
-  "new_count": 0,
-  "new_ids": [],
+  "records_examined": 4522,
+  "new_count": 9,
+  "new_ids": [
+    "yourator-d7050390fd2fc3e09cb5",
+    "cake-e3911a501b49dbf62a82",
+    "cake-2638d7de0f434b161f16",
+    "cake-d7c6f05b1ce074c9e9ff",
+    "cake-6a4f2be9556b29ed181f",
+    "cake-1add4324ea71d1184cd7",
+    "yourator-18abef38b81e97275d22",
+    "cake-444d7695c6106382a416",
+    "cake-8eeb11639b6f6e4c55b3"
+  ],
   "recent_ids": [
+    "yourator-d7050390fd2fc3e09cb5",
+    "cake-e3911a501b49dbf62a82",
+    "cake-2638d7de0f434b161f16",
+    "cake-d7c6f05b1ce074c9e9ff",
+    "cake-6a4f2be9556b29ed181f",
+    "cake-1add4324ea71d1184cd7",
+    "yourator-18abef38b81e97275d22",
     "nccu-career-4391",
-    "nccu-career-4390"
+    "nccu-career-4390",
+    "cake-444d7695c6106382a416",
+    "cake-8eeb11639b6f6e4c55b3"
   ],
   "new_review_count": 0,
   "location_policy": "taipei-taiwan-remote-v1",
@@ -167,10 +186,12 @@
       "source": "Mastercard",
       "sourceKey": "workday:mastercard",
       "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers",
-      "status": "ok",
-      "examined": 5,
+      "status": "error",
+      "examined": 0,
       "matches": 0,
-      "issues": [],
+      "issues": [
+        "HTTPError"
+      ],
       "active": 0,
       "review": 0
     },
@@ -313,11 +334,19 @@
       "url": "https://www.cake.me/jobs?job_types=internship&locations=Taipei%20City%2CTaiwan&locale=zh-TW&remote=full_remote_work%2Cpartial_remote_work",
       "status": "error",
       "examined": 0,
-      "matches": 0,
+      "matches": 7,
       "issues": [
-        "ValueError"
+        "刊登清單：HTTP 403",
+        "quot-submissions-suspended-quot-2026-summer-internship-creative-and-project-management-depar-47a：HTTP 403",
+        "goodmood.e-commerce.intern：HTTP 403",
+        "intern-ai-7d4：HTTP 403",
+        "product-testing-intern-ef2：HTTP 403",
+        "business-management-intern-ai-bd-focus：HTTP 403",
+        "ai-marketing-consultant-internship-program：HTTP 403",
+        "podcast-intern-4f0：HTTP 403"
       ],
-      "active": 0,
+      "manual_matches": 7,
+      "active": 7,
       "review": 0
     },
     {
@@ -326,11 +355,13 @@
       "url": "https://www.yourator.co/companies/sudoresearch",
       "status": "error",
       "examined": 0,
-      "matches": 0,
+      "matches": 2,
       "issues": [
-        "ValueError"
+        "46536：HTTP 403",
+        "26012：HTTP 403"
       ],
-      "active": 0,
+      "manual_matches": 2,
+      "active": 2,
       "review": 0
     },
     {
@@ -406,6 +437,17 @@
   ],
   "winter_year": 2027,
   "history": [
+    {
+      "id": "47366211015",
+      "event": "workflow_dispatch",
+      "finished": "2026-12-04T15:35:06.395993Z",
+      "scan_date": "2026-12-04",
+      "examined": 4522,
+      "new": 9,
+      "status": "partial",
+      "academic_status": "ok",
+      "academic_examined": 968
+    },
     {
       "id": "47364321397",
       "event": "workflow_dispatch",
@@ -531,27 +573,15 @@
       "status": "partial",
       "academic_status": "partial",
       "academic_examined": 253
-    },
-    {
-      "id": "46166386614",
-      "event": "repository_dispatch",
-      "finished": "2026-11-28T16:41:44.481171Z",
-      "scan_date": "2026-11-29",
-      "examined": 4541,
-      "new": 0,
-      "status": "partial",
-      "timer_run_id": "46035539268",
-      "academic_status": "partial",
-      "academic_examined": 952
     }
   ],
   "run": {
-    "id": "47364321397",
+    "id": "47366211015",
     "event": "workflow_dispatch",
-    "finished": "2026-12-04T15:25:05.824400Z",
+    "finished": "2026-12-04T15:35:06.395993Z",
     "scan_date": "2026-12-04",
-    "examined": 4527,
-    "new": 0,
+    "examined": 4522,
+    "new": 9,
     "status": "partial",
     "academic_status": "ok",
     "academic_examined": 968
