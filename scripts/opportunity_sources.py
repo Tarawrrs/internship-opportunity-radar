@@ -24,7 +24,7 @@ FLEXIBLE_WORK = re.compile(
     r"每[週周].{0,10}(?:[12](?:[–~～-][23])?|[一二兩])\s*(?:個)?(?:工作)?天|"
     r"每[週周].{0,8}(?:1[0-9]|20)(?!\d)\s*(?:小時|hr)|每月.{0,8}64\s*小時|"
     r"flexible (?:schedule|hours|working hours)|(?:1|2)(?:\s*[-–]\s*[23])?\s+(?:work(?:ing)? )?days (?:a|per) week", re.I)
-STARTUPS = {"akohub", "bab", "funnow", "gliacloud", "piccollage", "sudoresearch", "taiwanbar-cc"}
+STARTUPS = {"akohub", "bab", "funnow", "gliacloud", "myproguide-tw", "piccollage", "sudoresearch", "taiwanbar-cc"}
 CAKE_URL = "https://www.cake.me/companies/"
 YOURATOR_URL = "https://www.yourator.co/companies/"
 TAIWANBAR = "taiwanbar-cc/jobs/quot-submissions-suspended-quot-2026-summer-internship-creative-and-project-management-depar-47a"
@@ -39,6 +39,8 @@ CAKE_PINNED = (
     "gliacloud/jobs/business-management-intern-ai-bd-focus",
     "akohub/jobs/ai-marketing-consultant-internship-program",
     "unme-design/jobs/podcast-intern-4f0",
+    "myproguide-tw/jobs/tour-qc-intern-myproguide",
+    "PicCollage/jobs/testing-amp-office-intern-ddd",
 )
 SUDO_PINNED = ("sudoresearch/jobs/46536", "sudoresearch/jobs/26012")
 REVIEWED_POSTINGS = Path(__file__).with_name("reviewed_market_postings.json")
@@ -84,6 +86,16 @@ MARKET_NOTES = {
         "note": "追蹤產業與資產、閱讀資料並形成投資觀點。偏區塊鏈與數位資產研究。",
         "flexible_work": True,
     },
+    "myproguide-tw/jobs/tour-qc-intern-myproguide": {
+        "period": "每週排班 3–5 天、每天 4–6 小時 · 台北實體，可依課表安排",
+        "note": "旅遊媒合平台。訪談旅客與導遊、整理回饋資料並提出營運流程改善。最低約每週 12 小時。",
+        "flexible_work": True,
+    },
+    "piccollage/jobs/testing-amp-office-intern-ddd": {
+        "period": "2027 年 2 月中至 3 月初到職，可議 · 每週至少 3 天、至少 6 個月 · 須到辦公室",
+        "note": "測試 App 並回報產品問題，另支援辦公室營運。是學期開始前後可入職的較長期方案。",
+        "winter_status": "other",
+    },
 }
 
 WATCH_NOTES = {
@@ -108,8 +120,14 @@ def add_listing_notes(post):
         return replace(
             post, commitment="part-time", winter_status="flexible", flexible_work=True,
             period="可申請兼任 · 起聘日、總期間及每週時數需洽用人單位",
-            note="偏量化社會科學與健康／老化。公告列有論文整理、英文及 EndNote 等要求。",
+            note="偏社會學、老化與公衛。公告列英文摘要、EndNote 和文書，未說明研究題目、是否會清理資料或做計量分析。",
             eligibility="大學以上、對量化研究有興趣，社會學、老年學或公衛背景佳。")
+    if post.id == "sinica-12264":
+        return replace(post, title="醫療、科技與社會小組｜兼任助理", commitment="part-time",
+                       winter_status="flexible", period="2027 年 1 月起 · 每週約 2 天 · 結束日未列",
+                       note="做學術活動規劃、演講紀要與研究小組協作。接觸醫療社會學，公告未列資料分析或計量任務。")
+    if post.id == "sinica-11887":
+        return replace(post, note="直接做經濟與計量研究。陳樂昱、蘇俊華團隊徵全職助理，可作為取得學位後的選項。")
     if post.id == "ntu-econ-18559":
         return replace(
             post, flexible_work=True,
@@ -164,7 +182,7 @@ def structured_posting(url):
     updated = None
     if url.startswith(CAKE_URL) and (match := re.search(CAKE_PAYLOAD, page, re.S | re.I)):
         details = json.loads(match[1]).get("props", {}).get("pageProps", {}).get("job") or {}
-        if details.get("aasm_state", "listed") != "listed":
+        if details.get("aasm_state", "listed") not in {"listed", "published"}:
             return None
         updated = date_value(details.get("content_updated_at"))
         if details.get("remote") in {"partial_remote_work", "optional_remote_work"}:
@@ -182,9 +200,10 @@ def structured_posting(url):
     # Some boards use a sentinel year to represent an unspecified closing date.
     if deadline and deadline.year >= 2099:
         deadline = None
+    posted = date_value(entry.get("datePosted"))
     return market_posting(url, title, entry["hiringOrganization"]["name"], location, description,
-                          workplace=workplace, posted=date_value(entry.get("datePosted")),
-                          deadline=deadline, updated=updated)
+                          workplace=workplace, posted=posted, deadline=deadline,
+                          updated=updated if not (updated and posted and updated < posted) else None)
 
 
 def market_posting(url, title, company, location, description, **fields):

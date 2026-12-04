@@ -129,6 +129,9 @@ SOURCES = (
     lever("shopback-2", "ShopBack"), lever("ninjavan", "Ninja Van"), lever("portcast", "Portcast"),
     Source("market", "cake", "Cake｜台北與台灣遠端實習", CAKE_FLEX, CAKE_FLEX, True),
     Source("market", "sudo", "SuDo Research Labs｜研究實習", "https://www.yourator.co/companies/sudoresearch", ""),
+    Source("selected", "sinica-econ", "中研院經濟所｜Predoc 與研究計畫", "https://www.econ.sinica.edu.tw/predoc/posts/5824", ""),
+    Source("selected", "campus-research", "各校系所｜研究與實習公告", "https://finc.ntpu.edu.tw/data/15?cate=59", ""),
+    Source("selected", "shopline", "SHOPLINE｜官方實習職缺", "https://shopline.applytojob.com/apply", ""),
     Source("watch", "fsc", "金管會｜徵才資訊", FSC_JOBS, FSC_JOBS),
     Source("watch", "cbc", "央行｜徵才公告", CBC_JOBS, CBC_JOBS),
     Source("watch", "sinica-stat", "中研院統計所｜暑期實習", STAT_INTERNS, STAT_INTERNS),
@@ -393,7 +396,7 @@ def sinica_fields(page: str) -> dict[str, str]:
 
 def read_sinica(source: Source, today: dt.date) -> Batch:
     result = Batch()
-    max_pages = 4
+    max_pages = 12
     for page in range(1, max_pages + 1):
         body = fetch_text(f"{source.endpoint}&pagenumber={page}&pagesize=36")
         sections = re.split(r'<div\s+class="recruiting"\s*>', body)[1:]
@@ -408,7 +411,7 @@ def read_sinica(source: Source, today: dt.date) -> Batch:
             path, identifier, title = match.groups()
             title = clean_html(title)
             summary = clean_html(section.split('<div class="recruiting_bot">', 1)[0])
-            if not re.search(r"研究助理|專[（(、兼]*任助理|計畫.*助理|實習|research assistant", title, re.I):
+            if not re.search(r"研究助理|專[（(、兼]*任助理|兼任助理|計畫.*助理|實習|research assistant", title, re.I):
                 continue
             # Pre-filter so we do not request the details of every wet-lab or engineering post.
             if not re.search(r"人文及社會|統計科學|環境變遷|經濟|社會科學|資料分析|資料科學|數據分析|實證|實驗設計|[Cc]ausal", summary):
@@ -426,8 +429,10 @@ def read_sinica(source: Source, today: dt.date) -> Batch:
                                                deadline=date_value(fields["截止日期"])))
             except SOURCE_ERRORS as error:
                 result.issues.append(f"公告 {identifier}：{type(error).__name__}")
-        if not re.search(rf"/recruitment/53\?pagenumber={page + 1}\b", body):
+        if not re.search(rf"/recruitment/53\?pagenumber={page + 1}\b", body, re.I):
             break
+        if page == max_pages:
+            result.issues.append(f"已讀取前 {max_pages} 頁，公告另有後續頁面")
     return result
 
 
@@ -471,6 +476,9 @@ READERS = {"greenhouse": read_greenhouse, "lever": read_lever, "taiwanjobs": rea
 
 
 def read_source(source: Source, today: dt.date) -> Batch:
+    if source.kind == "selected":
+        from selected_postings import read_selected_postings
+        return read_selected_postings(source, today)
     if source.kind in {"market", "watch"}:
         from opportunity_sources import read_market, read_watch
         return (read_market if source.kind == "market" else read_watch)(source, today)

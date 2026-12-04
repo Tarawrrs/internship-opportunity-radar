@@ -270,7 +270,7 @@ def refresh_source(source: Source, today: dt.date, now: dt.datetime | None = Non
                    "examined": result.examined, "matches": len(candidates), "issues": result.issues[:12], **tracking}
         if tracking:
             summary["announcements"] = result.announcements
-        if source.kind == "market":
+        if source.kind in {"market", "selected"}:
             summary["manual_matches"] = sum(job["checkedManually"] for job in candidates)
         if source.kind == "manual-leads":
             summary["manual"] = True

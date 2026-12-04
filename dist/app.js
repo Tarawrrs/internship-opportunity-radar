@@ -8,6 +8,7 @@ const winterLabels = {
 };
 const careerRoutes = {
   career: ["active", "winter"], startup: ["active", "all", "startup"],
+  research: ["active", "all", "research"], "research-review": ["review", "all", "research"],
   "flexible-work": ["active", "flexible-work"], "career-new": ["new", "all"],
   archive: ["archive", "all"], "winter-review": ["review", "winter"],
 };
@@ -374,6 +375,7 @@ function applyCareerRoute(name) {
   $("job-state").value = list;
   $("job-season").value = season;
   $("job-track").value = track;
+  $("job-sort").value = track === "research" ? "fit" : "schedule";
 }
 
 function route() {
