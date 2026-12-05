@@ -1,12 +1,12 @@
 {
-  "last_scan_attempt": "2026-12-05T08:08:25.907393Z",
-  "last_successful_scan": "2026-12-05T08:08:25.907393Z",
+  "last_scan_attempt": "2026-12-05T16:49:23.710633Z",
+  "last_successful_scan": "2026-12-05T16:49:23.710633Z",
   "interval_days": 1,
   "scan_status": "partial",
   "job_count": 46,
-  "review_count": 46,
-  "archive_count": 61,
-  "records_examined": 4585,
+  "review_count": 45,
+  "archive_count": 62,
+  "records_examined": 4567,
   "new_count": 0,
   "new_ids": [],
   "recent_ids": [
@@ -40,7 +40,7 @@
       "sourceKey": "taiwanjobs:taipei",
       "url": "https://data.gov.tw/dataset/44062",
       "status": "ok",
-      "examined": 2550,
+      "examined": 2533,
       "matches": 2,
       "issues": [],
       "active": 2,
@@ -129,7 +129,7 @@
       "url": "https://openhouse.osa.nycu.edu.tw/recruit_news/",
       "status": "ok",
       "examined": 50,
-      "matches": 3,
+      "matches": 2,
       "issues": [],
       "active": 2,
       "review": 1
@@ -164,7 +164,7 @@
       "examined": 0,
       "matches": 0,
       "issues": [
-        "JSONDecodeError"
+        "HTTPError"
       ],
       "active": 0,
       "review": 0
@@ -190,7 +190,7 @@
       "examined": 0,
       "matches": 0,
       "issues": [
-        "JSONDecodeError"
+        "HTTPError"
       ],
       "active": 0,
       "review": 0
@@ -227,7 +227,7 @@
       "matches": 19,
       "issues": [],
       "active": 0,
-      "review": 23
+      "review": 22
     },
     {
       "source": "Appier",
@@ -267,7 +267,7 @@
       "sourceKey": "greenhouse:agoda",
       "url": "https://job-boards.greenhouse.io/agoda",
       "status": "ok",
-      "examined": 330,
+      "examined": 329,
       "matches": 0,
       "issues": [],
       "active": 0,
@@ -490,6 +490,18 @@
   "winter_year": 2027,
   "history": [
     {
+      "id": "47544118784",
+      "event": "repository_dispatch",
+      "finished": "2026-12-05T16:49:23.710633Z",
+      "scan_date": "2026-12-06",
+      "examined": 4567,
+      "new": 0,
+      "status": "partial",
+      "timer_run_id": "47380000206",
+      "academic_status": "ok",
+      "academic_examined": 970
+    },
+    {
       "id": "47497461071",
       "event": "schedule",
       "finished": "2026-12-05T08:08:25.907393Z",
@@ -613,38 +625,29 @@
       "timer_run_id": "46464622481",
       "academic_status": "ok",
       "academic_examined": 965
-    },
-    {
-      "id": "46689664522",
-      "event": "schedule",
-      "finished": "2026-12-01T16:20:23.481440Z",
-      "scan_date": "2026-12-02",
-      "examined": 4447,
-      "new": 2,
-      "status": "partial",
-      "academic_status": "ok",
-      "academic_examined": 965
     }
   ],
   "run": {
-    "id": "47497461071",
-    "event": "schedule",
-    "finished": "2026-12-05T08:08:25.907393Z",
-    "scan_date": "2026-12-05",
-    "examined": 4585,
+    "id": "47544118784",
+    "event": "repository_dispatch",
+    "finished": "2026-12-05T16:49:23.710633Z",
+    "scan_date": "2026-12-06",
+    "examined": 4567,
     "new": 0,
     "status": "partial",
+    "timer_run_id": "47380000206",
     "academic_status": "ok",
     "academic_examined": 970
   },
   "last_schedule": {
-    "id": "47497461071",
-    "event": "schedule",
-    "finished": "2026-12-05T08:08:25.907393Z",
-    "scan_date": "2026-12-05",
-    "examined": 4585,
+    "id": "47544118784",
+    "event": "repository_dispatch",
+    "finished": "2026-12-05T16:49:23.710633Z",
+    "scan_date": "2026-12-06",
+    "examined": 4567,
     "new": 0,
     "status": "partial",
+    "timer_run_id": "47380000206",
     "academic_status": "ok",
     "academic_examined": 970
   }

@@ -1,23 +1,6 @@
 {
   "events": [
     {
-      "id": "b847ad6efa124a64957e",
-      "title": "第五屆實驗設計與分析國際研討會暨鄭清水院士紀念研討會",
-      "date": "2026-12-05",
-      "time": "09:00",
-      "endTime": "17:20",
-      "venue": "",
-      "speaker": "",
-      "url": "https://www.sinica.edu.tw/calendar_content/57/7579",
-      "type": "演講／研討會",
-      "institution": "中研院",
-      "sourceKey": "sinica-calendar",
-      "sourceName": "中研院近期活動",
-      "topics": [
-        "實驗／行為經濟"
-      ]
-    },
-    {
       "id": "52c9facbf8b45b9ba23a",
       "title": "Consistent Moment Selection Procedures for Many Moments",
       "date": "2026-12-07",
@@ -4060,7 +4043,7 @@
       "url": "https://www.sinica.edu.tw/#Calendars",
       "group": "events",
       "examined": 12,
-      "matches": 1,
+      "matches": 0,
       "issues": [],
       "status": "ok"
     },
@@ -4173,6 +4156,6 @@
     "應用個經",
     "語言學"
   ],
-  "last_scan_attempt": "2026-12-05T08:08:34.440708Z",
-  "run_id": "47497461071"
+  "last_scan_attempt": "2026-12-05T16:49:35.351342Z",
+  "run_id": "47544118784"
 }
