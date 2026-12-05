@@ -3109,6 +3109,25 @@
       "stale": false
     },
     {
+      "id": "23c7e338eda95e13b6a1",
+      "title": "Working 9-to-5(ish): Can remote work help close the labour market gender gaps?",
+      "date": "2026-11-09",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:zbw:glodps:1843",
+      "type": "工作論文",
+      "authors": [
+        "Postepska, Agnieszka",
+        "Voloshyna, Anastasiia"
+      ],
+      "sourceName": "RePEc NEP · Labor Economics",
+      "sourceKeys": [
+        "nep-lab"
+      ],
+      "topics": [
+        "應用個經"
+      ]
+    },
+    {
       "id": "5ef77ac877efe4d3cb7a",
       "title": "Who Creates Demand? Retail Entry and Distribution Networks",
       "date": "2026-11-09",
@@ -3146,6 +3165,27 @@
         "個體經濟"
       ],
       "stale": false
+    },
+    {
+      "id": "552225a8bdec0c0fb976",
+      "title": "Urban Elevators and the Geography of Labor Market Polarization",
+      "date": "2026-11-09",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:cns:cnscwp:202618",
+      "type": "工作論文",
+      "authors": [
+        "F. Cerina",
+        "E. Dienesch",
+        "A. Monge-Naranjo",
+        "A. Moro"
+      ],
+      "sourceName": "RePEc NEP · Labor Economics",
+      "sourceKeys": [
+        "nep-lab"
+      ],
+      "topics": [
+        "應用個經"
+      ]
     },
     {
       "id": "4e3eeefaa4424f2292c0",
@@ -3235,6 +3275,26 @@
       "stale": false
     },
     {
+      "id": "1337e6f89f14d11ae2da",
+      "title": "Strictness in the evaluation of job search effort and employment outcomes",
+      "date": "2026-11-09",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:hhs:ifauwp:2026_022",
+      "type": "工作論文",
+      "authors": [
+        "Rambjer, Lovisa",
+        "Uhlendorff, Arne",
+        "Vikström, Johan"
+      ],
+      "sourceName": "RePEc NEP · Labor Economics",
+      "sourceKeys": [
+        "nep-lab"
+      ],
+      "topics": [
+        "應用個經"
+      ]
+    },
+    {
       "id": "7fdaee1242631decd80c",
       "title": "Shaping the Menu: Information Design under Screening",
       "date": "2026-11-09",
@@ -3252,6 +3312,25 @@
         "個體經濟"
       ],
       "stale": false
+    },
+    {
+      "id": "1e8440966d2d05bdfd44",
+      "title": "Rent Sharing under Innovation Tax Breaks",
+      "date": "2026-11-09",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:tin:wpaper:20260087",
+      "type": "工作論文",
+      "authors": [
+        "Sabien Dobbelaere",
+        "Ana Popovici"
+      ],
+      "sourceName": "RePEc NEP · Labor Economics",
+      "sourceKeys": [
+        "nep-lab"
+      ],
+      "topics": [
+        "應用個經"
+      ]
     },
     {
       "id": "d622c29daf4575992662",
@@ -3295,6 +3374,48 @@
         "實驗／行為經濟"
       ],
       "stale": false
+    },
+    {
+      "id": "cf335ac6cc2e441e2c10",
+      "title": "Public Sector Salary Caps and the Careers of Public Managers",
+      "date": "2026-11-09",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:sef:csefwp:797",
+      "type": "工作論文",
+      "authors": [
+        "Edoardo Di Porto",
+        "Christian Dustmann",
+        "Chiara Giannetto",
+        "Lorenzo Incoronato"
+      ],
+      "sourceName": "RePEc NEP · Labor Economics",
+      "sourceKeys": [
+        "nep-lab"
+      ],
+      "topics": [
+        "應用個經"
+      ]
+    },
+    {
+      "id": "0116d886f7210b66fa5c",
+      "title": "Population Aging, Firms, and Worker Composition",
+      "date": "2026-11-09",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:cfi:fseres:cf633",
+      "type": "工作論文",
+      "authors": [
+        "Santiago Caicedo",
+        "Cheng Chen",
+        "Aspen Gorry",
+        "Takahiro Hattori"
+      ],
+      "sourceName": "RePEc NEP · Labor Economics",
+      "sourceKeys": [
+        "nep-lab"
+      ],
+      "topics": [
+        "應用個經"
+      ]
     },
     {
       "id": "f5bc5359f29f03d3201f",
@@ -3398,6 +3519,25 @@
       "stale": false
     },
     {
+      "id": "2e79386c0670cc069b64",
+      "title": "Literacy and Occupation among Free People in the Antebellum United States",
+      "date": "2026-11-09",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:zbw:glodps:1857",
+      "type": "工作論文",
+      "authors": [
+        "Chiswick, Barry R.",
+        "Robinson, RaeAnn H."
+      ],
+      "sourceName": "RePEc NEP · Labor Economics",
+      "sourceKeys": [
+        "nep-lab"
+      ],
+      "topics": [
+        "應用個經"
+      ]
+    },
+    {
       "id": "eb30c66525a1c758aee9",
       "title": "Information Transmission in Political Factions",
       "date": "2026-11-09",
@@ -3478,6 +3618,46 @@
       "stale": false
     },
     {
+      "id": "86a5093d9a629dba4867",
+      "title": "Income Inequality and Intergenerational Mobility in Russia: Trends, Sources, and Measurement",
+      "date": "2026-11-09",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:nbr:nberwo:35965",
+      "type": "工作論文",
+      "authors": [
+        "Kristina Butaeva",
+        "Steven N. Durlauf",
+        "Dmitry Rudenko"
+      ],
+      "sourceName": "RePEc NEP · Labor Economics",
+      "sourceKeys": [
+        "nep-lab"
+      ],
+      "topics": [
+        "應用個經"
+      ]
+    },
+    {
+      "id": "fe6f5225514442784858",
+      "title": "From Tacit to Tangible: Wage Premium of Skills Certification",
+      "date": "2026-11-09",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:udt:wpgobi:wp_gob_2026_14",
+      "type": "工作論文",
+      "authors": [
+        "Magdalena Cornejo",
+        "Darío Judzik"
+      ],
+      "sourceName": "RePEc NEP · Labor Economics",
+      "sourceKeys": [
+        "nep-lab"
+      ],
+      "topics": [
+        "應用個經",
+        "賽局理論"
+      ]
+    },
+    {
       "id": "16eee6c07b23a17b1540",
       "title": "Finite-Dimensional Approach to Optimal Dynamic Information Acquisition",
       "date": "2026-11-09",
@@ -3495,6 +3675,44 @@
         "個體經濟"
       ],
       "stale": false
+    },
+    {
+      "id": "215dd4b5a1f99b7610f6",
+      "title": "Female-Targeted Hiring Subsidies, Firm Learning, and Women’s Employment",
+      "date": "2026-11-09",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:sef:csefwp:796",
+      "type": "工作論文",
+      "authors": [
+        "Mimosa Distefano",
+        "Lorenzo Incoronato",
+        "Anna Raute"
+      ],
+      "sourceName": "RePEc NEP · Labor Economics",
+      "sourceKeys": [
+        "nep-lab"
+      ],
+      "topics": [
+        "應用個經"
+      ]
+    },
+    {
+      "id": "2cbd1f04ca992d530199",
+      "title": "Emigration from Affluence: Dynamic Selection and the Non-return of High Earners among Native Norwegians",
+      "date": "2026-11-09",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:zbw:glodps:1840",
+      "type": "工作論文",
+      "authors": [
+        "Constant, Amelie F."
+      ],
+      "sourceName": "RePEc NEP · Labor Economics",
+      "sourceKeys": [
+        "nep-lab"
+      ],
+      "topics": [
+        "應用個經"
+      ]
     },
     {
       "id": "e4e73fefa92e5eaf08ea",
@@ -3538,6 +3756,24 @@
         "實驗／行為經濟"
       ],
       "stale": false
+    },
+    {
+      "id": "9b623c9cecb1ae209034",
+      "title": "Displacement Is Endogenous: AI Workers in a Search-and-Matching Labor Market",
+      "date": "2026-11-09",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2610.14850",
+      "type": "工作論文",
+      "authors": [
+        "Ibrahim Denis Fofanah"
+      ],
+      "sourceName": "RePEc NEP · Labor Economics",
+      "sourceKeys": [
+        "nep-lab"
+      ],
+      "topics": [
+        "應用個經"
+      ]
     },
     {
       "id": "d7bbb8299160d6654a81",
@@ -3685,6 +3921,27 @@
       "stale": false
     },
     {
+      "id": "b4e0ad252eb0f86d892a",
+      "title": "Biased Beliefs, Job Search, and Welfare: A Structural Analysis of Coaching and Counseling",
+      "date": "2026-11-09",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:rug:rugwps:26/1155",
+      "type": "工作論文",
+      "authors": [
+        "Patrick Arni",
+        "Bart Cockx",
+        "Andrey Launov"
+      ],
+      "sourceName": "RePEc NEP · Labor Economics",
+      "sourceKeys": [
+        "nep-lab"
+      ],
+      "topics": [
+        "應用個經",
+        "實驗／行為經濟"
+      ]
+    },
+    {
       "id": "7f121fb1440e8084fd5c",
       "title": "Artificial Intelligence and Support for Labor Market Policies: Evidence from a Survey Experiment",
       "date": "2026-11-09",
@@ -3697,15 +3954,13 @@
         "Brau, Rinaldo",
         "Sulis, Giovanni"
       ],
-      "sourceName": "RePEc NEP · Experimental Economics",
+      "sourceName": "RePEc NEP · Labor Economics",
       "sourceKeys": [
-        "nep-exp"
+        "nep-lab"
       ],
       "topics": [
-        "實驗／行為經濟",
         "應用個經"
-      ],
-      "stale": false
+      ]
     },
     {
       "id": "ccfe097954617a266af4",
@@ -3746,260 +4001,6 @@
         "賽局理論"
       ],
       "stale": false
-    },
-    {
-      "id": "a33bbf5116b753921cb6",
-      "title": "AI Information Synthesis and Content Polarization",
-      "date": "2026-11-09",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:arx:papers:2610.17674",
-      "type": "工作論文",
-      "authors": [
-        "Chang Liu",
-        "Yuting Zhu"
-      ],
-      "sourceName": "RePEc NEP · Microeconomics",
-      "sourceKeys": [
-        "nep-mic"
-      ],
-      "topics": [
-        "個體經濟"
-      ],
-      "stale": false
-    },
-    {
-      "id": "63f78ddc10f3bbecdef0",
-      "title": "A simple measure of strategic uncertainty attitudes",
-      "date": "2026-11-09",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:pot:cepadp:107",
-      "type": "工作論文",
-      "authors": [
-        "Lisa Bruttel"
-      ],
-      "sourceName": "RePEc NEP · Game Theory",
-      "sourceKeys": [
-        "nep-gth"
-      ],
-      "topics": [
-        "賽局理論",
-        "實驗／行為經濟",
-        "應用個經"
-      ],
-      "stale": false
-    },
-    {
-      "id": "467c232cc38e77397832",
-      "title": "A network approach to geopolitics",
-      "date": "2026-11-09",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:ehl:lserod:141793",
-      "type": "工作論文",
-      "authors": [
-        "Liu, Ernest",
-        "Redding, Stephen J.",
-        "Smith-Worthington, Bennett",
-        "Yang, David Y."
-      ],
-      "sourceName": "RePEc NEP · Game Theory",
-      "sourceKeys": [
-        "nep-gth"
-      ],
-      "topics": [
-        "賽局理論"
-      ],
-      "stale": false
-    },
-    {
-      "id": "006166e1ef2c5e079a48",
-      "title": "A metric on solutions of the bargaining problem",
-      "date": "2026-11-09",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:arx:papers:2610.32877",
-      "type": "工作論文",
-      "authors": [
-        "Stefan Steinerberger"
-      ],
-      "sourceName": "RePEc NEP · Game Theory",
-      "sourceKeys": [
-        "nep-gth"
-      ],
-      "topics": [
-        "賽局理論"
-      ],
-      "stale": false
-    },
-    {
-      "id": "4193e6c922d755028f0a",
-      "title": "A Mean Field Model of Consumption Inertia and Keeping Up with the Joneses",
-      "date": "2026-11-09",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:arx:papers:2610.16019",
-      "type": "工作論文",
-      "authors": [
-        "Junkee Jeon"
-      ],
-      "sourceName": "RePEc NEP · Game Theory",
-      "sourceKeys": [
-        "nep-gth"
-      ],
-      "topics": [
-        "賽局理論"
-      ],
-      "stale": false
-    },
-    {
-      "id": "ff39c7c8837f2e339e88",
-      "title": "\"The Effects of Chess Instruction on Academic and Non-cognitive Outcomes: Field Experimental Evidence from a Developing Country\" - A Reproducibility and Replicability Assessment of Islam et al. (2021)",
-      "date": "2026-11-09",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:zbw:i4rdps:340",
-      "type": "工作論文",
-      "authors": [
-        "Ankel-Peters, Jörg",
-        "Bensch, Gunther",
-        "Brodeur, Abel",
-        "Hauser, Christina Sarah",
-        "Neubauer, Florian",
-        "Rose, Julian"
-      ],
-      "sourceName": "RePEc NEP · Experimental Economics",
-      "sourceKeys": [
-        "nep-exp"
-      ],
-      "topics": [
-        "實驗／行為經濟"
-      ],
-      "stale": false
-    },
-    {
-      "id": "6ce471b31faa43dae99c",
-      "title": "Left periphery and microparametric word order change in OV languages: Evidence from Japanese",
-      "date": "2026-11-05",
-      "dateLabel": "出版日期",
-      "url": "https://www.glossa-journal.org/article/id/25426/",
-      "type": "期刊紀錄",
-      "authors": [],
-      "sourceName": "Glossa · General Linguistics",
-      "sourceKeys": [
-        "glossa"
-      ],
-      "topics": [
-        "語言學"
-      ]
-    },
-    {
-      "id": "6d3de26ee4a03a0464f9",
-      "title": "Form with no substance: Substance-Free Phonology and amodal grammars",
-      "date": "2026-11-05",
-      "dateLabel": "出版日期",
-      "url": "https://www.glossa-journal.org/article/id/27783/",
-      "type": "期刊紀錄",
-      "authors": [],
-      "sourceName": "Glossa · General Linguistics",
-      "sourceKeys": [
-        "glossa"
-      ],
-      "topics": [
-        "語言學"
-      ]
-    },
-    {
-      "id": "69286f82765de68df23a",
-      "title": "Case as a lower copy: scrambling in Japanese based on a Form Copy and labeling framework",
-      "date": "2026-11-05",
-      "dateLabel": "出版日期",
-      "url": "https://www.glossa-journal.org/article/id/23860/",
-      "type": "期刊紀錄",
-      "authors": [],
-      "sourceName": "Glossa · General Linguistics",
-      "sourceKeys": [
-        "glossa"
-      ],
-      "topics": [
-        "語言學"
-      ]
-    },
-    {
-      "id": "490b0857b6accbaacc24",
-      "title": "Non-canonical agreement in predicational copular clauses: Evidence from Polish",
-      "date": "2026-11-03",
-      "dateLabel": "出版日期",
-      "url": "https://doi.org/10.1017/s0022226726101388",
-      "type": "期刊紀錄",
-      "authors": [
-        "Sebastian Zawada",
-        "Adam Przepiórkowski"
-      ],
-      "sourceName": "Journal of Linguistics",
-      "sourceKeys": [
-        "0022-2267"
-      ],
-      "topics": [
-        "語言學"
-      ]
-    },
-    {
-      "id": "56652cbb25eabd71e0d8",
-      "title": "What Can (and Cannot) Be Learned about Systemic Racial Discrimination from Randomized Controlled Trials?",
-      "date": "2026-11-02",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:nbr:nberwo:35882",
-      "type": "工作論文",
-      "authors": [
-        "Dania V. Francis",
-        "Rob Gillezeau",
-        "Damon Jones",
-        "Angelino C. G. Viceisza"
-      ],
-      "sourceName": "RePEc NEP · Labor Economics",
-      "sourceKeys": [
-        "nep-lab"
-      ],
-      "topics": [
-        "應用個經",
-        "實驗／行為經濟"
-      ]
-    },
-    {
-      "id": "3a6755e3e5dc78f7c436",
-      "title": "The Returns to Temporary Migration: Experimental Evidence from the H-2A Program",
-      "date": "2026-11-02",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:nbr:nberwo:35941",
-      "type": "工作論文",
-      "authors": [
-        "Melanie Morten",
-        "Beatriz Magaloni",
-        "Sebastián Cubillos",
-        "Alice Yiqian Wang"
-      ],
-      "sourceName": "RePEc NEP · Labor Economics",
-      "sourceKeys": [
-        "nep-lab"
-      ],
-      "topics": [
-        "應用個經"
-      ]
-    },
-    {
-      "id": "e6624b9786afae89d329",
-      "title": "The Geography of Job Search, Social Networks and Match Quality",
-      "date": "2026-11-02",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:bie:wpaper:771",
-      "type": "工作論文",
-      "authors": [
-        "Belete, Asimamaw",
-        "Zaharieva, Anna"
-      ],
-      "sourceName": "RePEc NEP · Labor Economics",
-      "sourceKeys": [
-        "nep-lab"
-      ],
-      "topics": [
-        "應用個經"
-      ]
     }
   ],
   "sources": [
@@ -4108,7 +4109,7 @@
       "source": "RePEc NEP · Labor Economics",
       "url": "https://nep.repec.org/nep-lab",
       "group": "papers",
-      "examined": 18,
+      "examined": 20,
       "matches": 14,
       "issues": [],
       "status": "ok"
@@ -4128,12 +4129,10 @@
       "source": "AEJ · Applied Economics",
       "url": "https://www.aeaweb.org/journals/applied-economics",
       "group": "papers",
-      "examined": 0,
-      "matches": 0,
-      "issues": [
-        "TimeoutError"
-      ],
-      "status": "error"
+      "examined": 12,
+      "matches": 11,
+      "issues": [],
+      "status": "ok"
     },
     {
       "sourceKey": "0022-2267",
@@ -4174,6 +4173,6 @@
     "應用個經",
     "語言學"
   ],
-  "last_scan_attempt": "2026-12-04T16:50:32.289445Z",
-  "run_id": "47380005524"
+  "last_scan_attempt": "2026-12-05T08:08:34.440708Z",
+  "run_id": "47497461071"
 }
