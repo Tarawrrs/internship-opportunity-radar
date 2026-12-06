@@ -1,12 +1,12 @@
 {
-  "last_scan_attempt": "2026-12-06T07:53:32.482505Z",
-  "last_successful_scan": "2026-12-06T07:53:32.482505Z",
+  "last_scan_attempt": "2026-12-06T16:49:38.962175Z",
+  "last_successful_scan": "2026-12-06T16:49:38.962175Z",
   "interval_days": 1,
   "scan_status": "partial",
   "job_count": 46,
-  "review_count": 45,
-  "archive_count": 62,
-  "records_examined": 4566,
+  "review_count": 43,
+  "archive_count": 64,
+  "records_examined": 4558,
   "new_count": 0,
   "new_ids": [],
   "recent_ids": [
@@ -40,7 +40,7 @@
       "sourceKey": "taiwanjobs:taipei",
       "url": "https://data.gov.tw/dataset/44062",
       "status": "ok",
-      "examined": 2534,
+      "examined": 2532,
       "matches": 2,
       "issues": [],
       "active": 2,
@@ -227,14 +227,14 @@
       "matches": 19,
       "issues": [],
       "active": 0,
-      "review": 22
+      "review": 20
     },
     {
       "source": "Appier",
       "sourceKey": "greenhouse:appier",
       "url": "https://job-boards.greenhouse.io/appier",
       "status": "ok",
-      "examined": 56,
+      "examined": 57,
       "matches": 2,
       "issues": [],
       "active": 2,
@@ -267,7 +267,7 @@
       "sourceKey": "greenhouse:agoda",
       "url": "https://job-boards.greenhouse.io/agoda",
       "status": "ok",
-      "examined": 329,
+      "examined": 323,
       "matches": 0,
       "issues": [],
       "active": 0,
@@ -300,7 +300,7 @@
       "sourceKey": "lever:shopback-2",
       "url": "https://jobs.lever.co/shopback-2",
       "status": "ok",
-      "examined": 58,
+      "examined": 57,
       "matches": 0,
       "issues": [],
       "active": 0,
@@ -490,6 +490,18 @@
   "winter_year": 2027,
   "history": [
     {
+      "id": "47675255915",
+      "event": "repository_dispatch",
+      "finished": "2026-12-06T16:49:38.962175Z",
+      "scan_date": "2026-12-07",
+      "examined": 4558,
+      "new": 0,
+      "status": "partial",
+      "timer_run_id": "47544118167",
+      "academic_status": "partial",
+      "academic_examined": 964
+    },
+    {
       "id": "47624959924",
       "event": "schedule",
       "finished": "2026-12-06T07:53:32.482505Z",
@@ -612,40 +624,30 @@
       "status": "partial",
       "academic_status": "ok",
       "academic_examined": 966
-    },
-    {
-      "id": "46929251422",
-      "event": "repository_dispatch",
-      "finished": "2026-12-02T16:52:33.868764Z",
-      "scan_date": "2026-12-03",
-      "examined": 4498,
-      "new": 0,
-      "status": "partial",
-      "timer_run_id": "46694103251",
-      "academic_status": "ok",
-      "academic_examined": 966
     }
   ],
   "run": {
-    "id": "47624959924",
-    "event": "schedule",
-    "finished": "2026-12-06T07:53:32.482505Z",
-    "scan_date": "2026-12-06",
-    "examined": 4566,
+    "id": "47675255915",
+    "event": "repository_dispatch",
+    "finished": "2026-12-06T16:49:38.962175Z",
+    "scan_date": "2026-12-07",
+    "examined": 4558,
     "new": 0,
     "status": "partial",
-    "academic_status": "ok",
-    "academic_examined": 970
+    "timer_run_id": "47544118167",
+    "academic_status": "partial",
+    "academic_examined": 964
   },
   "last_schedule": {
-    "id": "47624959924",
-    "event": "schedule",
-    "finished": "2026-12-06T07:53:32.482505Z",
-    "scan_date": "2026-12-06",
-    "examined": 4566,
+    "id": "47675255915",
+    "event": "repository_dispatch",
+    "finished": "2026-12-06T16:49:38.962175Z",
+    "scan_date": "2026-12-07",
+    "examined": 4558,
     "new": 0,
     "status": "partial",
-    "academic_status": "ok",
-    "academic_examined": 970
+    "timer_run_id": "47544118167",
+    "academic_status": "partial",
+    "academic_examined": 964
   }
 }
