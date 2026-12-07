@@ -1,12 +1,12 @@
 {
-  "last_scan_attempt": "2026-12-06T16:49:38.962175Z",
-  "last_successful_scan": "2026-12-06T16:49:38.962175Z",
+  "last_scan_attempt": "2026-12-07T08:40:17.894208Z",
+  "last_successful_scan": "2026-12-07T08:40:17.894208Z",
   "interval_days": 1,
   "scan_status": "partial",
-  "job_count": 46,
+  "job_count": 45,
   "review_count": 43,
-  "archive_count": 64,
-  "records_examined": 4558,
+  "archive_count": 65,
+  "records_examined": 4559,
   "new_count": 0,
   "new_ids": [],
   "recent_ids": [
@@ -40,7 +40,7 @@
       "sourceKey": "taiwanjobs:taipei",
       "url": "https://data.gov.tw/dataset/44062",
       "status": "ok",
-      "examined": 2532,
+      "examined": 2537,
       "matches": 2,
       "issues": [],
       "active": 2,
@@ -62,7 +62,7 @@
       "sourceKey": "greenhouse:dcard",
       "url": "https://job-boards.greenhouse.io/dcard",
       "status": "ok",
-      "examined": 10,
+      "examined": 5,
       "matches": 2,
       "issues": [],
       "active": 2,
@@ -73,10 +73,10 @@
       "sourceKey": "sinica:research",
       "url": "https://www.sinica.edu.tw/recruitment/53?Datas_Query.workType=3",
       "status": "ok",
-      "examined": 115,
-      "matches": 8,
+      "examined": 116,
+      "matches": 7,
       "issues": [],
-      "active": 7,
+      "active": 6,
       "review": 1
     },
     {
@@ -186,12 +186,10 @@
       "source": "Mastercard",
       "sourceKey": "workday:mastercard",
       "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers",
-      "status": "error",
-      "examined": 0,
+      "status": "ok",
+      "examined": 5,
       "matches": 0,
-      "issues": [
-        "HTTPError"
-      ],
+      "issues": [],
       "active": 0,
       "review": 0
     },
@@ -223,8 +221,8 @@
       "sourceKey": "himalayas:tw",
       "url": "https://himalayas.app/",
       "status": "ok",
-      "examined": 33,
-      "matches": 19,
+      "examined": 32,
+      "matches": 18,
       "issues": [],
       "active": 0,
       "review": 20
@@ -245,7 +243,7 @@
       "sourceKey": "greenhouse:point72",
       "url": "https://job-boards.greenhouse.io/point72",
       "status": "ok",
-      "examined": 206,
+      "examined": 207,
       "matches": 0,
       "issues": [],
       "active": 0,
@@ -267,7 +265,7 @@
       "sourceKey": "greenhouse:agoda",
       "url": "https://job-boards.greenhouse.io/agoda",
       "status": "ok",
-      "examined": 323,
+      "examined": 320,
       "matches": 0,
       "issues": [],
       "active": 0,
@@ -278,7 +276,7 @@
       "sourceKey": "greenhouse:anthropic",
       "url": "https://job-boards.greenhouse.io/anthropic",
       "status": "ok",
-      "examined": 667,
+      "examined": 665,
       "matches": 0,
       "issues": [],
       "active": 0,
@@ -490,6 +488,17 @@
   "winter_year": 2027,
   "history": [
     {
+      "id": "47782340302",
+      "event": "schedule",
+      "finished": "2026-12-07T08:40:17.894208Z",
+      "scan_date": "2026-12-07",
+      "examined": 4559,
+      "new": 0,
+      "status": "partial",
+      "academic_status": "partial",
+      "academic_examined": 954
+    },
+    {
       "id": "47675255915",
       "event": "repository_dispatch",
       "finished": "2026-12-06T16:49:38.962175Z",
@@ -613,41 +622,28 @@
       "timer_run_id": "46928718664",
       "academic_status": "ok",
       "academic_examined": 965
-    },
-    {
-      "id": "46977884734",
-      "event": "schedule",
-      "finished": "2026-12-02T21:47:26.545596Z",
-      "scan_date": "2026-12-03",
-      "examined": 4508,
-      "new": 0,
-      "status": "partial",
-      "academic_status": "ok",
-      "academic_examined": 966
     }
   ],
   "run": {
-    "id": "47675255915",
-    "event": "repository_dispatch",
-    "finished": "2026-12-06T16:49:38.962175Z",
+    "id": "47782340302",
+    "event": "schedule",
+    "finished": "2026-12-07T08:40:17.894208Z",
     "scan_date": "2026-12-07",
-    "examined": 4558,
+    "examined": 4559,
     "new": 0,
     "status": "partial",
-    "timer_run_id": "47544118167",
     "academic_status": "partial",
-    "academic_examined": 964
+    "academic_examined": 954
   },
   "last_schedule": {
-    "id": "47675255915",
-    "event": "repository_dispatch",
-    "finished": "2026-12-06T16:49:38.962175Z",
+    "id": "47782340302",
+    "event": "schedule",
+    "finished": "2026-12-07T08:40:17.894208Z",
     "scan_date": "2026-12-07",
-    "examined": 4558,
+    "examined": 4559,
     "new": 0,
     "status": "partial",
-    "timer_run_id": "47544118167",
     "academic_status": "partial",
-    "academic_examined": 964
+    "academic_examined": 954
   }
 }

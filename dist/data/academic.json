@@ -471,6 +471,272 @@
   ],
   "papers": [
     {
+      "id": "bd543b990933b65c4af7",
+      "title": "The Value of Ignorance: Behavioral Preferences for Genetic Information and Insurance Market Equilibria",
+      "date": "2026-12-07",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:tse:wpaper:132375",
+      "type": "工作論文",
+      "authors": [
+        "Bardey, David",
+        "De Donder, Philippe"
+      ],
+      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceKeys": [
+        "nep-mic"
+      ],
+      "topics": [
+        "個體經濟"
+      ]
+    },
+    {
+      "id": "02d8a27ab0ea691817c0",
+      "title": "The Limits of Recommender Systems",
+      "date": "2026-12-07",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2612.00886",
+      "type": "工作論文",
+      "authors": [
+        "Mingsheng Zhang"
+      ],
+      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceKeys": [
+        "nep-mic"
+      ],
+      "topics": [
+        "個體經濟"
+      ]
+    },
+    {
+      "id": "5d7e28b30009c654b283",
+      "title": "Second Thoughts on Bubbles and Global Games",
+      "date": "2026-12-07",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:eti:dpaper:26072",
+      "type": "工作論文",
+      "authors": [
+        "Keiichiro KOBAYASHI"
+      ],
+      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceKeys": [
+        "nep-mic"
+      ],
+      "topics": [
+        "個體經濟"
+      ]
+    },
+    {
+      "id": "c6e4d02c4af1dfb9fb02",
+      "title": "Prices vs. Quantities: Robust Regulation",
+      "date": "2026-12-07",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:fme:wpaper:122",
+      "type": "工作論文",
+      "authors": [
+        "Zi Yang Kang"
+      ],
+      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceKeys": [
+        "nep-mic"
+      ],
+      "topics": [
+        "個體經濟",
+        "賽局理論"
+      ]
+    },
+    {
+      "id": "4312ac1abbbc07660ddd",
+      "title": "Oligopoly with Mixed Bundling",
+      "date": "2026-12-07",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:bon:boncrc:crctr224_2025_803",
+      "type": "工作論文",
+      "authors": [
+        "Volker Nocke",
+        "Susumu Sato"
+      ],
+      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceKeys": [
+        "nep-mic"
+      ],
+      "topics": [
+        "個體經濟"
+      ]
+    },
+    {
+      "id": "30378affc4ff2f4ea137",
+      "title": "Moral Hazard and Disappointment Aversion",
+      "date": "2026-12-07",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:ajk:ajkdps:451",
+      "type": "工作論文",
+      "authors": [
+        "Alex Gershkov",
+        "Benny Moldovanu",
+        "Philipp Strack"
+      ],
+      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceKeys": [
+        "nep-mic"
+      ],
+      "topics": [
+        "個體經濟"
+      ]
+    },
+    {
+      "id": "cac3fc0c4e0fc0fee12b",
+      "title": "Information Acquisition in Coordination Games with Heterogeneous Players",
+      "date": "2026-12-07",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2612.03633",
+      "type": "工作論文",
+      "authors": [
+        "Omer Edhan",
+        "Alessia Isopi"
+      ],
+      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceKeys": [
+        "nep-mic"
+      ],
+      "topics": [
+        "個體經濟"
+      ]
+    },
+    {
+      "id": "1b319a6603b81442f398",
+      "title": "Dropout Disclosure in English Auctions with Loss-Averse Bidders",
+      "date": "2026-12-07",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:sef:csefwp:807",
+      "type": "工作論文",
+      "authors": [
+        "Antonio Rosato"
+      ],
+      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceKeys": [
+        "nep-mic"
+      ],
+      "topics": [
+        "個體經濟",
+        "賽局理論"
+      ]
+    },
+    {
+      "id": "333ae2da5d7850fb2248",
+      "title": "Decision Theory with Degree of Membership in the State Space",
+      "date": "2026-12-07",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:nbr:nberwo:36082",
+      "type": "工作論文",
+      "authors": [
+        "Jeff Dominitz",
+        "Charles F. Manski"
+      ],
+      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceKeys": [
+        "nep-mic"
+      ],
+      "topics": [
+        "個體經濟"
+      ]
+    },
+    {
+      "id": "a05a810d12d8d7311d95",
+      "title": "Cartel dynamics and Leniency policy: Self-reporting to start over with a clean slate",
+      "date": "2026-12-07",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:mal:wpaper:2026-2",
+      "type": "工作論文",
+      "authors": [
+        "Adriana Alventosa",
+        "José Manuel Ordóñez-de-Haro",
+        "Javier Rodero Cosano"
+      ],
+      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceKeys": [
+        "nep-mic"
+      ],
+      "topics": [
+        "個體經濟"
+      ]
+    },
+    {
+      "id": "1e243cdd25421e80a85f",
+      "title": "Bidding under Coarse Information",
+      "date": "2026-12-07",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:ven:wpaper:2026:29",
+      "type": "工作論文",
+      "authors": [
+        "Fabio Michelucci",
+        "Marco Licalzi"
+      ],
+      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceKeys": [
+        "nep-mic"
+      ],
+      "topics": [
+        "個體經濟",
+        "賽局理論"
+      ]
+    },
+    {
+      "id": "fe71a44ad910321f1ff6",
+      "title": "Betweenness-based comparability and independence of irrelevant alternatives",
+      "date": "2026-12-07",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2612.01319",
+      "type": "工作論文",
+      "authors": [
+        "Hidekazu Anno"
+      ],
+      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceKeys": [
+        "nep-mic"
+      ],
+      "topics": [
+        "個體經濟"
+      ]
+    },
+    {
+      "id": "cea599e455acf41fa3fb",
+      "title": "AI and Cybersecurity: An Equilibrium Approach",
+      "date": "2026-12-07",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:tse:wpaper:132371",
+      "type": "工作論文",
+      "authors": [
+        "de Cornière, Alexandre",
+        "Jeon, Doh-Shin"
+      ],
+      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceKeys": [
+        "nep-mic"
+      ],
+      "topics": [
+        "個體經濟"
+      ]
+    },
+    {
+      "id": "7ebb0946b6c96099395e",
+      "title": "A Winner’s Blessing? Inferential Naïvety in English Auctions with Interdependent Values",
+      "date": "2026-12-07",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:sef:csefwp:806",
+      "type": "工作論文",
+      "authors": [
+        "Antonio Rosato"
+      ],
+      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceKeys": [
+        "nep-mic"
+      ],
+      "topics": [
+        "個體經濟",
+        "賽局理論"
+      ]
+    },
+    {
       "id": "f222012fb4a36df62012",
       "title": "Faruk Akkuş, David Embick & Mohammed A. Salih, Case and the Syntax of Argument Indexation: Sorani Kurdish and Beyond (Oxford Studies in Theoretical Linguistics 88 ). Oxford: Oxford University Press, 2025. Pp. xiii + 326.",
       "date": "2026-12-03",
@@ -827,7 +1093,8 @@
       ],
       "topics": [
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "5d20cc65561b0b860bfc",
@@ -846,7 +1113,8 @@
       ],
       "topics": [
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "506014b74ed2005c1f90",
@@ -888,7 +1156,8 @@
       ],
       "topics": [
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "4e1273744b41f0c043df",
@@ -926,7 +1195,8 @@
       ],
       "topics": [
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "bd35ff3fea27de62e80d",
@@ -945,7 +1215,8 @@
       ],
       "topics": [
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "16b78fd85b77d060a8e4",
@@ -1084,7 +1355,8 @@
       ],
       "topics": [
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "901b98c7ca94e5cc680a",
@@ -1102,7 +1374,8 @@
       ],
       "topics": [
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "3d8406f3de2952b02641",
@@ -1120,7 +1393,8 @@
       ],
       "topics": [
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "301ebc7a28d1d027235f",
@@ -1138,7 +1412,8 @@
       ],
       "topics": [
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "f0b02a4a3dd72c5fc848",
@@ -1179,7 +1454,8 @@
       ],
       "topics": [
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "c95015b8da400f19671e",
@@ -1198,7 +1474,8 @@
       "topics": [
         "個體經濟",
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "2c7b38a365c428045188",
@@ -1237,7 +1514,8 @@
       ],
       "topics": [
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "f4700a3745f29293bed7",
@@ -1255,7 +1533,8 @@
       ],
       "topics": [
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "5d5ece6d88552d227846",
@@ -1296,7 +1575,8 @@
       ],
       "topics": [
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "f393267ddb3d8ef37319",
@@ -3702,294 +3982,6 @@
       "topics": [
         "應用個經"
       ]
-    },
-    {
-      "id": "e4e73fefa92e5eaf08ea",
-      "title": "Dynamic Test Design",
-      "date": "2026-11-09",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:bon:boncrc:crctr224_2025_795",
-      "type": "工作論文",
-      "authors": [
-        "Doruk Cetemen",
-        "Francesc Dilmé"
-      ],
-      "sourceName": "RePEc NEP · Microeconomics",
-      "sourceKeys": [
-        "nep-mic"
-      ],
-      "topics": [
-        "個體經濟"
-      ],
-      "stale": false
-    },
-    {
-      "id": "c248486e05d461d3eda8",
-      "title": "Does Generative AI Narrow Education-based Productivity Gaps? Evidence from a Randomized Experiment",
-      "date": "2026-11-09",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:idb:brikps:14819",
-      "type": "工作論文",
-      "authors": [
-        "Cruces, Guillermo",
-        "Fernández Meijide, Diego",
-        "Galiani, Sebastián",
-        "Gálvez, Ramiro H.",
-        "Lombardi, María"
-      ],
-      "sourceName": "RePEc NEP · Experimental Economics",
-      "sourceKeys": [
-        "nep-exp"
-      ],
-      "topics": [
-        "實驗／行為經濟"
-      ],
-      "stale": false
-    },
-    {
-      "id": "9b623c9cecb1ae209034",
-      "title": "Displacement Is Endogenous: AI Workers in a Search-and-Matching Labor Market",
-      "date": "2026-11-09",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:arx:papers:2610.14850",
-      "type": "工作論文",
-      "authors": [
-        "Ibrahim Denis Fofanah"
-      ],
-      "sourceName": "RePEc NEP · Labor Economics",
-      "sourceKeys": [
-        "nep-lab"
-      ],
-      "topics": [
-        "應用個經"
-      ]
-    },
-    {
-      "id": "d7bbb8299160d6654a81",
-      "title": "Different Strokes for Different Folks? Experimental Evidence on the Effectiveness of Input and Output Incentive Contracts for Health Care Providers with Varying Skills - A Reproducibility and Replicability Assessment of Mohanan et al. (2021)",
-      "date": "2026-11-09",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:zbw:i4rdps:345",
-      "type": "工作論文",
-      "authors": [
-        "Bogler, Lisa",
-        "Neubauer, Florian",
-        "Rose, Julian",
-        "Ankel-Peters, Jörg"
-      ],
-      "sourceName": "RePEc NEP · Experimental Economics",
-      "sourceKeys": [
-        "nep-exp"
-      ],
-      "topics": [
-        "實驗／行為經濟"
-      ],
-      "stale": false
-    },
-    {
-      "id": "d51ec2a5c4925c83095e",
-      "title": "Cross-Channel Strategy in Platform Competition",
-      "date": "2026-11-09",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:dpr:wpaper:1324",
-      "type": "工作論文",
-      "authors": [
-        "Seiya Hirano",
-        "Yuta Kittaka"
-      ],
-      "sourceName": "RePEc NEP · Game Theory",
-      "sourceKeys": [
-        "nep-gth"
-      ],
-      "topics": [
-        "賽局理論"
-      ],
-      "stale": false
-    },
-    {
-      "id": "266aca9fa5c1a0f1167d",
-      "title": "Conference Design for Consensus under KL Acceptance",
-      "date": "2026-11-09",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:arx:papers:2610.33555",
-      "type": "工作論文",
-      "authors": [
-        "Liping Tang",
-        "Michiko Ogaku"
-      ],
-      "sourceName": "RePEc NEP · Game Theory",
-      "sourceKeys": [
-        "nep-gth"
-      ],
-      "topics": [
-        "賽局理論"
-      ],
-      "stale": false
-    },
-    {
-      "id": "92d692760f508751248a",
-      "title": "Coalition-Proof Disclosure",
-      "date": "2026-11-09",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:arx:papers:2610.15087",
-      "type": "工作論文",
-      "authors": [
-        "Germ\\'an Gieczewski",
-        "Maria Titova"
-      ],
-      "sourceName": "RePEc NEP · Game Theory",
-      "sourceKeys": [
-        "nep-gth"
-      ],
-      "topics": [
-        "賽局理論"
-      ],
-      "stale": false
-    },
-    {
-      "id": "2a86f81d822ec5ef46d9",
-      "title": "Cloud Voting",
-      "date": "2026-11-09",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:ces:ceswps:_13120",
-      "type": "工作論文",
-      "authors": [
-        "Hans Gersbach",
-        "Elias Kolleck"
-      ],
-      "sourceName": "RePEc NEP · Microeconomics",
-      "sourceKeys": [
-        "nep-mic"
-      ],
-      "topics": [
-        "個體經濟"
-      ],
-      "stale": false
-    },
-    {
-      "id": "53afd433ac426033836f",
-      "title": "Challenges to scaling a youth violence reduction intervention: Evidence from a field experiment and qualitative data",
-      "date": "2026-11-09",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:ifs:ifsewp:26/64",
-      "type": "工作論文",
-      "authors": [
-        "Sarah Cattan",
-        "Pulkit Bajpai",
-        "Julian Edbrooke-Childs",
-        "Emily Stapley",
-        "Monica Costa Dias",
-        "Jenna Jacob"
-      ],
-      "sourceName": "RePEc NEP · Experimental Economics",
-      "sourceKeys": [
-        "nep-exp"
-      ],
-      "topics": [
-        "實驗／行為經濟"
-      ],
-      "stale": false
-    },
-    {
-      "id": "2983bc707e3eaf40dff0",
-      "title": "Centripetal Structure in Electoral Competition with Alienation-Based AbstentionAuthor-Name: Aman Ray",
-      "date": "2026-11-09",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:mad:wpaper:2026-312",
-      "type": "工作論文",
-      "authors": [
-        "Srikanth B. Pai"
-      ],
-      "sourceName": "RePEc NEP · Game Theory",
-      "sourceKeys": [
-        "nep-gth"
-      ],
-      "topics": [
-        "賽局理論"
-      ],
-      "stale": false
-    },
-    {
-      "id": "b4e0ad252eb0f86d892a",
-      "title": "Biased Beliefs, Job Search, and Welfare: A Structural Analysis of Coaching and Counseling",
-      "date": "2026-11-09",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:rug:rugwps:26/1155",
-      "type": "工作論文",
-      "authors": [
-        "Patrick Arni",
-        "Bart Cockx",
-        "Andrey Launov"
-      ],
-      "sourceName": "RePEc NEP · Labor Economics",
-      "sourceKeys": [
-        "nep-lab"
-      ],
-      "topics": [
-        "應用個經",
-        "實驗／行為經濟"
-      ]
-    },
-    {
-      "id": "7f121fb1440e8084fd5c",
-      "title": "Artificial Intelligence and Support for Labor Market Policies: Evidence from a Survey Experiment",
-      "date": "2026-11-09",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:zbw:glodps:1856",
-      "type": "工作論文",
-      "authors": [
-        "Angei, Fabio",
-        "Balia, Silvia",
-        "Brau, Rinaldo",
-        "Sulis, Giovanni"
-      ],
-      "sourceName": "RePEc NEP · Labor Economics",
-      "sourceKeys": [
-        "nep-lab"
-      ],
-      "topics": [
-        "應用個經"
-      ]
-    },
-    {
-      "id": "ccfe097954617a266af4",
-      "title": "Are opposite-order equilibria impossible?Author-Name: Aman Ray",
-      "date": "2026-11-09",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:mad:wpaper:2026-313",
-      "type": "工作論文",
-      "authors": [
-        "Srikanth B. Pai"
-      ],
-      "sourceName": "RePEc NEP · Game Theory",
-      "sourceKeys": [
-        "nep-gth"
-      ],
-      "topics": [
-        "賽局理論"
-      ],
-      "stale": false
-    },
-    {
-      "id": "8c52bb7eb452d731bae2",
-      "title": "An extension of the Myerson-Satterthwaite theorem with an application to the river sharing problem",
-      "date": "2026-11-09",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:wis:wpaper:2605",
-      "type": "工作論文",
-      "authors": [
-        "Hu Lu",
-        "Yuntong Wang"
-      ],
-      "sourceName": "RePEc NEP · Microeconomics",
-      "sourceKeys": [
-        "nep-mic"
-      ],
-      "topics": [
-        "個體經濟",
-        "賽局理論"
-      ],
-      "stale": false
     }
   ],
   "sources": [
@@ -4041,7 +4033,7 @@
       "examined": 0,
       "matches": 0,
       "issues": [
-        "URLError"
+        "TimeoutError"
       ],
       "status": "error"
     },
@@ -4090,7 +4082,7 @@
       "source": "RePEc NEP · Microeconomics",
       "url": "https://nep.repec.org/nep-mic",
       "group": "papers",
-      "examined": 30,
+      "examined": 20,
       "matches": 14,
       "issues": [],
       "status": "ok"
@@ -4164,6 +4156,6 @@
     "應用個經",
     "語言學"
   ],
-  "last_scan_attempt": "2026-12-06T16:50:02.613115Z",
-  "run_id": "47675255915"
+  "last_scan_attempt": "2026-12-07T08:41:02.812974Z",
+  "run_id": "47782340302"
 }
