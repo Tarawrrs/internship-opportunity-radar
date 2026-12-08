@@ -1,40 +1,6 @@
 {
   "events": [
     {
-      "id": "a95ef3a662f16badadb9",
-      "title": "Platforms for Growth: Multinationals, Trade, and Technology Diffusion",
-      "date": "2026-12-08",
-      "time": "14:30",
-      "endTime": "",
-      "venue": "Conference Room B110",
-      "speaker": "Professor Nghiêm Q. Huỳnh",
-      "url": "https://www.econ.sinica.edu.tw/4d49b1b1-d551-4956-84a5-6bbf392d8417/posts/8427",
-      "type": "演講／研討會",
-      "institution": "中研院",
-      "sourceKey": "sinica-econ-seminars",
-      "sourceName": "中研院經濟所",
-      "topics": [
-        "其他學術活動"
-      ]
-    },
-    {
-      "id": "8e4c4cd2947003eafaf8",
-      "title": "Workshop on Conducting Fieldwork on Modality in Austronesian Languages",
-      "date": "2026-12-08",
-      "time": "",
-      "endTime": "",
-      "venue": "",
-      "speaker": "",
-      "url": "https://www.ling.sinica.edu.tw/main/zh-tw?act=activity_list&c=list&type=2",
-      "type": "研討會",
-      "institution": "中研院",
-      "sourceKey": "sinica-ling-seminars",
-      "sourceName": "中研院語言所",
-      "topics": [
-        "語言學"
-      ]
-    },
-    {
       "id": "4aca26090eb0a9ecfd1b",
       "title": "Charitable Giving in Wartime: Evidence from Ukraine's War Fundraising",
       "date": "2026-12-09",
@@ -1272,7 +1238,8 @@
       "topics": [
         "數理經濟",
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "1d7631354319e37884f4",
@@ -1411,8 +1378,7 @@
       "topics": [
         "數理經濟",
         "個體經濟"
-      ],
-      "stale": false
+      ]
     },
     {
       "id": "70aaa4372ed3a314c4c1",
@@ -4111,8 +4077,8 @@
       "source": "中研院經濟所",
       "url": "https://www.econ.sinica.edu.tw/pages/29",
       "group": "events",
-      "examined": 24,
-      "matches": 12,
+      "examined": 23,
+      "matches": 11,
       "issues": [],
       "status": "ok"
     },
@@ -4122,7 +4088,7 @@
       "url": "https://www.ling.sinica.edu.tw/main/zh-tw",
       "group": "events",
       "examined": 6,
-      "matches": 6,
+      "matches": 5,
       "issues": [],
       "status": "ok"
     },
@@ -4245,6 +4211,6 @@
     "應用個經",
     "語言學"
   ],
-  "last_scan_attempt": "2026-12-08T11:04:05.795164Z",
-  "run_id": "48045792611"
+  "last_scan_attempt": "2026-12-08T16:50:00.783110Z",
+  "run_id": "48110549651"
 }
