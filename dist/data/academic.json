@@ -309,6 +309,23 @@
       ]
     },
     {
+      "id": "d19b17e2a21a212ba952",
+      "title": "Household Data and Computing Labor in the Making of Microeconometrics",
+      "date": "2026-12-17",
+      "time": "13:30",
+      "endTime": "15:00",
+      "venue": "社科503",
+      "speaker": "鄭仲棠",
+      "url": "https://econ.ntu.edu.tw/archives/18955",
+      "type": "演講／研討會",
+      "institution": "台大",
+      "sourceKey": "ntu-econ-seminars",
+      "sourceName": "台大經濟系",
+      "topics": [
+        "應用個經"
+      ]
+    },
+    {
       "id": "74fd7886faaa23202aeb",
       "title": "Protection versus Differentiation: Trademarks, Marketing, and Firm Performance",
       "date": "2026-12-17",
@@ -1238,8 +1255,7 @@
       "topics": [
         "數理經濟",
         "個體經濟"
-      ],
-      "stale": false
+      ]
     },
     {
       "id": "1d7631354319e37884f4",
@@ -1378,7 +1394,8 @@
       "topics": [
         "數理經濟",
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "70aaa4372ed3a314c4c1",
@@ -4048,7 +4065,7 @@
       "url": "https://econ.ntu.edu.tw/",
       "group": "events",
       "examined": 676,
-      "matches": 11,
+      "matches": 12,
       "issues": [],
       "status": "ok"
     },
@@ -4087,7 +4104,7 @@
       "source": "中研院語言所",
       "url": "https://www.ling.sinica.edu.tw/main/zh-tw",
       "group": "events",
-      "examined": 6,
+      "examined": 5,
       "matches": 5,
       "issues": [],
       "status": "ok"
@@ -4107,7 +4124,7 @@
       "source": "中研院資訊所",
       "url": "https://www.iis.sinica.edu.tw/zh/page/Events/seminar.html",
       "group": "events",
-      "examined": 63,
+      "examined": 64,
       "matches": 0,
       "issues": [],
       "status": "ok"
@@ -4211,6 +4228,6 @@
     "應用個經",
     "語言學"
   ],
-  "last_scan_attempt": "2026-12-08T16:50:00.783110Z",
-  "run_id": "48110549651"
+  "last_scan_attempt": "2026-12-09T11:46:18.878573Z",
+  "run_id": "48294491176"
 }

@@ -399,7 +399,7 @@
     "deadline": null,
     "deadlineTime": "",
     "verificationStatus": "pending",
-    "verificationNote": "近期求才公告未列明截止日或隨到隨審，請確認是否仍收件。",
+    "verificationNote": "已不在本輪近期公告範圍內，是否仍收件請見原公告。",
     "firstSeen": "2026-11-13",
     "lastSeen": "2026-12-09",
     "status": "review"
@@ -497,7 +497,7 @@
     "deadline": null,
     "deadlineTime": "",
     "verificationStatus": "pending",
-    "verificationNote": "近期求才公告未列明截止日或隨到隨審，請確認是否仍收件。",
+    "verificationNote": "已不在本輪近期公告範圍內，是否仍收件請見原公告。",
     "firstSeen": "2026-11-13",
     "lastSeen": "2026-12-09",
     "status": "review"
