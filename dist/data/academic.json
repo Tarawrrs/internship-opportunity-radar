@@ -1,74 +1,6 @@
 {
   "events": [
     {
-      "id": "4aca26090eb0a9ecfd1b",
-      "title": "Charitable Giving in Wartime: Evidence from Ukraine's War Fundraising",
-      "date": "2026-12-09",
-      "time": "09:00",
-      "endTime": "",
-      "venue": "Online",
-      "speaker": "Professor Andrew Kosenko",
-      "url": "https://www.econ.sinica.edu.tw/4d49b1b1-d551-4956-84a5-6bbf392d8417/posts/8602",
-      "type": "演講／研討會",
-      "institution": "中研院",
-      "sourceKey": "sinica-econ-seminars",
-      "sourceName": "中研院經濟所",
-      "topics": [
-        "其他學術活動"
-      ]
-    },
-    {
-      "id": "2d6cb6dd55e97f9caaea",
-      "title": "Charitable Giving in Wartime: Evidence from Ukraine’s War Fundraising",
-      "date": "2026-12-09",
-      "time": "09:00",
-      "endTime": "10:30",
-      "venue": "HKBU\nPolitical Economy",
-      "speaker": "聯校/Prof. Andrew KOSENKO (Marist University)",
-      "url": "https://econ.ntu.edu.tw/archives/18955",
-      "type": "演講／研討會",
-      "institution": "台大",
-      "sourceKey": "ntu-econ-seminars",
-      "sourceName": "台大經濟系",
-      "topics": [
-        "其他學術活動"
-      ]
-    },
-    {
-      "id": "667434d7f659e766b1bd",
-      "title": "【語言所學術演講】Reconstructing Unknown Languages: Formosan Languages",
-      "date": "2026-12-09",
-      "time": "14:00",
-      "endTime": "16:30",
-      "venue": "人文館3樓337教室",
-      "speaker": "李壬癸 | 中央研究院語言學研究所",
-      "url": "https://linguistics.ntu.edu.tw/announcement/events#lct0tvi8heofc8d6cshz0v9l",
-      "type": "演講／研討會",
-      "institution": "台大",
-      "sourceKey": "ntu-gil",
-      "sourceName": "台大語言所",
-      "topics": [
-        "語言學"
-      ]
-    },
-    {
-      "id": "41cbb5d4a4d65dfb2b64",
-      "title": "Characteristics Design: A Hedonic Approach to Optimal Product Differentiation",
-      "date": "2026-12-09",
-      "time": "14:30",
-      "endTime": "",
-      "venue": "Conference Room B110",
-      "speaker": "Professor Masaki Miyashita",
-      "url": "https://www.econ.sinica.edu.tw/4d49b1b1-d551-4956-84a5-6bbf392d8417/posts/8518",
-      "type": "演講／研討會",
-      "institution": "中研院",
-      "sourceKey": "sinica-econ-seminars",
-      "sourceName": "中研院經濟所",
-      "topics": [
-        "個體經濟"
-      ]
-    },
-    {
       "id": "abebbb939cf6ee0cf8a2",
       "title": "Oceanic clausal morphosyntax: a diachronic endpoint or evidence of processes of change?",
       "date": "2026-12-10",
@@ -4065,7 +3997,7 @@
       "url": "https://econ.ntu.edu.tw/",
       "group": "events",
       "examined": 676,
-      "matches": 12,
+      "matches": 11,
       "issues": [],
       "status": "ok"
     },
@@ -4085,7 +4017,7 @@
       "url": "https://linguistics.ntu.edu.tw/announcement/events",
       "group": "events",
       "examined": 10,
-      "matches": 3,
+      "matches": 2,
       "issues": [],
       "status": "ok"
     },
@@ -4094,8 +4026,8 @@
       "source": "中研院經濟所",
       "url": "https://www.econ.sinica.edu.tw/pages/29",
       "group": "events",
-      "examined": 23,
-      "matches": 11,
+      "examined": 21,
+      "matches": 9,
       "issues": [],
       "status": "ok"
     },
@@ -4228,6 +4160,6 @@
     "應用個經",
     "語言學"
   ],
-  "last_scan_attempt": "2026-12-09T11:46:18.878573Z",
-  "run_id": "48294491176"
+  "last_scan_attempt": "2026-12-09T16:50:22.735763Z",
+  "run_id": "48353792850"
 }
