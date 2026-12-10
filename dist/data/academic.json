@@ -1,23 +1,6 @@
 {
   "events": [
     {
-      "id": "abebbb939cf6ee0cf8a2",
-      "title": "Oceanic clausal morphosyntax: a diachronic endpoint or evidence of processes of change?",
-      "date": "2026-12-10",
-      "time": "10:00",
-      "endTime": "12:00",
-      "venue": "Meeting Room 519",
-      "speaker": "Bethwyn Evans",
-      "url": "https://www.ling.sinica.edu.tw/main/en?/sign/BEvans",
-      "type": "演講",
-      "institution": "中研院",
-      "sourceKey": "sinica-ling-seminars",
-      "sourceName": "中研院語言所",
-      "topics": [
-        "語言學"
-      ]
-    },
-    {
       "id": "240a661b22480b654086",
       "title": "Information Design in Supermodular Games",
       "date": "2026-12-10",
@@ -1268,7 +1251,8 @@
       "topics": [
         "數理經濟",
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "b424d5eafbbf6fe55f28",
@@ -1326,8 +1310,7 @@
       "topics": [
         "數理經濟",
         "個體經濟"
-      ],
-      "stale": false
+      ]
     },
     {
       "id": "70aaa4372ed3a314c4c1",
@@ -4036,8 +4019,8 @@
       "source": "中研院語言所",
       "url": "https://www.ling.sinica.edu.tw/main/zh-tw",
       "group": "events",
-      "examined": 5,
-      "matches": 5,
+      "examined": 4,
+      "matches": 4,
       "issues": [],
       "status": "ok"
     },
@@ -4160,6 +4143,6 @@
     "應用個經",
     "語言學"
   ],
-  "last_scan_attempt": "2026-12-09T16:50:22.735763Z",
-  "run_id": "48353792850"
+  "last_scan_attempt": "2026-12-10T14:39:42.886003Z",
+  "run_id": "48570247821"
 }
