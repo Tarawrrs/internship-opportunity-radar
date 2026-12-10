@@ -1,43 +1,29 @@
 {
-  "last_scan_attempt": "2026-12-10T14:39:36.786514Z",
-  "last_successful_scan": "2026-12-10T14:39:36.786514Z",
+  "last_scan_attempt": "2026-12-10T16:50:25.007923Z",
+  "last_successful_scan": "2026-12-10T16:50:25.007923Z",
   "interval_days": 1,
   "scan_status": "partial",
-  "job_count": 48,
-  "review_count": 42,
+  "job_count": 37,
+  "review_count": 53,
   "archive_count": 68,
-  "records_examined": 4449,
-  "new_count": 2,
-  "new_ids": [
-    "taiwanjobs-14874141",
-    "nccu-career-4403"
-  ],
+  "records_examined": 4494,
+  "new_count": 0,
+  "new_ids": [],
   "recent_ids": [
     "ntpu-fin-184",
-    "yourator-d7050390fd2fc3e09cb5",
     "sinica-12279",
     "sinica-12165",
     "sinica-iis-11723-part",
-    "cake-e3911a501b49dbf62a82",
-    "cake-8b646c7bd58d9ac1de57",
     "sinica-gis-20261130",
-    "cake-2638d7de0f434b161f16",
-    "cake-7d15387c7908c674ea30",
     "shopline-V2GCEymjVq",
     "supergeo-7sa5e",
-    "cake-d7c6f05b1ce074c9e9ff",
-    "cake-6a4f2be9556b29ed181f",
-    "cake-1add4324ea71d1184cd7",
     "shopline-Ujgi4rGMS1",
-    "yourator-18abef38b81e97275d22",
     "ntutec-internships",
     "taiwanjobs-14874141",
     "nccu-career-4403",
-    "cake-444d7695c6106382a416",
-    "welo-a78aee97-c92d-4837-b1da-10c361e4d2de",
-    "cake-8eeb11639b6f6e4c55b3"
+    "welo-a78aee97-c92d-4837-b1da-10c361e4d2de"
   ],
-  "new_review_count": 1,
+  "new_review_count": 0,
   "location_policy": "taipei-taiwan-remote-v1",
   "sources": [
     {
@@ -45,7 +31,7 @@
       "sourceKey": "taiwanjobs:taipei",
       "url": "https://data.gov.tw/dataset/44062",
       "status": "ok",
-      "examined": 2407,
+      "examined": 2448,
       "matches": 3,
       "issues": [],
       "active": 3,
@@ -111,7 +97,7 @@
       "sourceKey": "campus:ntu-career",
       "url": "https://career.ntu.edu.tw/board/index/tab/2",
       "status": "ok",
-      "examined": 10,
+      "examined": 9,
       "matches": 0,
       "issues": [],
       "active": 0,
@@ -178,12 +164,11 @@
       "source": "資誠 PwC",
       "sourceKey": "workday:pwc",
       "url": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers",
-      "status": "partial",
-      "examined": 6,
+      "status": "error",
+      "examined": 0,
       "matches": 0,
       "issues": [
-        "-2027_767890WD · HTTPError",
-        "-2027-SDC--_772190WD · HTTPError"
+        "HTTPError"
       ],
       "active": 0,
       "review": 1
@@ -192,12 +177,10 @@
       "source": "Mastercard",
       "sourceKey": "workday:mastercard",
       "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers",
-      "status": "error",
-      "examined": 0,
+      "status": "ok",
+      "examined": 4,
       "matches": 0,
-      "issues": [
-        "HTTPError"
-      ],
+      "issues": [],
       "active": 0,
       "review": 0
     },
@@ -273,7 +256,7 @@
       "sourceKey": "greenhouse:agoda",
       "url": "https://job-boards.greenhouse.io/agoda",
       "status": "ok",
-      "examined": 308,
+      "examined": 307,
       "matches": 0,
       "issues": [],
       "active": 0,
@@ -284,7 +267,7 @@
       "sourceKey": "greenhouse:anthropic",
       "url": "https://job-boards.greenhouse.io/anthropic",
       "status": "ok",
-      "examined": 693,
+      "examined": 701,
       "matches": 0,
       "issues": [],
       "active": 0,
@@ -340,7 +323,7 @@
       "url": "https://www.cake.me/jobs?job_types=internship&locations=Taipei%20City%2CTaiwan&locale=zh-TW&remote=full_remote_work%2Cpartial_remote_work",
       "status": "error",
       "examined": 0,
-      "matches": 9,
+      "matches": 0,
       "issues": [
         "刊登清單：HTTP 403",
         "quot-submissions-suspended-quot-2026-summer-internship-creative-and-project-management-depar-47a：HTTP 403",
@@ -353,9 +336,9 @@
         "tour-qc-intern-myproguide：HTTP 403",
         "testing-amp-office-intern-ddd：HTTP 403"
       ],
-      "manual_matches": 9,
-      "active": 9,
-      "review": 3
+      "manual_matches": 0,
+      "active": 0,
+      "review": 12
     },
     {
       "source": "SuDo Research Labs｜研究實習",
@@ -363,14 +346,14 @@
       "url": "https://www.yourator.co/companies/sudoresearch",
       "status": "error",
       "examined": 0,
-      "matches": 2,
+      "matches": 0,
       "issues": [
         "46536：HTTP 403",
         "26012：HTTP 403"
       ],
-      "manual_matches": 2,
-      "active": 2,
-      "review": 0
+      "manual_matches": 0,
+      "active": 0,
+      "review": 2
     },
     {
       "source": "中研院經濟所｜Predoc 與研究計畫",
@@ -496,6 +479,18 @@
   "winter_year": 2027,
   "history": [
     {
+      "id": "48597476153",
+      "event": "repository_dispatch",
+      "finished": "2026-12-10T16:50:25.007923Z",
+      "scan_date": "2026-12-11",
+      "examined": 4494,
+      "new": 0,
+      "status": "partial",
+      "timer_run_id": "48353790184",
+      "academic_status": "partial",
+      "academic_examined": 945
+    },
+    {
       "id": "48570247821",
       "event": "schedule",
       "finished": "2026-12-10T14:39:36.786514Z",
@@ -620,40 +615,30 @@
       "status": "partial",
       "academic_status": "ok",
       "academic_examined": 970
-    },
-    {
-      "id": "47380005524",
-      "event": "repository_dispatch",
-      "finished": "2026-12-04T16:49:12.174481Z",
-      "scan_date": "2026-12-05",
-      "examined": 4573,
-      "new": 0,
-      "status": "partial",
-      "timer_run_id": "47154862154",
-      "academic_status": "partial",
-      "academic_examined": 956
     }
   ],
   "run": {
-    "id": "48570247821",
-    "event": "schedule",
-    "finished": "2026-12-10T14:39:36.786514Z",
-    "scan_date": "2026-12-10",
-    "examined": 4449,
-    "new": 2,
+    "id": "48597476153",
+    "event": "repository_dispatch",
+    "finished": "2026-12-10T16:50:25.007923Z",
+    "scan_date": "2026-12-11",
+    "examined": 4494,
+    "new": 0,
     "status": "partial",
-    "academic_status": "ok",
-    "academic_examined": 957
+    "timer_run_id": "48353790184",
+    "academic_status": "partial",
+    "academic_examined": 945
   },
   "last_schedule": {
-    "id": "48570247821",
-    "event": "schedule",
-    "finished": "2026-12-10T14:39:36.786514Z",
-    "scan_date": "2026-12-10",
-    "examined": 4449,
-    "new": 2,
+    "id": "48597476153",
+    "event": "repository_dispatch",
+    "finished": "2026-12-10T16:50:25.007923Z",
+    "scan_date": "2026-12-11",
+    "examined": 4494,
+    "new": 0,
     "status": "partial",
-    "academic_status": "ok",
-    "academic_examined": 957
+    "timer_run_id": "48353790184",
+    "academic_status": "partial",
+    "academic_examined": 945
   }
 }

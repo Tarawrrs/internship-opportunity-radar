@@ -1,143 +1,6 @@
 {
   "events": [
     {
-      "id": "240a661b22480b654086",
-      "title": "Information Design in Supermodular Games",
-      "date": "2026-12-10",
-      "time": "10:30",
-      "endTime": "",
-      "venue": "Conference Room B110",
-      "speaker": "Professor Yi-Chun Chen (陳逸羣)",
-      "url": "https://www.econ.sinica.edu.tw/4d49b1b1-d551-4956-84a5-6bbf392d8417/posts/8555",
-      "type": "演講／研討會",
-      "institution": "中研院",
-      "sourceKey": "sinica-econ-seminars",
-      "sourceName": "中研院經濟所",
-      "topics": [
-        "個體經濟"
-      ]
-    },
-    {
-      "id": "ae699c98214f745caccd",
-      "title": "Density Forecast Averaging with MIDAS Quantile Regression",
-      "date": "2026-12-10",
-      "time": "13:30",
-      "endTime": "15:00",
-      "venue": "社科503",
-      "speaker": "廖仁哲",
-      "url": "https://econ.ntu.edu.tw/archives/18955",
-      "type": "演講／研討會",
-      "institution": "台大",
-      "sourceKey": "ntu-econ-seminars",
-      "sourceName": "台大經濟系",
-      "topics": [
-        "應用個經"
-      ]
-    },
-    {
-      "id": "a877351192567c492f5b",
-      "title": "Monetary Policy and Diagnostic Asset Price Bubbles",
-      "date": "2026-12-10",
-      "time": "13:30",
-      "endTime": "15:00",
-      "venue": "社科302",
-      "speaker": "Ernie Chuang (NTU)",
-      "url": "https://econ.ntu.edu.tw/archives/18955",
-      "type": "演講／研討會",
-      "institution": "台大",
-      "sourceKey": "ntu-econ-seminars",
-      "sourceName": "台大經濟系",
-      "topics": [
-        "其他學術活動"
-      ]
-    },
-    {
-      "id": "cbf1a5cee4521df5237e",
-      "title": "Potentiating Places? Tax Incentives and Migration Barriers in Vietnam",
-      "date": "2026-12-10",
-      "time": "13:30",
-      "endTime": "15:00",
-      "venue": "社科402",
-      "speaker": "Nghiem Huynh (University of Oklahoma)",
-      "url": "https://econ.ntu.edu.tw/archives/18955",
-      "type": "演講／研討會",
-      "institution": "台大",
-      "sourceKey": "ntu-econ-seminars",
-      "sourceName": "台大經濟系",
-      "topics": [
-        "個體經濟",
-        "應用個經"
-      ]
-    },
-    {
-      "id": "d49421de1e8476f01cfb",
-      "title": "Reputation with Frequent Actions",
-      "date": "2026-12-10",
-      "time": "13:30",
-      "endTime": "15:00",
-      "venue": "社科608",
-      "speaker": "個/Allen Vong (National University of Singapore)",
-      "url": "https://econ.ntu.edu.tw/archives/18955",
-      "type": "演講／研討會",
-      "institution": "台大",
-      "sourceKey": "ntu-econ-seminars",
-      "sourceName": "台大經濟系",
-      "topics": [
-        "其他學術活動"
-      ]
-    },
-    {
-      "id": "9e218732edaa1df60b4b",
-      "title": "清代珠江流域的糧價結構：數據可信度與市場整合度分析，1737-1911",
-      "date": "2026-12-10",
-      "time": "13:30",
-      "endTime": "15:00",
-      "venue": "社科604",
-      "speaker": "賴建誠、高志祥 (NTHU)",
-      "url": "https://econ.ntu.edu.tw/archives/18955",
-      "type": "演講／研討會",
-      "institution": "台大",
-      "sourceKey": "ntu-econ-seminars",
-      "sourceName": "台大經濟系",
-      "topics": [
-        "應用個經"
-      ]
-    },
-    {
-      "id": "a3fb6970172c5cb1fcb0",
-      "title": "Finance Gets Personal: The Lasting Effects of Idiosyncratic Crisis Experiences on Investment Behavior",
-      "date": "2026-12-10",
-      "time": "14:30",
-      "endTime": "",
-      "venue": "Conference Room B110",
-      "speaker": "Professor Danielle Zhang",
-      "url": "https://www.econ.sinica.edu.tw/4d49b1b1-d551-4956-84a5-6bbf392d8417/posts/8521",
-      "type": "演講／研討會",
-      "institution": "中研院",
-      "sourceKey": "sinica-econ-seminars",
-      "sourceName": "中研院經濟所",
-      "topics": [
-        "其他學術活動"
-      ]
-    },
-    {
-      "id": "beafffd57e48b2060a06",
-      "title": "Integrating Genomics into Social Science Research on Health and Aging",
-      "date": "2026-12-10",
-      "time": "15:15",
-      "endTime": "16:15",
-      "venue": "Room 515-G",
-      "speaker": "Meng-Jung ‘MJ’ Lin 林孟瑢",
-      "url": "https://econ.ntu.edu.tw/archives/18955",
-      "type": "演講／研討會",
-      "institution": "台大",
-      "sourceKey": "ntu-econ-seminars",
-      "sourceName": "台大經濟系",
-      "topics": [
-        "其他學術活動"
-      ]
-    },
-    {
       "id": "a7163ec6d4b0878735c0",
       "title": "Zoning: Externalities or Misallocation?",
       "date": "2026-12-11",
@@ -204,7 +67,8 @@
       "sourceName": "台大語言所",
       "topics": [
         "語言學"
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "975694d68b955ce7d507",
@@ -221,7 +85,8 @@
       "sourceName": "台大語言所",
       "topics": [
         "語言學"
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "d19b17e2a21a212ba952",
@@ -3980,7 +3845,7 @@
       "url": "https://econ.ntu.edu.tw/",
       "group": "events",
       "examined": 676,
-      "matches": 11,
+      "matches": 5,
       "issues": [],
       "status": "ok"
     },
@@ -3999,18 +3864,20 @@
       "source": "台大語言所",
       "url": "https://linguistics.ntu.edu.tw/announcement/events",
       "group": "events",
-      "examined": 10,
-      "matches": 2,
-      "issues": [],
-      "status": "ok"
+      "examined": 0,
+      "matches": 0,
+      "issues": [
+        "URLError"
+      ],
+      "status": "error"
     },
     {
       "sourceKey": "sinica-econ-seminars",
       "source": "中研院經濟所",
       "url": "https://www.econ.sinica.edu.tw/pages/29",
       "group": "events",
-      "examined": 21,
-      "matches": 9,
+      "examined": 19,
+      "matches": 7,
       "issues": [],
       "status": "ok"
     },
@@ -4143,6 +4010,6 @@
     "應用個經",
     "語言學"
   ],
-  "last_scan_attempt": "2026-12-10T14:39:42.886003Z",
-  "run_id": "48570247821"
+  "last_scan_attempt": "2026-12-10T16:50:41.576992Z",
+  "run_id": "48597476153"
 }
