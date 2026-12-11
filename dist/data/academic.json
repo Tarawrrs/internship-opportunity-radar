@@ -67,8 +67,7 @@
       "sourceName": "台大語言所",
       "topics": [
         "語言學"
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "975694d68b955ce7d507",
@@ -85,8 +84,7 @@
       "sourceName": "台大語言所",
       "topics": [
         "語言學"
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "d19b17e2a21a212ba952",
@@ -180,7 +178,7 @@
       "date": "2026-12-18",
       "time": "12:10",
       "endTime": "",
-      "venue": "Conference Room C101",
+      "venue": "Conference Room C103",
       "speaker": "Professor Yen-Lien Kuo (郭彥廉)",
       "url": "https://www.econ.sinica.edu.tw/4d49b1b1-d551-4956-84a5-6bbf392d8417/posts/8481",
       "type": "演講／研討會",
@@ -296,6 +294,54 @@
     }
   ],
   "papers": [
+    {
+      "id": "5d63b1e985d538f8e22b",
+      "title": "Modeling variability in German question tags via commitment updates",
+      "date": "2026-12-11",
+      "dateLabel": "出版日期",
+      "url": "https://www.glossa-journal.org/article/id/27177/",
+      "type": "期刊紀錄",
+      "authors": [],
+      "sourceName": "Glossa · General Linguistics",
+      "sourceKeys": [
+        "glossa"
+      ],
+      "topics": [
+        "語言學"
+      ]
+    },
+    {
+      "id": "99dc03e29f4129a99c78",
+      "title": "How language experience reshapes the P-Map: The case of final nasalization in Serudung Murut",
+      "date": "2026-12-11",
+      "dateLabel": "出版日期",
+      "url": "https://www.glossa-journal.org/article/id/29342/",
+      "type": "期刊紀錄",
+      "authors": [],
+      "sourceName": "Glossa · General Linguistics",
+      "sourceKeys": [
+        "glossa"
+      ],
+      "topics": [
+        "語言學"
+      ]
+    },
+    {
+      "id": "a45618ff77720349b923",
+      "title": "Agreement asymmetries under dislocation. Evidence for a biclausal analysis",
+      "date": "2026-12-11",
+      "dateLabel": "出版日期",
+      "url": "https://www.glossa-journal.org/article/id/16492/",
+      "type": "期刊紀錄",
+      "authors": [],
+      "sourceName": "Glossa · General Linguistics",
+      "sourceKeys": [
+        "glossa"
+      ],
+      "topics": [
+        "語言學"
+      ]
+    },
     {
       "id": "bd543b990933b65c4af7",
       "title": "The Value of Ignorance: Behavioral Preferences for Genetic Information and Insurance Market Equilibria",
@@ -3771,71 +3817,6 @@
       "topics": [
         "應用個經"
       ]
-    },
-    {
-      "id": "4e3eeefaa4424f2292c0",
-      "title": "The Resilience and Reinforcement of Group Cohesion in the Face of Economic Inequality",
-      "date": "2026-11-09",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:nwc:wpaper:2026-02",
-      "type": "工作論文",
-      "authors": [
-        "Jozwik, Jan",
-        "Lane, Tom",
-        "Song, Lina",
-        "Zhang, Fan"
-      ],
-      "sourceName": "RePEc NEP · Experimental Economics",
-      "sourceKeys": [
-        "nep-exp"
-      ],
-      "topics": [
-        "實驗／行為經濟"
-      ],
-      "stale": false
-    },
-    {
-      "id": "f3087c20f273da1d646b",
-      "title": "The Good, the Bad, and the Bayesian: Self-Confidence and Algorithmic Advice",
-      "date": "2026-11-09",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:rco:dpaper:589",
-      "type": "工作論文",
-      "authors": [
-        "Rongrong Fu",
-        "Fabian Gerstmeier",
-        "Michel Tolksdorf"
-      ],
-      "sourceName": "RePEc NEP · Experimental Economics",
-      "sourceKeys": [
-        "nep-exp"
-      ],
-      "topics": [
-        "實驗／行為經濟"
-      ],
-      "stale": false
-    },
-    {
-      "id": "486944d2050bc89279b7",
-      "title": "The Geography of (Concurrent) Block Proposing",
-      "date": "2026-11-09",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:arx:papers:2610.18812",
-      "type": "工作論文",
-      "authors": [
-        "Ciamac C. Moallemi",
-        "Mallesh M. Pai",
-        "Dan Robinson",
-        "Christoph Schlegel"
-      ],
-      "sourceName": "RePEc NEP · Game Theory",
-      "sourceKeys": [
-        "nep-gth"
-      ],
-      "topics": [
-        "賽局理論"
-      ],
-      "stale": false
     }
   ],
   "sources": [
@@ -3844,7 +3825,7 @@
       "source": "台大經濟系",
       "url": "https://econ.ntu.edu.tw/",
       "group": "events",
-      "examined": 676,
+      "examined": 671,
       "matches": 5,
       "issues": [],
       "status": "ok"
@@ -3864,12 +3845,10 @@
       "source": "台大語言所",
       "url": "https://linguistics.ntu.edu.tw/announcement/events",
       "group": "events",
-      "examined": 0,
-      "matches": 0,
-      "issues": [
-        "URLError"
-      ],
-      "status": "error"
+      "examined": 10,
+      "matches": 2,
+      "issues": [],
+      "status": "ok"
     },
     {
       "sourceKey": "sinica-econ-seminars",
@@ -4010,6 +3989,6 @@
     "應用個經",
     "語言學"
   ],
-  "last_scan_attempt": "2026-12-10T16:50:41.576992Z",
-  "run_id": "48597476153"
+  "last_scan_attempt": "2026-12-11T15:28:54.139050Z",
+  "run_id": "48813743903"
 }
