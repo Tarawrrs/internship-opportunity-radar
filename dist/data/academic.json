@@ -1,23 +1,6 @@
 {
   "events": [
     {
-      "id": "a7163ec6d4b0878735c0",
-      "title": "Zoning: Externalities or Misallocation?",
-      "date": "2026-12-11",
-      "time": "12:10",
-      "endTime": "",
-      "venue": "Conference Room B110",
-      "speaker": "Professor Wen-Tai Hsu (許文泰)",
-      "url": "https://www.econ.sinica.edu.tw/4d49b1b1-d551-4956-84a5-6bbf392d8417/posts/8350",
-      "type": "演講／研討會",
-      "institution": "中研院",
-      "sourceKey": "sinica-econ-seminars",
-      "sourceName": "中研院經濟所",
-      "topics": [
-        "其他學術活動"
-      ]
-    },
-    {
       "id": "0933d846695bfd935dda",
       "title": "Applied Economics Workshop – Keynote: “Reducing Chemical Dependence Through Biological Control: A Randomized Controlled Trial of Nature-Based Solutions”",
       "date": "2026-12-15",
@@ -3855,8 +3838,8 @@
       "source": "中研院經濟所",
       "url": "https://www.econ.sinica.edu.tw/pages/29",
       "group": "events",
-      "examined": 19,
-      "matches": 7,
+      "examined": 18,
+      "matches": 6,
       "issues": [],
       "status": "ok"
     },
@@ -3989,6 +3972,6 @@
     "應用個經",
     "語言學"
   ],
-  "last_scan_attempt": "2026-12-11T15:28:54.139050Z",
-  "run_id": "48813743903"
+  "last_scan_attempt": "2026-12-11T16:50:38.085045Z",
+  "run_id": "48829255799"
 }
