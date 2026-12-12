@@ -1064,7 +1064,8 @@
       "topics": [
         "數理經濟",
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "1d7631354319e37884f4",
@@ -1158,6 +1159,25 @@
       "authors": [
         "Rastislav Rehák",
         "Maxim Senkov"
+      ],
+      "sourceName": "Journal of Mathematical Economics",
+      "sourceKeys": [
+        "0304-4068"
+      ],
+      "topics": [
+        "數理經濟",
+        "個體經濟"
+      ]
+    },
+    {
+      "id": "14f7cd8c1924a6240ce5",
+      "title": "Assistance-proofness in ranking aggregation",
+      "date": "2026-12-01",
+      "dateLabel": "出版月份",
+      "url": "https://doi.org/10.1016/j.jmateco.2026.103340",
+      "type": "期刊紀錄",
+      "authors": [
+        "Ryoga Doi"
       ],
       "sourceName": "Journal of Mathematical Economics",
       "sourceKeys": [
@@ -3027,6 +3047,47 @@
       "stale": false
     },
     {
+      "id": "670440a980bd604878ef",
+      "title": "Wealth among Siblings in Germany",
+      "date": "2026-11-16",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:iza:izadps:dp19035",
+      "type": "工作論文",
+      "authors": [
+        "Lersch, Philipp",
+        "Schnitzlein, Daniel D.",
+        "Pfeffer, Fabian",
+        "Grabka, Markus"
+      ],
+      "sourceName": "RePEc NEP · Labor Economics",
+      "sourceKeys": [
+        "nep-lab"
+      ],
+      "topics": [
+        "應用個經"
+      ]
+    },
+    {
+      "id": "fed64948e0637a989023",
+      "title": "Understanding Migration Responses to Local Shocks",
+      "date": "2026-11-16",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:iza:izadps:dp19019",
+      "type": "工作論文",
+      "authors": [
+        "Borusyak, Kirill",
+        "Dix-Carneiro, Rafael",
+        "Kovak, Brian"
+      ],
+      "sourceName": "RePEc NEP · Labor Economics",
+      "sourceKeys": [
+        "nep-lab"
+      ],
+      "topics": [
+        "應用個經"
+      ]
+    },
+    {
       "id": "ba7bdb59eb22bdf22e72",
       "title": "Two-Sided Plausibility Constraints in Persuasion",
       "date": "2026-11-16",
@@ -3066,6 +3127,46 @@
       "stale": false
     },
     {
+      "id": "b2357a64d24539b1ded9",
+      "title": "Too old for the job? Two preregistered experiments on age bias in hiring",
+      "date": "2026-11-16",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:osf:socarx:tva49_v1",
+      "type": "工作論文",
+      "authors": [
+        "Rogne, Adrian F.",
+        "Larsen, Edvard N.",
+        "Grødem, Anne Skevik",
+        "Kitterød, Ragni Hege"
+      ],
+      "sourceName": "RePEc NEP · Labor Economics",
+      "sourceKeys": [
+        "nep-lab"
+      ],
+      "topics": [
+        "應用個經"
+      ]
+    },
+    {
+      "id": "7124151c65b2b3ebb859",
+      "title": "The Local and the Firm: Divergent Immigration Outcomes in Brazil",
+      "date": "2026-11-16",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:osf:socarx:uj7qy_v1",
+      "type": "工作論文",
+      "authors": [
+        "Costa, Francisco J M",
+        "Oliveira, Wagner F"
+      ],
+      "sourceName": "RePEc NEP · Labor Economics",
+      "sourceKeys": [
+        "nep-lab"
+      ],
+      "topics": [
+        "應用個經"
+      ]
+    },
+    {
       "id": "5277a13a8862e8c1ba74",
       "title": "The Leninist Vanguard's Dilemma: Information and Coordination in Revolutions",
       "date": "2026-11-16",
@@ -3085,6 +3186,27 @@
         "賽局理論"
       ],
       "stale": false
+    },
+    {
+      "id": "973e337d4f19deb7401f",
+      "title": "State Child Tax Credits and Parental Labor Supply: Evidence from Staggered Adoption",
+      "date": "2026-11-16",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:iza:izadps:dp19046",
+      "type": "工作論文",
+      "authors": [
+        "White, Justin",
+        "Xu, Ziyue",
+        "Hamad, Rita",
+        "Parolin, Zachary"
+      ],
+      "sourceName": "RePEc NEP · Labor Economics",
+      "sourceKeys": [
+        "nep-lab"
+      ],
+      "topics": [
+        "應用個經"
+      ]
     },
     {
       "id": "da0ff7363ff666221572",
@@ -3381,14 +3503,54 @@
         "Evie Thompson",
         "Guy Michaels"
       ],
-      "sourceName": "RePEc NEP · Experimental Economics",
+      "sourceName": "RePEc NEP · Labor Economics",
       "sourceKeys": [
-        "nep-exp"
+        "nep-lab"
       ],
       "topics": [
-        "實驗／行為經濟"
+        "應用個經"
+      ]
+    },
+    {
+      "id": "5ee5f27937f9de0c8e31",
+      "title": "Modeling and Evaluating the Labor Market and Fiscal Effects of Immigration",
+      "date": "2026-11-16",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:iza:izadps:dp19021",
+      "type": "工作論文",
+      "authors": [
+        "Battisti, Michele",
+        "Peri, Giovanni",
+        "Romano, Eleonora"
       ],
-      "stale": false
+      "sourceName": "RePEc NEP · Labor Economics",
+      "sourceKeys": [
+        "nep-lab"
+      ],
+      "topics": [
+        "應用個經"
+      ]
+    },
+    {
+      "id": "2a56501c609115a9f5a9",
+      "title": "Meetings",
+      "date": "2026-11-16",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:iza:izadps:dp19033",
+      "type": "工作論文",
+      "authors": [
+        "Deming, David",
+        "Loken, Katrine",
+        "Willén, Alexander",
+        "Xu, Yaling"
+      ],
+      "sourceName": "RePEc NEP · Labor Economics",
+      "sourceKeys": [
+        "nep-lab"
+      ],
+      "topics": [
+        "應用個經"
+      ]
     },
     {
       "id": "dcaa9edf78eaeceb6cca",
@@ -3432,6 +3594,47 @@
       "stale": false
     },
     {
+      "id": "59a4f393d8d0c824eabf",
+      "title": "Job Displacement and Mental Healthcare: Treatment Responses after Mass Layoffs",
+      "date": "2026-11-16",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:iza:izadps:dp19031",
+      "type": "工作論文",
+      "authors": [
+        "Bilgrami, Anam",
+        "Bertoni, Marco",
+        "Yu, Dandan",
+        "Best, Rohan",
+        "Saba, Noura",
+        "Tran, My"
+      ],
+      "sourceName": "RePEc NEP · Labor Economics",
+      "sourceKeys": [
+        "nep-lab"
+      ],
+      "topics": [
+        "應用個經"
+      ]
+    },
+    {
+      "id": "c6baa4e41ada80ddb09a",
+      "title": "Identification and estimation of intergenerational income mobility measures",
+      "date": "2026-11-16",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:ehl:lserod:141991",
+      "type": "工作論文",
+      "authors": [
+        "Puerta-Cuartas, Alejandro"
+      ],
+      "sourceName": "RePEc NEP · Labor Economics",
+      "sourceKeys": [
+        "nep-lab"
+      ],
+      "topics": [
+        "應用個經"
+      ]
+    },
+    {
       "id": "32c5a0ac522aa07b8697",
       "title": "Generative AI Boosts Productivity Across the Expertise Ladder",
       "date": "2026-11-16",
@@ -3449,6 +3652,25 @@
         "實驗／行為經濟"
       ],
       "stale": false
+    },
+    {
+      "id": "1fc467006cf39b317cdc",
+      "title": "Gender Identity and Recorded Offending: Evidence from Linked Population Data",
+      "date": "2026-11-16",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:aut:wpaper:2026-05",
+      "type": "工作論文",
+      "authors": [
+        "Maxine J. Lee",
+        "Alexander Plum"
+      ],
+      "sourceName": "RePEc NEP · Labor Economics",
+      "sourceKeys": [
+        "nep-lab"
+      ],
+      "topics": [
+        "應用個經"
+      ]
     },
     {
       "id": "115bef4a3b87b0bc9c5f",
@@ -3516,6 +3738,27 @@
       "stale": false
     },
     {
+      "id": "767df4a933ecc7892549",
+      "title": "Dynamic Individuals, Static Neighborhoods: Migration and Earnings Changes in Poor Neighborhoods",
+      "date": "2026-11-16",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:fip:fedpwp:104037",
+      "type": "工作論文",
+      "authors": [
+        "Andrew Garin",
+        "Ethan Jenkins",
+        "Evan Mast",
+        "Bryan Stuart"
+      ],
+      "sourceName": "RePEc NEP · Labor Economics",
+      "sourceKeys": [
+        "nep-lab"
+      ],
+      "topics": [
+        "應用個經"
+      ]
+    },
+    {
       "id": "b466ac9ce3b9c513b0ba",
       "title": "Digitizing Extension Services: Evidence from a Two-Sided Randomized Experiment in Indonesia",
       "date": "2026-11-16",
@@ -3556,250 +3799,6 @@
         "個體經濟"
       ],
       "stale": false
-    },
-    {
-      "id": "4317af8f2070aaaf63ce",
-      "title": "Designing Behavioral Profiles for Language Model Simulation of Out-of-Distribution Human Behavior",
-      "date": "2026-11-16",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:arx:papers:2611.00661",
-      "type": "工作論文",
-      "authors": [
-        "Robin Na",
-        "Kehang Zhu",
-        "Logan Cross",
-        "Michiel A. Bakker"
-      ],
-      "sourceName": "RePEc NEP · Experimental Economics",
-      "sourceKeys": [
-        "nep-exp"
-      ],
-      "topics": [
-        "實驗／行為經濟"
-      ],
-      "stale": false
-    },
-    {
-      "id": "35d8a0f16c00e9e70017",
-      "title": "Design of efficient mechanisms for industrial pollution control",
-      "date": "2026-11-16",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:gmf:papers:2026-07",
-      "type": "工作論文",
-      "authors": [
-        "Alberto Álvarez-López",
-        "Filipe Martins",
-        "Alberto A. Pinto"
-      ],
-      "sourceName": "RePEc NEP · Game Theory",
-      "sourceKeys": [
-        "nep-gth"
-      ],
-      "topics": [
-        "賽局理論"
-      ],
-      "stale": false
-    },
-    {
-      "id": "574dfa5c33051e826ebd",
-      "title": "Debiasing Law Enforcement Officers: Evidence from an Expressive Arts Intervention in India",
-      "date": "2026-11-16",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:nbr:nberwo:35986",
-      "type": "工作論文",
-      "authors": [
-        "Sofia Amaral",
-        "Girija Borker",
-        "Nishith Prakash",
-        "María Micaela Sviatschi"
-      ],
-      "sourceName": "RePEc NEP · Experimental Economics",
-      "sourceKeys": [
-        "nep-exp"
-      ],
-      "topics": [
-        "實驗／行為經濟"
-      ],
-      "stale": false
-    },
-    {
-      "id": "dce45fa02e8446fdb9c7",
-      "title": "Credit and small-scale solar demand: Experimental evidence from small firms in Kenya",
-      "date": "2026-11-16",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:unu:wpaper:wp-2026-110",
-      "type": "工作論文",
-      "authors": [
-        "Jiayue Zhang",
-        "Yunyu Shu",
-        "Wycliffe Oluoch"
-      ],
-      "sourceName": "RePEc NEP · Experimental Economics",
-      "sourceKeys": [
-        "nep-exp"
-      ],
-      "topics": [
-        "實驗／行為經濟"
-      ],
-      "stale": false
-    },
-    {
-      "id": "398c29e4974396850420",
-      "title": "Creative destruction: Human-AI competition in an experimental market",
-      "date": "2026-11-16",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:arx:papers:2610.18921",
-      "type": "工作論文",
-      "authors": [
-        "John Conlon",
-        "Peter Schwardmann"
-      ],
-      "sourceName": "RePEc NEP · Experimental Economics",
-      "sourceKeys": [
-        "nep-exp"
-      ],
-      "topics": [
-        "實驗／行為經濟"
-      ],
-      "stale": false
-    },
-    {
-      "id": "587d999f93e24ba1e31f",
-      "title": "Contracting for Experimentation with Private Findings",
-      "date": "2026-11-16",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:arx:papers:2611.01037",
-      "type": "工作論文",
-      "authors": [
-        "Hongcheng Li"
-      ],
-      "sourceName": "RePEc NEP · Microeconomics",
-      "sourceKeys": [
-        "nep-mic"
-      ],
-      "topics": [
-        "個體經濟"
-      ],
-      "stale": false
-    },
-    {
-      "id": "ec6f123d8e8be98829bb",
-      "title": "A game-theoretic analysis of the market microstructure in decentralized exchanges with concentrated liquidity",
-      "date": "2026-11-16",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:arx:papers:2610.28863",
-      "type": "工作論文",
-      "authors": [
-        "Mikhail Belokon",
-        "Rostislav Berezovskiy"
-      ],
-      "sourceName": "RePEc NEP · Game Theory",
-      "sourceKeys": [
-        "nep-gth"
-      ],
-      "topics": [
-        "賽局理論"
-      ],
-      "stale": false
-    },
-    {
-      "id": "f23b6a522edf09a26585",
-      "title": "A General Theory of Dynamic Mechanism Design with Endogenous Information and Hidden Actions",
-      "date": "2026-11-16",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:arx:papers:2611.05692",
-      "type": "工作論文",
-      "authors": [
-        "Guoqiang Tian"
-      ],
-      "sourceName": "RePEc NEP · Game Theory",
-      "sourceKeys": [
-        "nep-gth"
-      ],
-      "topics": [
-        "賽局理論",
-        "個體經濟"
-      ],
-      "stale": false
-    },
-    {
-      "id": "23c7e338eda95e13b6a1",
-      "title": "Working 9-to-5(ish): Can remote work help close the labour market gender gaps?",
-      "date": "2026-11-09",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:zbw:glodps:1843",
-      "type": "工作論文",
-      "authors": [
-        "Postepska, Agnieszka",
-        "Voloshyna, Anastasiia"
-      ],
-      "sourceName": "RePEc NEP · Labor Economics",
-      "sourceKeys": [
-        "nep-lab"
-      ],
-      "topics": [
-        "應用個經"
-      ]
-    },
-    {
-      "id": "5ef77ac877efe4d3cb7a",
-      "title": "Who Creates Demand? Retail Entry and Distribution Networks",
-      "date": "2026-11-09",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:zbw:esprep:344260",
-      "type": "工作論文",
-      "authors": [
-        "Hattori, Keisuke",
-        "Yoshikawa, Takeshi"
-      ],
-      "sourceName": "RePEc NEP · Microeconomics",
-      "sourceKeys": [
-        "nep-mic"
-      ],
-      "topics": [
-        "個體經濟"
-      ],
-      "stale": false
-    },
-    {
-      "id": "a23d0585a82e787e1c4d",
-      "title": "Utility Maximization Under Endogenous Uncertainty",
-      "date": "2026-11-09",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:bon:boncrc:crctr224_2025_794",
-      "type": "工作論文",
-      "authors": [
-        "Ayush Gupta"
-      ],
-      "sourceName": "RePEc NEP · Microeconomics",
-      "sourceKeys": [
-        "nep-mic"
-      ],
-      "topics": [
-        "個體經濟"
-      ],
-      "stale": false
-    },
-    {
-      "id": "552225a8bdec0c0fb976",
-      "title": "Urban Elevators and the Geography of Labor Market Polarization",
-      "date": "2026-11-09",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:cns:cnscwp:202618",
-      "type": "工作論文",
-      "authors": [
-        "F. Cerina",
-        "E. Dienesch",
-        "A. Monge-Naranjo",
-        "A. Moro"
-      ],
-      "sourceName": "RePEc NEP · Labor Economics",
-      "sourceKeys": [
-        "nep-lab"
-      ],
-      "topics": [
-        "應用個經"
-      ]
     }
   ],
   "sources": [
@@ -3908,7 +3907,7 @@
       "source": "RePEc NEP · Labor Economics",
       "url": "https://nep.repec.org/nep-lab",
       "group": "papers",
-      "examined": 20,
+      "examined": 26,
       "matches": 14,
       "issues": [],
       "status": "ok"
@@ -3972,6 +3971,6 @@
     "應用個經",
     "語言學"
   ],
-  "last_scan_attempt": "2026-12-11T16:50:38.085045Z",
-  "run_id": "48829255799"
+  "last_scan_attempt": "2026-12-12T14:57:46.907679Z",
+  "run_id": "48988334224"
 }
