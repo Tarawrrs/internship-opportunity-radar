@@ -1,20 +1,17 @@
 {
-  "last_scan_attempt": "2026-12-13T13:40:34.541768Z",
-  "last_successful_scan": "2026-12-13T13:40:34.541768Z",
+  "last_scan_attempt": "2026-12-13T16:50:39.232644Z",
+  "last_successful_scan": "2026-12-13T16:50:39.232644Z",
   "interval_days": 1,
   "scan_status": "partial",
-  "job_count": 48,
-  "review_count": 38,
-  "archive_count": 73,
-  "records_examined": 4416,
-  "new_count": 1,
-  "new_ids": [
-    "cake-0e2b4e1f1cad4205b7ef"
-  ],
+  "job_count": 36,
+  "review_count": 51,
+  "archive_count": 72,
+  "records_examined": 4448,
+  "new_count": 0,
+  "new_ids": [],
   "recent_ids": [
     "sinica-12279",
     "sinica-12165",
-    "cake-0e2b4e1f1cad4205b7ef",
     "taiwanjobs-14874141",
     "nccu-career-4403"
   ],
@@ -26,7 +23,7 @@
       "sourceKey": "taiwanjobs:taipei",
       "url": "https://data.gov.tw/dataset/44062",
       "status": "ok",
-      "examined": 2364,
+      "examined": 2386,
       "matches": 3,
       "issues": [],
       "active": 3,
@@ -172,10 +169,12 @@
       "source": "Mastercard",
       "sourceKey": "workday:mastercard",
       "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers",
-      "status": "ok",
-      "examined": 5,
+      "status": "error",
+      "examined": 0,
       "matches": 0,
-      "issues": [],
+      "issues": [
+        "HTTPError"
+      ],
       "active": 0,
       "review": 0
     },
@@ -206,14 +205,12 @@
       "source": "Himalayas 遠端職缺",
       "sourceKey": "himalayas:tw",
       "url": "https://himalayas.app/",
-      "status": "error",
-      "examined": 0,
-      "matches": 0,
-      "issues": [
-        "ValueError"
-      ],
+      "status": "ok",
+      "examined": 29,
+      "matches": 16,
+      "issues": [],
       "active": 0,
-      "review": 18
+      "review": 19
     },
     {
       "source": "Appier",
@@ -253,7 +250,7 @@
       "sourceKey": "greenhouse:agoda",
       "url": "https://job-boards.greenhouse.io/agoda",
       "status": "ok",
-      "examined": 312,
+      "examined": 311,
       "matches": 0,
       "issues": [],
       "active": 0,
@@ -318,21 +315,24 @@
       "source": "Cake｜台北與台灣遠端實習",
       "sourceKey": "market:cake",
       "url": "https://www.cake.me/jobs?job_types=internship&locations=Taipei%20City%2CTaiwan&locale=zh-TW&remote=full_remote_work%2Cpartial_remote_work",
-      "status": "partial",
-      "examined": 13,
-      "matches": 12,
+      "status": "error",
+      "examined": 0,
+      "matches": 0,
       "issues": [
-        "f19e15：HTTP 429",
-        "b06838：HTTP 429",
-        "marketing-intern-567：HTTP 429",
-        "th-vn-id-marketing-assistant：HTTP 429",
-        "f4dbe8：HTTP 429",
-        "72b531：HTTP 429",
-        "c1e01a：HTTP 429"
+        "刊登清單：HTTP 403",
+        "quot-submissions-suspended-quot-2026-summer-internship-creative-and-project-management-depar-47a：HTTP 403",
+        "goodmood.e-commerce.intern：HTTP 403",
+        "intern-ai-7d4：HTTP 403",
+        "product-testing-intern-ef2：HTTP 403",
+        "business-management-intern-ai-bd-focus：HTTP 403",
+        "ai-marketing-consultant-internship-program：HTTP 403",
+        "podcast-intern-4f0：HTTP 403",
+        "tour-qc-intern-myproguide：HTTP 403",
+        "testing-amp-office-intern-ddd：HTTP 403"
       ],
       "manual_matches": 0,
-      "active": 12,
-      "review": 1
+      "active": 0,
+      "review": 13
     },
     {
       "source": "SuDo Research Labs｜研究實習",
@@ -473,6 +473,18 @@
   "winter_year": 2027,
   "history": [
     {
+      "id": "49136487558",
+      "event": "repository_dispatch",
+      "finished": "2026-12-13T16:50:39.232644Z",
+      "scan_date": "2026-12-14",
+      "examined": 4448,
+      "new": 0,
+      "status": "partial",
+      "timer_run_id": "48999888513",
+      "academic_status": "ok",
+      "academic_examined": 953
+    },
+    {
       "id": "49116546260",
       "event": "schedule",
       "finished": "2026-12-13T13:40:34.541768Z",
@@ -597,39 +609,29 @@
       "status": "partial",
       "academic_status": "ok",
       "academic_examined": 961
-    },
-    {
-      "id": "47870994524",
-      "event": "repository_dispatch",
-      "finished": "2026-12-07T16:49:53.100381Z",
-      "scan_date": "2026-12-08",
-      "examined": 4530,
-      "new": 0,
-      "status": "partial",
-      "timer_run_id": "47675255516",
-      "academic_status": "partial",
-      "academic_examined": 961
     }
   ],
   "run": {
-    "id": "49116546260",
-    "event": "schedule",
-    "finished": "2026-12-13T13:40:34.541768Z",
-    "scan_date": "2026-12-13",
-    "examined": 4416,
-    "new": 1,
+    "id": "49136487558",
+    "event": "repository_dispatch",
+    "finished": "2026-12-13T16:50:39.232644Z",
+    "scan_date": "2026-12-14",
+    "examined": 4448,
+    "new": 0,
     "status": "partial",
+    "timer_run_id": "48999888513",
     "academic_status": "ok",
     "academic_examined": 953
   },
   "last_schedule": {
-    "id": "49116546260",
-    "event": "schedule",
-    "finished": "2026-12-13T13:40:34.541768Z",
-    "scan_date": "2026-12-13",
-    "examined": 4416,
-    "new": 1,
+    "id": "49136487558",
+    "event": "repository_dispatch",
+    "finished": "2026-12-13T16:50:39.232644Z",
+    "scan_date": "2026-12-14",
+    "examined": 4448,
+    "new": 0,
     "status": "partial",
+    "timer_run_id": "48999888513",
     "academic_status": "ok",
     "academic_examined": 953
   }
