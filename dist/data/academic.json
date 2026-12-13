@@ -326,6 +326,25 @@
       ]
     },
     {
+      "id": "a2d24ec5cfacc74fb1cd",
+      "title": "The critical transaction cost in market impact games: a proof for convex decay kernels, and counterexamples",
+      "date": "2026-12-07",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2612.01403",
+      "type": "工作論文",
+      "authors": [
+        "Akash Deep",
+        "Svetlozar T. Rachev"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論"
+      ]
+    },
+    {
       "id": "bd543b990933b65c4af7",
       "title": "The Value of Ignorance: Behavioral Preferences for Genetic Information and Insurance Market Equilibria",
       "date": "2026-12-07",
@@ -415,11 +434,13 @@
       "authors": [
         "Keiichiro KOBAYASHI"
       ],
-      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceName": "RePEc NEP · Game Theory",
       "sourceKeys": [
+        "nep-gth",
         "nep-mic"
       ],
       "topics": [
+        "賽局理論",
         "個體經濟"
       ]
     },
@@ -507,6 +528,27 @@
       ]
     },
     {
+      "id": "45a0ac74a33ece1c9e83",
+      "title": "Principles of Cooperative Pricing in Insurance",
+      "date": "2026-12-07",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2612.02801",
+      "type": "工作論文",
+      "authors": [
+        "Philippe Artzner",
+        "Delia Coculescu",
+        "Freddy Delbaen"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論",
+        "個體經濟"
+      ]
+    },
+    {
       "id": "c6e4d02c4af1dfb9fb02",
       "title": "Prices vs. Quantities: Robust Regulation",
       "date": "2026-12-07",
@@ -522,6 +564,25 @@
       ],
       "topics": [
         "個體經濟",
+        "賽局理論"
+      ]
+    },
+    {
+      "id": "c5c1c99f69f88c0770cb",
+      "title": "Optimal Reinsurance Premium Differentiation with Endogenous Classification among Competing Insurers",
+      "date": "2026-12-07",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2612.04902",
+      "type": "工作論文",
+      "authors": [
+        "Ruimeng Hu",
+        "Byungdoo Kong"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
         "賽局理論"
       ]
     },
@@ -542,6 +603,26 @@
       ],
       "topics": [
         "個體經濟"
+      ]
+    },
+    {
+      "id": "e2e3d65a73af572e107d",
+      "title": "Network Effects, Bargaining Leverage, and the Concentration of Hospital Markets",
+      "date": "2026-12-07",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:ces:ceswps:_13155",
+      "type": "工作論文",
+      "authors": [
+        "Luis Sá",
+        "Luigi Siciliani",
+        "Odd Rune Straume"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論"
       ]
     },
     {
@@ -598,12 +679,33 @@
         "Omer Edhan",
         "Alessia Isopi"
       ],
-      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceName": "RePEc NEP · Game Theory",
       "sourceKeys": [
+        "nep-gth",
         "nep-mic"
       ],
       "topics": [
+        "賽局理論",
         "個體經濟"
+      ]
+    },
+    {
+      "id": "1026ea6ccdf4104f879a",
+      "title": "Individual and collective rationality in carpooling",
+      "date": "2026-12-07",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:sgh:kaewps:2026130",
+      "type": "工作論文",
+      "authors": [
+        "Pawel Kalczynski",
+        "Michał Lewandowski"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論"
       ]
     },
     {
@@ -620,10 +722,12 @@
       ],
       "sourceName": "RePEc NEP · Experimental Economics",
       "sourceKeys": [
-        "nep-exp"
+        "nep-exp",
+        "nep-gth"
       ],
       "topics": [
-        "實驗／行為經濟"
+        "實驗／行為經濟",
+        "賽局理論"
       ]
     },
     {
@@ -698,13 +802,14 @@
       "authors": [
         "Antonio Rosato"
       ],
-      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceName": "RePEc NEP · Game Theory",
       "sourceKeys": [
+        "nep-gth",
         "nep-mic"
       ],
       "topics": [
-        "個體經濟",
-        "賽局理論"
+        "賽局理論",
+        "個體經濟"
       ]
     },
     {
@@ -727,6 +832,44 @@
       ]
     },
     {
+      "id": "73149e79301116acfa01",
+      "title": "Cooperation, Global Carbon Budget, and Heterogeneous Discounting",
+      "date": "2026-12-07",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:ces:ceswps:_13167",
+      "type": "工作論文",
+      "authors": [
+        "Andrei Kalk",
+        "Mikhail Pakhnin"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論"
+      ]
+    },
+    {
+      "id": "b06b87caa5aec5951dd3",
+      "title": "Climate Policy Without Commitment",
+      "date": "2026-12-07",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:ces:ceswps:_13159",
+      "type": "工作論文",
+      "authors": [
+        "Roweno J. R. K. Heijmans",
+        "Daniel Spiro"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論"
+      ]
+    },
+    {
       "id": "208393efd1605637b6f8",
       "title": "Choosing Justice: An Experiment on Fairness Preferences in Contested Claims Problems",
       "date": "2026-12-07",
@@ -740,10 +883,12 @@
       ],
       "sourceName": "RePEc NEP · Experimental Economics",
       "sourceKeys": [
-        "nep-exp"
+        "nep-exp",
+        "nep-gth"
       ],
       "topics": [
-        "實驗／行為經濟"
+        "實驗／行為經濟",
+        "賽局理論"
       ]
     },
     {
@@ -758,11 +903,13 @@
         "José Manuel Ordóñez-de-Haro",
         "Javier Rodero Cosano"
       ],
-      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceName": "RePEc NEP · Game Theory",
       "sourceKeys": [
+        "nep-gth",
         "nep-mic"
       ],
       "topics": [
+        "賽局理論",
         "個體經濟"
       ]
     },
@@ -777,13 +924,14 @@
         "Fabio Michelucci",
         "Marco Licalzi"
       ],
-      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceName": "RePEc NEP · Game Theory",
       "sourceKeys": [
+        "nep-gth",
         "nep-mic"
       ],
       "topics": [
-        "個體經濟",
-        "賽局理論"
+        "賽局理論",
+        "個體經濟"
       ]
     },
     {
@@ -1064,8 +1212,7 @@
       "topics": [
         "數理經濟",
         "個體經濟"
-      ],
-      "stale": false
+      ]
     },
     {
       "id": "1d7631354319e37884f4",
@@ -1186,7 +1333,8 @@
       "topics": [
         "數理經濟",
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "b6704315f88358aedc2f",
@@ -1282,7 +1430,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "5d20cc65561b0b860bfc",
@@ -1301,7 +1450,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "e69cc28c0f8609337d44",
@@ -1319,7 +1469,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "506014b74ed2005c1f90",
@@ -1361,7 +1512,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "30d3b4d1df13c3528036",
@@ -1423,7 +1575,8 @@
       "topics": [
         "賽局理論",
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "21e996fc98ca1e68f848",
@@ -1442,7 +1595,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "bd35ff3fea27de62e80d",
@@ -1563,7 +1717,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "0f41d3eb1dff2a25b8cd",
@@ -1724,7 +1879,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "c95015b8da400f19671e",
@@ -1742,7 +1898,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "2c7b38a365c428045188",
@@ -1783,7 +1940,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "5469539dc1d52b83f279",
@@ -1821,7 +1979,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "5d5ece6d88552d227846",
@@ -1885,7 +2044,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "f393267ddb3d8ef37319",
@@ -1974,7 +2134,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "b5fb91eb4cd2f235719f",
@@ -1992,7 +2153,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "af89e3f8e5626f935202",
@@ -3652,153 +3814,6 @@
         "實驗／行為經濟"
       ],
       "stale": false
-    },
-    {
-      "id": "1fc467006cf39b317cdc",
-      "title": "Gender Identity and Recorded Offending: Evidence from Linked Population Data",
-      "date": "2026-11-16",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:aut:wpaper:2026-05",
-      "type": "工作論文",
-      "authors": [
-        "Maxine J. Lee",
-        "Alexander Plum"
-      ],
-      "sourceName": "RePEc NEP · Labor Economics",
-      "sourceKeys": [
-        "nep-lab"
-      ],
-      "topics": [
-        "應用個經"
-      ]
-    },
-    {
-      "id": "115bef4a3b87b0bc9c5f",
-      "title": "Gambling, Saving and Lumpy Liquidity Needs - A Reproducibility and Replicability Assessment of Herskowitz (2021)",
-      "date": "2026-11-16",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:zbw:i4rdps:339",
-      "type": "工作論文",
-      "authors": [
-        "Hammar, Olle",
-        "Neubauer, Florian",
-        "Rose, Julian"
-      ],
-      "sourceName": "RePEc NEP · Experimental Economics",
-      "sourceKeys": [
-        "nep-exp"
-      ],
-      "topics": [
-        "實驗／行為經濟"
-      ],
-      "stale": false
-    },
-    {
-      "id": "bba514cdf1f83d1c73ec",
-      "title": "Falsification-proof non-market allocation mechanisms",
-      "date": "2026-11-16",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:arx:papers:2610.18625",
-      "type": "工作論文",
-      "authors": [
-        "Eduardo Perez-Richet",
-        "Vasiliki Skreta"
-      ],
-      "sourceName": "RePEc NEP · Microeconomics",
-      "sourceKeys": [
-        "nep-mic"
-      ],
-      "topics": [
-        "個體經濟"
-      ],
-      "stale": false
-    },
-    {
-      "id": "d0f10e4c7c285c20936c",
-      "title": "Experimentally Validated Digital Twins: Evaluating Workforce Training Programs in the Age of Big Data",
-      "date": "2026-11-16",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:arx:papers:2611.03938",
-      "type": "工作論文",
-      "authors": [
-        "Raj Chetty",
-        "Jamie Fogel",
-        "Lawrence F. Katz",
-        "Kadeem Noray",
-        "Sonya Porter",
-        "James Reisinger"
-      ],
-      "sourceName": "RePEc NEP · Experimental Economics",
-      "sourceKeys": [
-        "nep-exp"
-      ],
-      "topics": [
-        "實驗／行為經濟"
-      ],
-      "stale": false
-    },
-    {
-      "id": "767df4a933ecc7892549",
-      "title": "Dynamic Individuals, Static Neighborhoods: Migration and Earnings Changes in Poor Neighborhoods",
-      "date": "2026-11-16",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:fip:fedpwp:104037",
-      "type": "工作論文",
-      "authors": [
-        "Andrew Garin",
-        "Ethan Jenkins",
-        "Evan Mast",
-        "Bryan Stuart"
-      ],
-      "sourceName": "RePEc NEP · Labor Economics",
-      "sourceKeys": [
-        "nep-lab"
-      ],
-      "topics": [
-        "應用個經"
-      ]
-    },
-    {
-      "id": "b466ac9ce3b9c513b0ba",
-      "title": "Digitizing Extension Services: Evidence from a Two-Sided Randomized Experiment in Indonesia",
-      "date": "2026-11-16",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:iza:izadps:dp19041",
-      "type": "工作論文",
-      "authors": [
-        "Furlani, Irene",
-        "Grimm, Michael",
-        "Raya, Alia",
-        "Ishadiyanto, Salim",
-        "Widjanarko, Nadila"
-      ],
-      "sourceName": "RePEc NEP · Experimental Economics",
-      "sourceKeys": [
-        "nep-exp"
-      ],
-      "topics": [
-        "實驗／行為經濟"
-      ],
-      "stale": false
-    },
-    {
-      "id": "aea751ec24fb9e240770",
-      "title": "Deterministic Implementation of Mean-Preserving Contractions",
-      "date": "2026-11-16",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:arx:papers:2610.41284",
-      "type": "工作論文",
-      "authors": [
-        "Junze Sun"
-      ],
-      "sourceName": "RePEc NEP · Microeconomics",
-      "sourceKeys": [
-        "nep-mic"
-      ],
-      "topics": [
-        "個體經濟"
-      ],
-      "stale": false
     }
   ],
   "sources": [
@@ -3887,7 +3902,7 @@
       "source": "RePEc NEP · Game Theory",
       "url": "https://nep.repec.org/nep-gth",
       "group": "papers",
-      "examined": 20,
+      "examined": 18,
       "matches": 14,
       "issues": [],
       "status": "ok"
@@ -3971,6 +3986,6 @@
     "應用個經",
     "語言學"
   ],
-  "last_scan_attempt": "2026-12-12T16:51:07.776821Z",
-  "run_id": "48999889706"
+  "last_scan_attempt": "2026-12-13T13:40:38.772236Z",
+  "run_id": "49116546260"
 }
