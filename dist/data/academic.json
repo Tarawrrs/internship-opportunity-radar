@@ -1,41 +1,6 @@
 {
   "events": [
     {
-      "id": "0933d846695bfd935dda",
-      "title": "Applied Economics Workshop – Keynote: “Reducing Chemical Dependence Through Biological Control: A Randomized Controlled Trial of Nature-Based Solutions”",
-      "date": "2026-12-15",
-      "time": "08:30",
-      "endTime": "10:30",
-      "venue": "線上｜活動公告",
-      "speaker": "Eyal Frank (Harris School of Public Policy, UChicago)",
-      "url": "https://econ.ntu.edu.tw/archives/18955",
-      "type": "演講／研討會",
-      "institution": "台大",
-      "sourceKey": "ntu-econ-seminars",
-      "sourceName": "台大經濟系",
-      "topics": [
-        "應用個經",
-        "實驗／行為經濟"
-      ]
-    },
-    {
-      "id": "884dd2d2424134186d16",
-      "title": "Optimal Asset Market Operations",
-      "date": "2026-12-15",
-      "time": "14:30",
-      "endTime": "",
-      "venue": "Conference Room B110",
-      "speaker": "Dr. Yu-Ting Chiang",
-      "url": "https://www.econ.sinica.edu.tw/4d49b1b1-d551-4956-84a5-6bbf392d8417/posts/8285",
-      "type": "演講／研討會",
-      "institution": "中研院",
-      "sourceKey": "sinica-econ-seminars",
-      "sourceName": "中研院經濟所",
-      "topics": [
-        "其他學術活動"
-      ]
-    },
-    {
       "id": "f9a8e6a92c3096af4afd",
       "title": "【語言所學術演講】When Germany Goes Digital (or Doesn’t): Internet Memes as Multimodal Constructions",
       "date": "2026-12-16",
@@ -3855,7 +3820,7 @@
       "url": "https://econ.ntu.edu.tw/",
       "group": "events",
       "examined": 671,
-      "matches": 7,
+      "matches": 6,
       "issues": [],
       "status": "ok"
     },
@@ -3884,8 +3849,8 @@
       "source": "中研院經濟所",
       "url": "https://www.econ.sinica.edu.tw/pages/29",
       "group": "events",
-      "examined": 18,
-      "matches": 6,
+      "examined": 17,
+      "matches": 5,
       "issues": [],
       "status": "ok"
     },
@@ -4018,6 +3983,6 @@
     "應用個經",
     "語言學"
   ],
-  "last_scan_attempt": "2026-12-14T16:50:49.471612Z",
-  "run_id": "49339801030"
+  "last_scan_attempt": "2026-12-15T16:51:03.103881Z",
+  "run_id": "49594333127"
 }
