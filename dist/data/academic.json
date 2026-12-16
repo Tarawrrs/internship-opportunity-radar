@@ -172,6 +172,23 @@
       ]
     },
     {
+      "id": "1f200f461e8e69a90d21",
+      "title": "Unobserved Auctions",
+      "date": "2026-12-22",
+      "time": "13:30",
+      "endTime": "15:00",
+      "venue": "TBA",
+      "speaker": "個/Li, Hao (University of British Columbia)",
+      "url": "https://econ.ntu.edu.tw/archives/18955",
+      "type": "演講／研討會",
+      "institution": "台大",
+      "sourceKey": "ntu-econ-seminars",
+      "sourceName": "台大經濟系",
+      "topics": [
+        "賽局理論"
+      ]
+    },
+    {
       "id": "6358dc60e08a18f4f78e",
       "title": "Disentangling Extensive and Intensive Margin Effects in Panel Data",
       "date": "2026-12-22",
@@ -204,6 +221,40 @@
       "topics": [
         "個體經濟",
         "應用個經"
+      ]
+    },
+    {
+      "id": "da5e318260084e12eaba",
+      "title": "The Reach of One Rule: Coarse Targeting in Social Networks",
+      "date": "2026-12-24",
+      "time": "13:30",
+      "endTime": "15:00",
+      "venue": "社科608",
+      "speaker": "個/Wei Li (University of British Columbia)",
+      "url": "https://econ.ntu.edu.tw/archives/18955",
+      "type": "演講／研討會",
+      "institution": "台大",
+      "sourceKey": "ntu-econ-seminars",
+      "sourceName": "台大經濟系",
+      "topics": [
+        "其他學術活動"
+      ]
+    },
+    {
+      "id": "5209d7861f8b73900415",
+      "title": "Why savings nudges in the U.S. fade: Opt-outs, catch-up, and leakage",
+      "date": "2026-12-24",
+      "time": "13:30",
+      "endTime": "15:00",
+      "venue": "社科303",
+      "speaker": "全/David Labison (Havard University)",
+      "url": "https://econ.ntu.edu.tw/archives/18955",
+      "type": "演講／研討會",
+      "institution": "台大",
+      "sourceKey": "ntu-econ-seminars",
+      "sourceName": "台大經濟系",
+      "topics": [
+        "其他學術活動"
       ]
     },
     {
@@ -3819,8 +3870,8 @@
       "source": "台大經濟系",
       "url": "https://econ.ntu.edu.tw/",
       "group": "events",
-      "examined": 671,
-      "matches": 6,
+      "examined": 672,
+      "matches": 9,
       "issues": [],
       "status": "ok"
     },
@@ -3983,6 +4034,6 @@
     "應用個經",
     "語言學"
   ],
-  "last_scan_attempt": "2026-12-15T19:42:41.414903Z",
-  "run_id": "49630265614"
+  "last_scan_attempt": "2026-12-16T11:50:28.826597Z",
+  "run_id": "49789585830"
 }
