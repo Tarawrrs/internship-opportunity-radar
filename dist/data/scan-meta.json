@@ -1,23 +1,22 @@
 {
-  "last_scan_attempt": "2026-12-16T11:50:18.070442Z",
-  "last_successful_scan": "2026-12-16T11:50:18.070442Z",
+  "last_scan_attempt": "2026-12-16T16:51:31.580646Z",
+  "last_successful_scan": "2026-12-16T16:51:31.580646Z",
   "interval_days": 1,
   "scan_status": "partial",
-  "job_count": 37,
-  "review_count": 49,
+  "job_count": 48,
+  "review_count": 39,
   "archive_count": 78,
-  "records_examined": 4187,
-  "new_count": 2,
+  "records_examined": 4194,
+  "new_count": 1,
   "new_ids": [
-    "gh-appier-8491017",
-    "gh-appier-6612688"
+    "cake-d1d0d5996f42b143e5e8"
   ],
   "recent_ids": [
     "gh-appier-8491017",
     "gh-appier-6612688",
     "gh-dcard-5465266",
-    "taiwanjobs-14874141",
-    "nccu-career-4403"
+    "cake-d1d0d5996f42b143e5e8",
+    "cake-0e2b4e1f1cad4205b7ef"
   ],
   "new_review_count": 0,
   "location_policy": "taipei-taiwan-remote-v1",
@@ -27,7 +26,7 @@
       "sourceKey": "taiwanjobs:taipei",
       "url": "https://data.gov.tw/dataset/44062",
       "status": "ok",
-      "examined": 2136,
+      "examined": 2182,
       "matches": 3,
       "issues": [],
       "active": 3,
@@ -114,10 +113,12 @@
       "source": "陽明交大職涯中心｜求才公告",
       "sourceKey": "campus:nycu-career",
       "url": "https://openhouse.osa.nycu.edu.tw/recruit_news/",
-      "status": "ok",
-      "examined": 50,
+      "status": "error",
+      "examined": 0,
       "matches": 0,
-      "issues": [],
+      "issues": [
+        "ValueError"
+      ],
       "active": 0,
       "review": 0
     },
@@ -243,7 +244,7 @@
       "sourceKey": "greenhouse:worldquant",
       "url": "https://job-boards.greenhouse.io/worldquant",
       "status": "ok",
-      "examined": 78,
+      "examined": 79,
       "matches": 0,
       "issues": [],
       "active": 0,
@@ -265,7 +266,7 @@
       "sourceKey": "greenhouse:anthropic",
       "url": "https://job-boards.greenhouse.io/anthropic",
       "status": "ok",
-      "examined": 716,
+      "examined": 713,
       "matches": 0,
       "issues": [],
       "active": 0,
@@ -319,24 +320,22 @@
       "source": "Cake｜台北與台灣遠端實習",
       "sourceKey": "market:cake",
       "url": "https://www.cake.me/jobs?job_types=internship&locations=Taipei%20City%2CTaiwan&locale=zh-TW&remote=full_remote_work%2Cpartial_remote_work",
-      "status": "error",
-      "examined": 0,
-      "matches": 0,
+      "status": "partial",
+      "examined": 13,
+      "matches": 11,
       "issues": [
-        "刊登清單：HTTP 403",
-        "quot-submissions-suspended-quot-2026-summer-internship-creative-and-project-management-depar-47a：HTTP 403",
-        "goodmood.e-commerce.intern：HTTP 403",
-        "intern-ai-7d4：HTTP 403",
-        "product-testing-intern-ef2：HTTP 403",
-        "business-management-intern-ai-bd-focus：HTTP 403",
-        "ai-marketing-consultant-internship-program：HTTP 403",
-        "podcast-intern-4f0：HTTP 403",
-        "tour-qc-intern-myproguide：HTTP 403",
-        "testing-amp-office-intern-ddd：HTTP 403"
+        "ai-security-intern：HTTP 429",
+        "f19e15：HTTP 429",
+        "b06838：HTTP 429",
+        "marketing-intern-567：HTTP 429",
+        "th-vn-id-marketing-assistant：HTTP 429",
+        "f4dbe8：HTTP 429",
+        "72b531：HTTP 429",
+        "c1e01a：HTTP 429"
       ],
       "manual_matches": 0,
-      "active": 0,
-      "review": 12
+      "active": 11,
+      "review": 2
     },
     {
       "source": "SuDo Research Labs｜研究實習",
@@ -477,6 +476,18 @@
   "winter_year": 2027,
   "history": [
     {
+      "id": "49851138559",
+      "event": "repository_dispatch",
+      "finished": "2026-12-16T16:51:31.580646Z",
+      "scan_date": "2026-12-17",
+      "examined": 4194,
+      "new": 1,
+      "status": "partial",
+      "timer_run_id": "49594333131",
+      "academic_status": "ok",
+      "academic_examined": 941
+    },
+    {
       "id": "49789585830",
       "event": "schedule",
       "finished": "2026-12-16T11:50:18.070442Z",
@@ -601,39 +612,29 @@
       "status": "partial",
       "academic_status": "ok",
       "academic_examined": 950
-    },
-    {
-      "id": "48597476153",
-      "event": "repository_dispatch",
-      "finished": "2026-12-10T16:50:25.007923Z",
-      "scan_date": "2026-12-11",
-      "examined": 4494,
-      "new": 0,
-      "status": "partial",
-      "timer_run_id": "48353790184",
-      "academic_status": "partial",
-      "academic_examined": 945
     }
   ],
   "run": {
-    "id": "49789585830",
-    "event": "schedule",
-    "finished": "2026-12-16T11:50:18.070442Z",
-    "scan_date": "2026-12-16",
-    "examined": 4187,
-    "new": 2,
+    "id": "49851138559",
+    "event": "repository_dispatch",
+    "finished": "2026-12-16T16:51:31.580646Z",
+    "scan_date": "2026-12-17",
+    "examined": 4194,
+    "new": 1,
     "status": "partial",
+    "timer_run_id": "49594333131",
     "academic_status": "ok",
     "academic_examined": 941
   },
   "last_schedule": {
-    "id": "49789585830",
-    "event": "schedule",
-    "finished": "2026-12-16T11:50:18.070442Z",
-    "scan_date": "2026-12-16",
-    "examined": 4187,
-    "new": 2,
+    "id": "49851138559",
+    "event": "repository_dispatch",
+    "finished": "2026-12-16T16:51:31.580646Z",
+    "scan_date": "2026-12-17",
+    "examined": 4194,
+    "new": 1,
     "status": "partial",
+    "timer_run_id": "49594333131",
     "academic_status": "ok",
     "academic_examined": 941
   }
