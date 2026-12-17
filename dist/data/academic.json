@@ -212,8 +212,8 @@
       "date": "2026-12-24",
       "time": "13:30",
       "endTime": "15:00",
-      "venue": "社科303",
-      "speaker": "全/David Labison (Havard University)",
+      "venue": "社科302",
+      "speaker": "全/David Laibson (Harvard University)",
       "url": "https://econ.ntu.edu.tw/archives/18955",
       "type": "演講／研討會",
       "institution": "台大",
@@ -294,6 +294,25 @@
     }
   ],
   "papers": [
+    {
+      "id": "6abd98422e5acd3c5cf9",
+      "title": "Lexicalizing nonnecessity",
+      "date": "2026-12-17",
+      "dateLabel": "出版日期",
+      "url": "https://doi.org/10.1017/s0097850726000226",
+      "type": "期刊紀錄",
+      "authors": [
+        "Virginia Dawson",
+        "Jeanine Sheets"
+      ],
+      "sourceName": "Language",
+      "sourceKeys": [
+        "0097-8507"
+      ],
+      "topics": [
+        "語言學"
+      ]
+    },
     {
       "id": "83219ccef5026fd26d3f",
       "title": "When to Stage? Optimal Contracts and Dynamic Project Organization",
@@ -3808,26 +3827,6 @@
       "topics": [
         "應用個經"
       ]
-    },
-    {
-      "id": "fed64948e0637a989023",
-      "title": "Understanding Migration Responses to Local Shocks",
-      "date": "2026-11-16",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:iza:izadps:dp19019",
-      "type": "工作論文",
-      "authors": [
-        "Borusyak, Kirill",
-        "Dix-Carneiro, Rafael",
-        "Kovak, Brian"
-      ],
-      "sourceName": "RePEc NEP · Labor Economics",
-      "sourceKeys": [
-        "nep-lab"
-      ],
-      "topics": [
-        "應用個經"
-      ]
     }
   ],
   "sources": [
@@ -3836,7 +3835,7 @@
       "source": "台大經濟系",
       "url": "https://econ.ntu.edu.tw/",
       "group": "events",
-      "examined": 672,
+      "examined": 673,
       "matches": 9,
       "issues": [],
       "status": "ok"
@@ -3976,8 +3975,8 @@
       "source": "Language",
       "url": "https://www.cambridge.org/core/journals/language",
       "group": "papers",
-      "examined": 4,
-      "matches": 4,
+      "examined": 5,
+      "matches": 5,
       "issues": [],
       "status": "ok"
     },
@@ -4000,6 +3999,6 @@
     "應用個經",
     "語言學"
   ],
-  "last_scan_attempt": "2026-12-16T16:51:47.690712Z",
-  "run_id": "49851138559"
+  "last_scan_attempt": "2026-12-17T06:14:46.387712Z",
+  "run_id": "49990109522"
 }
