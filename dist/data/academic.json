@@ -1,75 +1,6 @@
 {
   "events": [
     {
-      "id": "d19b17e2a21a212ba952",
-      "title": "Household Data and Computing Labor in the Making of Microeconometrics",
-      "date": "2026-12-17",
-      "time": "13:30",
-      "endTime": "15:00",
-      "venue": "社科503",
-      "speaker": "鄭仲棠",
-      "url": "https://econ.ntu.edu.tw/archives/18955",
-      "type": "演講／研討會",
-      "institution": "台大",
-      "sourceKey": "ntu-econ-seminars",
-      "sourceName": "台大經濟系",
-      "topics": [
-        "應用個經"
-      ]
-    },
-    {
-      "id": "74fd7886faaa23202aeb",
-      "title": "Protection versus Differentiation: Trademarks, Marketing, and Firm Performance",
-      "date": "2026-12-17",
-      "time": "13:30",
-      "endTime": "15:00",
-      "venue": "社科402",
-      "speaker": "Hongsong Zhang (University of Hong Kong)",
-      "url": "https://econ.ntu.edu.tw/archives/18955",
-      "type": "演講／研討會",
-      "institution": "台大",
-      "sourceKey": "ntu-econ-seminars",
-      "sourceName": "台大經濟系",
-      "topics": [
-        "個體經濟",
-        "應用個經"
-      ]
-    },
-    {
-      "id": "d353598d55b6c4aa3faa",
-      "title": "The Organizational Effects of Artificial Intelligence",
-      "date": "2026-12-17",
-      "time": "13:30",
-      "endTime": "15:00",
-      "venue": "社科608(CRETA協辦)",
-      "speaker": "個/Alvin Chen (Stockholm School of Economics)",
-      "url": "https://econ.ntu.edu.tw/archives/18955",
-      "type": "演講／研討會",
-      "institution": "台大",
-      "sourceKey": "ntu-econ-seminars",
-      "sourceName": "台大經濟系",
-      "topics": [
-        "其他學術活動"
-      ]
-    },
-    {
-      "id": "f8435970f5777c2ff997",
-      "title": "When Peace Made the State: Song China in Comparative Perspective",
-      "date": "2026-12-17",
-      "time": "14:30",
-      "endTime": "",
-      "venue": "Conference Room B110",
-      "speaker": "Professor Tuan-Hwee Sng (孫傳煒)",
-      "url": "https://www.econ.sinica.edu.tw/4d49b1b1-d551-4956-84a5-6bbf392d8417/posts/8408",
-      "type": "演講／研討會",
-      "institution": "中研院",
-      "sourceKey": "sinica-econ-seminars",
-      "sourceName": "中研院經濟所",
-      "topics": [
-        "應用個經"
-      ]
-    },
-    {
       "id": "d799454f95563727eafd",
       "title": "Experimental studies of Tagalog child language: Relative clauses and wh- questions",
       "date": "2026-12-18",
@@ -3836,7 +3767,7 @@
       "url": "https://econ.ntu.edu.tw/",
       "group": "events",
       "examined": 673,
-      "matches": 9,
+      "matches": 5,
       "issues": [],
       "status": "ok"
     },
@@ -3865,8 +3796,8 @@
       "source": "中研院經濟所",
       "url": "https://www.econ.sinica.edu.tw/pages/29",
       "group": "events",
-      "examined": 17,
-      "matches": 5,
+      "examined": 16,
+      "matches": 4,
       "issues": [],
       "status": "ok"
     },
@@ -3999,6 +3930,6 @@
     "應用個經",
     "語言學"
   ],
-  "last_scan_attempt": "2026-12-17T06:14:46.387712Z",
-  "run_id": "49990109522"
+  "last_scan_attempt": "2026-12-17T16:51:26.917651Z",
+  "run_id": "50105929432"
 }
