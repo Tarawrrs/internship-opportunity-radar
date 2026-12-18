@@ -1,23 +1,6 @@
 {
   "events": [
     {
-      "id": "d799454f95563727eafd",
-      "title": "Experimental studies of Tagalog child language: Relative clauses and wh- questions",
-      "date": "2026-12-18",
-      "time": "10:30",
-      "endTime": "12:00",
-      "venue": "中央研究院語言學研究所519會議室（人文社會科學館南棟五樓）",
-      "speaker": "田中望（Nozomi TANAKA）",
-      "url": "https://www.ling.sinica.edu.tw/main/zh-tw?/sign/tagalog",
-      "type": "演講",
-      "institution": "中研院",
-      "sourceKey": "sinica-ling-seminars",
-      "sourceName": "中研院語言所",
-      "topics": [
-        "語言學"
-      ]
-    },
-    {
       "id": "597eaae3ee76e6748cd9",
       "title": "Sea-Level Rise and Coastal Protection: Cross-Country Spillover Effects",
       "date": "2026-12-18",
@@ -144,7 +127,7 @@
       "time": "13:30",
       "endTime": "15:00",
       "venue": "社科302",
-      "speaker": "全/David Laibson (Harvard University)",
+      "speaker": "全/David Labison (Havard University)",
       "url": "https://econ.ntu.edu.tw/archives/18955",
       "type": "演講／研討會",
       "institution": "台大",
@@ -225,6 +208,54 @@
     }
   ],
   "papers": [
+    {
+      "id": "7aaed45f94c635c0666d",
+      "title": "Self itself is just logophoric: The case of Serbian sam ‘self’ + clitic construction",
+      "date": "2026-12-18",
+      "dateLabel": "出版日期",
+      "url": "https://www.glossa-journal.org/article/id/31702/",
+      "type": "期刊紀錄",
+      "authors": [],
+      "sourceName": "Glossa · General Linguistics",
+      "sourceKeys": [
+        "glossa"
+      ],
+      "topics": [
+        "語言學"
+      ]
+    },
+    {
+      "id": "24a373f42dc310e0e692",
+      "title": "Hidden complexity: verbal structure in zero nominals in Santali",
+      "date": "2026-12-18",
+      "dateLabel": "出版日期",
+      "url": "https://www.glossa-journal.org/article/id/29215/",
+      "type": "期刊紀錄",
+      "authors": [],
+      "sourceName": "Glossa · General Linguistics",
+      "sourceKeys": [
+        "glossa"
+      ],
+      "topics": [
+        "語言學"
+      ]
+    },
+    {
+      "id": "8c3546071ecbc94debfc",
+      "title": "Definite-marked questions in French and Spanish: nominal, not clausal",
+      "date": "2026-12-18",
+      "dateLabel": "出版日期",
+      "url": "https://www.glossa-journal.org/article/id/26787/",
+      "type": "期刊紀錄",
+      "authors": [],
+      "sourceName": "Glossa · General Linguistics",
+      "sourceKeys": [
+        "glossa"
+      ],
+      "topics": [
+        "語言學"
+      ]
+    },
     {
       "id": "6abd98422e5acd3c5cf9",
       "title": "Lexicalizing nonnecessity",
@@ -3693,71 +3724,6 @@
         "實驗／行為經濟"
       ],
       "stale": false
-    },
-    {
-      "id": "cc93e4cabe4ad3be414f",
-      "title": "Who Says What: Strategic Communication in Networks",
-      "date": "2026-11-16",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:arx:papers:2610.40230",
-      "type": "工作論文",
-      "authors": [
-        "Anuj Bhowmik",
-        "Saptarshi P. Ghosh",
-        "Iman Kundu",
-        "Sandipan Saha"
-      ],
-      "sourceName": "RePEc NEP · Game Theory",
-      "sourceKeys": [
-        "nep-gth"
-      ],
-      "topics": [
-        "賽局理論"
-      ],
-      "stale": false
-    },
-    {
-      "id": "9c0eaac36a571c331fc5",
-      "title": "Who Responds to Intermittent Energy Nudges? Heterogeneity by Socioeconomic Status and Female Education in Armenia",
-      "date": "2026-11-16",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:cer:papers:wp823",
-      "type": "工作論文",
-      "authors": [
-        "Yermone Sargsyan",
-        "Salim Turdaliev",
-        "Silvester van Koten"
-      ],
-      "sourceName": "RePEc NEP · Experimental Economics",
-      "sourceKeys": [
-        "nep-exp"
-      ],
-      "topics": [
-        "實驗／行為經濟",
-        "應用個經"
-      ],
-      "stale": false
-    },
-    {
-      "id": "670440a980bd604878ef",
-      "title": "Wealth among Siblings in Germany",
-      "date": "2026-11-16",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:iza:izadps:dp19035",
-      "type": "工作論文",
-      "authors": [
-        "Lersch, Philipp",
-        "Schnitzlein, Daniel D.",
-        "Pfeffer, Fabian",
-        "Grabka, Markus"
-      ],
-      "sourceName": "RePEc NEP · Labor Economics",
-      "sourceKeys": [
-        "nep-lab"
-      ],
-      "topics": [
-        "應用個經"
-      ]
     }
   ],
   "sources": [
@@ -3766,7 +3732,7 @@
       "source": "台大經濟系",
       "url": "https://econ.ntu.edu.tw/",
       "group": "events",
-      "examined": 673,
+      "examined": 669,
       "matches": 5,
       "issues": [],
       "status": "ok"
@@ -3806,8 +3772,8 @@
       "source": "中研院語言所",
       "url": "https://www.ling.sinica.edu.tw/main/zh-tw",
       "group": "events",
-      "examined": 4,
-      "matches": 4,
+      "examined": 3,
+      "matches": 3,
       "issues": [],
       "status": "ok"
     },
@@ -3930,6 +3896,6 @@
     "應用個經",
     "語言學"
   ],
-  "last_scan_attempt": "2026-12-17T16:51:26.917651Z",
-  "run_id": "50105929432"
+  "last_scan_attempt": "2026-12-18T05:41:15.090496Z",
+  "run_id": "50233892971"
 }

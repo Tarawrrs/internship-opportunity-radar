@@ -1,12 +1,12 @@
 {
-  "last_scan_attempt": "2026-12-17T16:51:18.525831Z",
-  "last_successful_scan": "2026-12-17T16:51:18.525831Z",
+  "last_scan_attempt": "2026-12-18T05:40:52.313544Z",
+  "last_successful_scan": "2026-12-18T05:40:52.313544Z",
   "interval_days": 1,
   "scan_status": "partial",
   "job_count": 37,
   "review_count": 51,
   "archive_count": 78,
-  "records_examined": 4217,
+  "records_examined": 4227,
   "new_count": 0,
   "new_ids": [],
   "recent_ids": [
@@ -22,7 +22,7 @@
       "sourceKey": "taiwanjobs:taipei",
       "url": "https://data.gov.tw/dataset/44062",
       "status": "ok",
-      "examined": 2159,
+      "examined": 2161,
       "matches": 3,
       "issues": [],
       "active": 3,
@@ -55,7 +55,7 @@
       "sourceKey": "sinica:research",
       "url": "https://www.sinica.edu.tw/recruitment/53?Datas_Query.workType=3",
       "status": "ok",
-      "examined": 125,
+      "examined": 126,
       "matches": 9,
       "issues": [],
       "active": 8,
@@ -88,7 +88,7 @@
       "sourceKey": "campus:ntu-career",
       "url": "https://career.ntu.edu.tw/board/index/tab/2",
       "status": "ok",
-      "examined": 10,
+      "examined": 11,
       "matches": 0,
       "issues": [],
       "active": 0,
@@ -168,12 +168,10 @@
       "source": "Mastercard",
       "sourceKey": "workday:mastercard",
       "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers",
-      "status": "error",
-      "examined": 0,
+      "status": "ok",
+      "examined": 5,
       "matches": 0,
-      "issues": [
-        "HTTPError"
-      ],
+      "issues": [],
       "active": 0,
       "review": 0
     },
@@ -205,7 +203,7 @@
       "sourceKey": "himalayas:tw",
       "url": "https://himalayas.app/",
       "status": "ok",
-      "examined": 29,
+      "examined": 30,
       "matches": 18,
       "issues": [],
       "active": 0,
@@ -216,7 +214,7 @@
       "sourceKey": "greenhouse:appier",
       "url": "https://job-boards.greenhouse.io/appier",
       "status": "ok",
-      "examined": 57,
+      "examined": 56,
       "matches": 4,
       "issues": [],
       "active": 4,
@@ -249,7 +247,7 @@
       "sourceKey": "greenhouse:agoda",
       "url": "https://job-boards.greenhouse.io/agoda",
       "status": "ok",
-      "examined": 306,
+      "examined": 308,
       "matches": 0,
       "issues": [],
       "active": 0,
@@ -402,13 +400,14 @@
       "source": "金管會｜徵才資訊",
       "sourceKey": "watch:fsc",
       "url": "https://www.fsc.gov.tw/ch/home.jsp?id=100&parentpath=0,2",
-      "status": "ok",
-      "examined": 1,
+      "status": "error",
+      "examined": 0,
       "matches": 0,
-      "issues": [],
+      "issues": [
+        "ValueError"
+      ],
       "watch": true,
       "note": "掃描金管會公開徵才清單的學生實習公告。",
-      "announcements": [],
       "active": 0,
       "review": 0
     },
@@ -471,6 +470,17 @@
   ],
   "winter_year": 2027,
   "history": [
+    {
+      "id": "50233892971",
+      "event": "schedule",
+      "finished": "2026-12-18T05:40:52.313544Z",
+      "scan_date": "2026-12-18",
+      "examined": 4227,
+      "new": 0,
+      "status": "partial",
+      "academic_status": "ok",
+      "academic_examined": 937
+    },
     {
       "id": "50105929432",
       "event": "repository_dispatch",
@@ -597,41 +607,28 @@
       "timer_run_id": "48829255220",
       "academic_status": "ok",
       "academic_examined": 955
-    },
-    {
-      "id": "48988334224",
-      "event": "schedule",
-      "finished": "2026-12-12T14:57:39.953287Z",
-      "scan_date": "2026-12-12",
-      "examined": 4440,
-      "new": 0,
-      "status": "partial",
-      "academic_status": "ok",
-      "academic_examined": 955
     }
   ],
   "run": {
-    "id": "50105929432",
-    "event": "repository_dispatch",
-    "finished": "2026-12-17T16:51:18.525831Z",
+    "id": "50233892971",
+    "event": "schedule",
+    "finished": "2026-12-18T05:40:52.313544Z",
     "scan_date": "2026-12-18",
-    "examined": 4217,
+    "examined": 4227,
     "new": 0,
     "status": "partial",
-    "timer_run_id": "49851136865",
     "academic_status": "ok",
-    "academic_examined": 942
+    "academic_examined": 937
   },
   "last_schedule": {
-    "id": "50105929432",
-    "event": "repository_dispatch",
-    "finished": "2026-12-17T16:51:18.525831Z",
+    "id": "50233892971",
+    "event": "schedule",
+    "finished": "2026-12-18T05:40:52.313544Z",
     "scan_date": "2026-12-18",
-    "examined": 4217,
+    "examined": 4227,
     "new": 0,
     "status": "partial",
-    "timer_run_id": "49851136865",
     "academic_status": "ok",
-    "academic_examined": 942
+    "academic_examined": 937
   }
 }
