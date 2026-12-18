@@ -1,12 +1,12 @@
 {
-  "last_scan_attempt": "2026-12-18T05:40:52.313544Z",
-  "last_successful_scan": "2026-12-18T05:40:52.313544Z",
+  "last_scan_attempt": "2026-12-18T16:51:46.045499Z",
+  "last_successful_scan": "2026-12-18T16:51:46.045499Z",
   "interval_days": 1,
   "scan_status": "partial",
-  "job_count": 37,
-  "review_count": 51,
-  "archive_count": 78,
-  "records_examined": 4227,
+  "job_count": 33,
+  "review_count": 50,
+  "archive_count": 83,
+  "records_examined": 4192,
   "new_count": 0,
   "new_ids": [],
   "recent_ids": [
@@ -22,7 +22,7 @@
       "sourceKey": "taiwanjobs:taipei",
       "url": "https://data.gov.tw/dataset/44062",
       "status": "ok",
-      "examined": 2161,
+      "examined": 2139,
       "matches": 3,
       "issues": [],
       "active": 3,
@@ -33,7 +33,7 @@
       "sourceKey": "line:taiwan",
       "url": "https://careers.linecorp.com/jobs?ca=All&cp=LINE+Taiwan",
       "status": "ok",
-      "examined": 44,
+      "examined": 43,
       "matches": 2,
       "issues": [],
       "active": 2,
@@ -55,7 +55,7 @@
       "sourceKey": "sinica:research",
       "url": "https://www.sinica.edu.tw/recruitment/53?Datas_Query.workType=3",
       "status": "ok",
-      "examined": 126,
+      "examined": 127,
       "matches": 9,
       "issues": [],
       "active": 8,
@@ -88,7 +88,7 @@
       "sourceKey": "campus:ntu-career",
       "url": "https://career.ntu.edu.tw/board/index/tab/2",
       "status": "ok",
-      "examined": 11,
+      "examined": 9,
       "matches": 0,
       "issues": [],
       "active": 0,
@@ -122,10 +122,10 @@
       "url": "https://cd.nccu.edu.tw/domestic_internship/job",
       "status": "ok",
       "examined": 16,
-      "matches": 15,
+      "matches": 16,
       "issues": [],
-      "active": 10,
-      "review": 9
+      "active": 6,
+      "review": 10
     },
     {
       "source": "渣打銀行｜官方職缺",
@@ -162,16 +162,18 @@
         "HTTPError"
       ],
       "active": 0,
-      "review": 1
+      "review": 0
     },
     {
       "source": "Mastercard",
       "sourceKey": "workday:mastercard",
       "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers",
-      "status": "ok",
-      "examined": 5,
+      "status": "error",
+      "examined": 0,
       "matches": 0,
-      "issues": [],
+      "issues": [
+        "HTTPError"
+      ],
       "active": 0,
       "review": 0
     },
@@ -225,7 +227,7 @@
       "sourceKey": "greenhouse:point72",
       "url": "https://job-boards.greenhouse.io/point72",
       "status": "ok",
-      "examined": 199,
+      "examined": 200,
       "matches": 0,
       "issues": [],
       "active": 0,
@@ -247,7 +249,7 @@
       "sourceKey": "greenhouse:agoda",
       "url": "https://job-boards.greenhouse.io/agoda",
       "status": "ok",
-      "examined": 308,
+      "examined": 301,
       "matches": 0,
       "issues": [],
       "active": 0,
@@ -388,13 +390,13 @@
       "url": "https://gis.rchss.sinica.edu.tw/category/news/recruit/",
       "status": "partial",
       "examined": 4,
-      "matches": 4,
+      "matches": 3,
       "issues": [
         "GIS 圖資與語言模型實習：HTTPError"
       ],
       "manual_matches": 0,
       "active": 3,
-      "review": 1
+      "review": 0
     },
     {
       "source": "金管會｜徵才資訊",
@@ -404,7 +406,7 @@
       "examined": 0,
       "matches": 0,
       "issues": [
-        "ValueError"
+        "HTTPError"
       ],
       "watch": true,
       "note": "掃描金管會公開徵才清單的學生實習公告。",
@@ -470,6 +472,18 @@
   ],
   "winter_year": 2027,
   "history": [
+    {
+      "id": "50342481913",
+      "event": "repository_dispatch",
+      "finished": "2026-12-18T16:51:46.045499Z",
+      "scan_date": "2026-12-19",
+      "examined": 4192,
+      "new": 0,
+      "status": "partial",
+      "timer_run_id": "50105930658",
+      "academic_status": "ok",
+      "academic_examined": 936
+    },
     {
       "id": "50233892971",
       "event": "schedule",
@@ -595,40 +609,30 @@
       "status": "partial",
       "academic_status": "ok",
       "academic_examined": 953
-    },
-    {
-      "id": "48999889706",
-      "event": "repository_dispatch",
-      "finished": "2026-12-12T16:50:51.388759Z",
-      "scan_date": "2026-12-13",
-      "examined": 4436,
-      "new": 0,
-      "status": "partial",
-      "timer_run_id": "48829255220",
-      "academic_status": "ok",
-      "academic_examined": 955
     }
   ],
   "run": {
-    "id": "50233892971",
-    "event": "schedule",
-    "finished": "2026-12-18T05:40:52.313544Z",
-    "scan_date": "2026-12-18",
-    "examined": 4227,
+    "id": "50342481913",
+    "event": "repository_dispatch",
+    "finished": "2026-12-18T16:51:46.045499Z",
+    "scan_date": "2026-12-19",
+    "examined": 4192,
     "new": 0,
     "status": "partial",
+    "timer_run_id": "50105930658",
     "academic_status": "ok",
-    "academic_examined": 937
+    "academic_examined": 936
   },
   "last_schedule": {
-    "id": "50233892971",
-    "event": "schedule",
-    "finished": "2026-12-18T05:40:52.313544Z",
-    "scan_date": "2026-12-18",
-    "examined": 4227,
+    "id": "50342481913",
+    "event": "repository_dispatch",
+    "finished": "2026-12-18T16:51:46.045499Z",
+    "scan_date": "2026-12-19",
+    "examined": 4192,
     "new": 0,
     "status": "partial",
+    "timer_run_id": "50105930658",
     "academic_status": "ok",
-    "academic_examined": 937
+    "academic_examined": 936
   }
 }

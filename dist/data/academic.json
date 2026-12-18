@@ -1,23 +1,6 @@
 {
   "events": [
     {
-      "id": "597eaae3ee76e6748cd9",
-      "title": "Sea-Level Rise and Coastal Protection: Cross-Country Spillover Effects",
-      "date": "2026-12-18",
-      "time": "12:10",
-      "endTime": "",
-      "venue": "Conference Room C103",
-      "speaker": "Professor Yen-Lien Kuo (郭彥廉)",
-      "url": "https://www.econ.sinica.edu.tw/4d49b1b1-d551-4956-84a5-6bbf392d8417/posts/8481",
-      "type": "演講／研討會",
-      "institution": "中研院",
-      "sourceKey": "sinica-econ-seminars",
-      "sourceName": "中研院經濟所",
-      "topics": [
-        "其他學術活動"
-      ]
-    },
-    {
       "id": "58a8e3afdae950db1bad",
       "title": "A historical analysis of the Western Plains languages",
       "date": "2026-12-21",
@@ -49,6 +32,23 @@
       "sourceName": "中研院經濟所",
       "topics": [
         "其他學術活動"
+      ]
+    },
+    {
+      "id": "796ed23fb92eb0e0d2b7",
+      "title": "社會經濟史研究群講論會：臺灣糖業鐵路的黃昏歲月（The Twilight Years of Taiwan’s Sugar Railways）",
+      "date": "2026-12-22",
+      "time": "11:00",
+      "endTime": "13:00",
+      "venue": "",
+      "speaker": "",
+      "url": "https://www.sinica.edu.tw/calendar_content/57/7676",
+      "type": "演講／研討會",
+      "institution": "中研院",
+      "sourceKey": "sinica-calendar",
+      "sourceName": "中研院近期活動",
+      "topics": [
+        "應用個經"
       ]
     },
     {
@@ -3762,8 +3762,8 @@
       "source": "中研院經濟所",
       "url": "https://www.econ.sinica.edu.tw/pages/29",
       "group": "events",
-      "examined": 16,
-      "matches": 4,
+      "examined": 15,
+      "matches": 3,
       "issues": [],
       "status": "ok"
     },
@@ -3783,7 +3783,7 @@
       "url": "https://www.sinica.edu.tw/#Calendars",
       "group": "events",
       "examined": 12,
-      "matches": 0,
+      "matches": 1,
       "issues": [],
       "status": "ok"
     },
@@ -3896,6 +3896,6 @@
     "應用個經",
     "語言學"
   ],
-  "last_scan_attempt": "2026-12-18T05:41:15.090496Z",
-  "run_id": "50233892971"
+  "last_scan_attempt": "2026-12-18T16:51:56.375871Z",
+  "run_id": "50342481913"
 }
