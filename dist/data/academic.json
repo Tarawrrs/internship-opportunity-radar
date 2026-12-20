@@ -66,7 +66,8 @@
       "sourceName": "台大經濟系",
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "6358dc60e08a18f4f78e",
@@ -118,7 +119,8 @@
       "sourceName": "台大經濟系",
       "topics": [
         "其他學術活動"
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "5209d7861f8b73900415",
@@ -135,7 +137,8 @@
       "sourceName": "台大經濟系",
       "topics": [
         "其他學術活動"
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "35534dfe99dd7eb9c105",
@@ -169,7 +172,8 @@
       "sourceName": "台大經濟系",
       "topics": [
         "應用個經"
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "b317d7ac0e82570c7c1f",
@@ -187,7 +191,8 @@
       "topics": [
         "個體經濟",
         "應用個經"
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "bf077a131546b9f83ea5",
@@ -490,12 +495,91 @@
         "Martin Bichler",
         "Abheek Ghosh"
       ],
-      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceName": "RePEc NEP · Game Theory",
       "sourceKeys": [
+        "nep-gth",
         "nep-mic"
       ],
       "topics": [
+        "賽局理論",
         "個體經濟"
+      ]
+    },
+    {
+      "id": "84c6f1b1eeda207320ec",
+      "title": "Super- and Quadratic-Hedging Mean-Field Games as Risk Aversion Limits of Portfolio Games",
+      "date": "2026-12-14",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2612.00558",
+      "type": "工作論文",
+      "authors": [
+        "Dirk Becherer",
+        "Stefanie Hesse",
+        "Ludovic Tangpi"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論"
+      ]
+    },
+    {
+      "id": "aef30ed961fc4bf6edd1",
+      "title": "Scalable Opponent Strategy Estimation in Imperfect-Information Games",
+      "date": "2026-12-14",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2611.40619",
+      "type": "工作論文",
+      "authors": [
+        "Tri-An D. Nguyen",
+        "Garrett Seo",
+        "Xintong Wang"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論"
+      ]
+    },
+    {
+      "id": "0cbe357ac71d41dcc460",
+      "title": "Rules and Categories",
+      "date": "2026-12-14",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:chu:wpaper:26-15",
+      "type": "工作論文",
+      "authors": [
+        "Alessandro Sontuoso",
+        "Bart J. Wilson"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論"
+      ]
+    },
+    {
+      "id": "742fe1d78eda0568638a",
+      "title": "Revisiting the Brainard Principle in Dynamic Policy Games",
+      "date": "2026-12-14",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:ter:wpaper:00212",
+      "type": "工作論文",
+      "authors": [
+        "Giovanni Di Bartolomeo"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論"
       ]
     },
     {
@@ -509,11 +593,13 @@
         "Poyago-Theotoky, Joanna",
         "Tsai, Yingyi"
       ],
-      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceName": "RePEc NEP · Game Theory",
       "sourceKeys": [
+        "nep-gth",
         "nep-mic"
       ],
       "topics": [
+        "賽局理論",
         "個體經濟"
       ]
     },
@@ -528,11 +614,13 @@
         "Srijita Ghosh",
         "Ayush Pant"
       ],
-      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceName": "RePEc NEP · Game Theory",
       "sourceKeys": [
+        "nep-gth",
         "nep-mic"
       ],
       "topics": [
+        "賽局理論",
         "個體經濟"
       ]
     },
@@ -572,6 +660,29 @@
       ],
       "topics": [
         "個體經濟"
+      ]
+    },
+    {
+      "id": "b4737db996c19259688a",
+      "title": "Neural correlates of interactions between adaptive learning and hierarchical reasoning in repeated strategic games",
+      "date": "2026-12-14",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:hal:journl:hal-05357081",
+      "type": "工作論文",
+      "authors": [
+        "Jun Feng",
+        "Jia Jin",
+        "Sasa Zhao",
+        "Edmund Derrington",
+        "Xiangdong Qin",
+        "Shiguang Fu"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論"
       ]
     },
     {
@@ -657,6 +768,26 @@
       ]
     },
     {
+      "id": "bf76eabca0348b3862df",
+      "title": "Dynamic Econometric Ranking-Constrained Robust Nash–EVA Optimization under Partial Identification: Competitive University Strategy and Financial Resilience at BTU",
+      "date": "2026-12-14",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:zbw:esprep:344990",
+      "type": "工作論文",
+      "authors": [
+        "Gondauri, Davit"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論",
+        "數理經濟",
+        "應用個經"
+      ]
+    },
+    {
       "id": "c7343987cd13aabdb958",
       "title": "Diversity, Disagreement, and Information Aggregation",
       "date": "2026-12-14",
@@ -695,6 +826,26 @@
       ]
     },
     {
+      "id": "8e73b8c0ff1e56293ad6",
+      "title": "Designing Information and Downstream Allocation: The Case of Amazon's Buy Box",
+      "date": "2026-12-14",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2612.03200",
+      "type": "工作論文",
+      "authors": [
+        "Luhua Yang",
+        "Thibaut Horel",
+        "Munther A. Dahleh"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論"
+      ]
+    },
+    {
       "id": "0b089dbc42f82321d2f3",
       "title": "Corruption Perceptions and Revealed Behavior: Evidence from a Laboratory Experiment",
       "date": "2026-12-14",
@@ -712,6 +863,26 @@
       "topics": [
         "實驗／行為經濟",
         "應用個經"
+      ]
+    },
+    {
+      "id": "ba66fa50537b9e5dd1cd",
+      "title": "Climate Leadership and Policy Diffusion in a Trade-Mediated Network Game",
+      "date": "2026-12-14",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2612.09164",
+      "type": "工作論文",
+      "authors": [
+        "Zhiyuan Fan",
+        "Tianyi Lin",
+        "Bolun Xu"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論"
       ]
     },
     {
@@ -773,6 +944,46 @@
       ]
     },
     {
+      "id": "413face327ad3a827f27",
+      "title": "BATTLE: Belief-Augmented Two-Timescale Learning Algorithm for General-Sum Stochastic Games and its Application in Algorithmic Collusion",
+      "date": "2026-12-14",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2612.07868",
+      "type": "工作論文",
+      "authors": [
+        "Nan Chen",
+        "Yumin Xu",
+        "Ruixun Zhang",
+        "Mingyue Zhong"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論"
+      ]
+    },
+    {
+      "id": "aca5fde5159e77c9ece2",
+      "title": "Approximating Bimatrix Nash Equilibria: A Sub-One-Fifth Framework for General Bimatrix Games The 0.1984 Certificate",
+      "date": "2026-12-14",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:zbw:esprep:345088",
+      "type": "工作論文",
+      "authors": [
+        "Gondauri, Davit"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論",
+        "數理經濟"
+      ]
+    },
+    {
       "id": "da19980d260de905cc6e",
       "title": "An experimental assessment of sex differences in mode-induced social desirability bias",
       "date": "2026-12-14",
@@ -789,6 +1000,26 @@
       ],
       "topics": [
         "實驗／行為經濟"
+      ]
+    },
+    {
+      "id": "5c03a03aca2d5fc9cbbe",
+      "title": "An Economic Model of Consensus on Distributed Ledgers",
+      "date": "2026-12-14",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2612.11166",
+      "type": "工作論文",
+      "authors": [
+        "Hanna Halaburda",
+        "Zhiguo He",
+        "Jiasun Li"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論"
       ]
     },
     {
@@ -895,7 +1126,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "bd543b990933b65c4af7",
@@ -997,7 +1229,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "02787d8de4a5ecd0f7d4",
@@ -1105,7 +1338,8 @@
       "topics": [
         "賽局理論",
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "c6e4d02c4af1dfb9fb02",
@@ -1144,7 +1378,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "4312ac1abbbc07660ddd",
@@ -1184,7 +1419,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "30378affc4ff2f4ea137",
@@ -1248,7 +1484,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "1026ea6ccdf4104f879a",
@@ -1267,7 +1504,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "66cd1211930673531670",
@@ -1287,7 +1525,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "b1cfde29c0505cfb66ea",
@@ -1370,7 +1609,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "333ae2da5d7850fb2248",
@@ -1409,7 +1649,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "b06b87caa5aec5951dd3",
@@ -1428,7 +1669,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "208393efd1605637b6f8",
@@ -1449,7 +1691,8 @@
       "topics": [
         "賽局理論",
         "實驗／行為經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "a05a810d12d8d7311d95",
@@ -1469,7 +1712,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "1e243cdd25421e80a85f",
@@ -1488,7 +1732,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "399c0ae54c1ecef27ce7",
@@ -3494,236 +3739,6 @@
         "實驗／行為經濟"
       ],
       "stale": false
-    },
-    {
-      "id": "725ba2fdafeb9b6fd30b",
-      "title": "Designing Public Information for Strategic Advice",
-      "date": "2026-11-23",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:arx:papers:2611.07744",
-      "type": "工作論文",
-      "authors": [
-        "Vasudha Jain",
-        "Jaideep Roy"
-      ],
-      "sourceName": "RePEc NEP · Microeconomics",
-      "sourceKeys": [
-        "nep-mic"
-      ],
-      "topics": [
-        "個體經濟"
-      ],
-      "stale": false
-    },
-    {
-      "id": "ed9ca513e3928179145d",
-      "title": "Cores of $3$-distant convex games",
-      "date": "2026-11-23",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:arx:papers:2611.07572",
-      "type": "工作論文",
-      "authors": [
-        "Keisuke Bando",
-        "Toshiyuki Hirai",
-        "Kenzo Imamura",
-        "Ryuhei Mizutani"
-      ],
-      "sourceName": "RePEc NEP · Game Theory",
-      "sourceKeys": [
-        "nep-gth"
-      ],
-      "topics": [
-        "賽局理論"
-      ],
-      "stale": false
-    },
-    {
-      "id": "599a15961d1aaec43c82",
-      "title": "Centralized and Competitive Extraction of Distributed Renewable Resources on Networks with Nonlinear Aggregate Growth",
-      "date": "2026-11-23",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:gbl:wpaper:2026-06",
-      "type": "工作論文",
-      "authors": [
-        "Filippo De Feo",
-        "Giorgio Fabbri",
-        "Silvia Faggian",
-        "Giuseppe Freni"
-      ],
-      "sourceName": "RePEc NEP · Game Theory",
-      "sourceKeys": [
-        "nep-gth"
-      ],
-      "topics": [
-        "賽局理論"
-      ],
-      "stale": false
-    },
-    {
-      "id": "31e20852e926d64f4c84",
-      "title": "Can AI Chat Replace Traditional Search? Evidence from a RAG-based Live Events Experiment",
-      "date": "2026-11-23",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:arx:papers:2610.28639",
-      "type": "工作論文",
-      "authors": [
-        "Rakesh Allu",
-        "Evgeny Kagan"
-      ],
-      "sourceName": "RePEc NEP · Experimental Economics",
-      "sourceKeys": [
-        "nep-exp"
-      ],
-      "topics": [
-        "實驗／行為經濟"
-      ],
-      "stale": false
-    },
-    {
-      "id": "9e1fb31fab4a8c6ebdf4",
-      "title": "Auction Design with Private Priors and Costly Learning",
-      "date": "2026-11-23",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:arx:papers:2611.04643",
-      "type": "工作論文",
-      "authors": [
-        "Kemal Ozbek"
-      ],
-      "sourceName": "RePEc NEP · Microeconomics",
-      "sourceKeys": [
-        "nep-mic"
-      ],
-      "topics": [
-        "個體經濟",
-        "賽局理論"
-      ],
-      "stale": false
-    },
-    {
-      "id": "a6e407839d4ed1f74ead",
-      "title": "Asymmetric Information in Wage Contracts: Experimental Evidence and Welfare Implications",
-      "date": "2026-11-23",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:crm:wpaper:26272",
-      "type": "工作論文",
-      "authors": [
-        "Daniel Herbst"
-      ],
-      "sourceName": "RePEc NEP · Experimental Economics",
-      "sourceKeys": [
-        "nep-exp"
-      ],
-      "topics": [
-        "實驗／行為經濟",
-        "應用個經"
-      ],
-      "stale": false
-    },
-    {
-      "id": "df5f3dc194bd32def7e4",
-      "title": "Artificial Shoppers and Attention Competition",
-      "date": "2026-11-23",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:arx:papers:2611.09399",
-      "type": "工作論文",
-      "authors": [
-        "Xiaomeng Guo",
-        "Fasheng Xu",
-        "Xiaoli Zhang"
-      ],
-      "sourceName": "RePEc NEP · Microeconomics",
-      "sourceKeys": [
-        "nep-mic"
-      ],
-      "topics": [
-        "個體經濟"
-      ],
-      "stale": false
-    },
-    {
-      "id": "52cd873eba1a6dd39e6c",
-      "title": "Anytime-Valid Inference in Conjoint Experiments",
-      "date": "2026-11-23",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:arx:papers:2610.28979",
-      "type": "工作論文",
-      "authors": [
-        "Daniel Molitor",
-        "Jennah Gosciak",
-        "Michael Lindon"
-      ],
-      "sourceName": "RePEc NEP · Experimental Economics",
-      "sourceKeys": [
-        "nep-exp"
-      ],
-      "topics": [
-        "實驗／行為經濟"
-      ],
-      "stale": false
-    },
-    {
-      "id": "64575c8a503c14135ff4",
-      "title": "A Resource Allocation Tournament",
-      "date": "2026-11-23",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:arx:papers:2610.31418",
-      "type": "工作論文",
-      "authors": [
-        "Adam Nathaniel",
-        "Refael Hassin"
-      ],
-      "sourceName": "RePEc NEP · Game Theory",
-      "sourceKeys": [
-        "nep-gth"
-      ],
-      "topics": [
-        "賽局理論"
-      ],
-      "stale": false
-    },
-    {
-      "id": "23bae31066738518d4a6",
-      "title": "A Game-Theoretic Framework for Resource Allocation under Institutional Asymmetry",
-      "date": "2026-11-23",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:arx:papers:2611.12534",
-      "type": "工作論文",
-      "authors": [
-        "Jorge David Casta\\~no-Yepes",
-        "Marcela Herrera",
-        "Javier Parra-Dom\\'inguez"
-      ],
-      "sourceName": "RePEc NEP · Game Theory",
-      "sourceKeys": [
-        "nep-gth"
-      ],
-      "topics": [
-        "賽局理論"
-      ],
-      "stale": false
-    },
-    {
-      "id": "72e28db2ef29ceb84eb2",
-      "title": "Wirkt intensive Beratung nachhaltig? Soziale Ungleichheit im Bildungsweg 4, 5 Jahre nach dem Abitur",
-      "date": "2026-11-16",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:zbw:wzbslm:344523",
-      "type": "工作論文",
-      "authors": [
-        "Pietrzyk, Irena",
-        "Schneider, Juliana",
-        "Erdmann, Melinda",
-        "Helbig, Marcel",
-        "Jacob, Marita"
-      ],
-      "sourceName": "RePEc NEP · Experimental Economics",
-      "sourceKeys": [
-        "nep-exp"
-      ],
-      "topics": [
-        "實驗／行為經濟"
-      ],
-      "stale": false
     }
   ],
   "sources": [
@@ -3732,20 +3747,24 @@
       "source": "台大經濟系",
       "url": "https://econ.ntu.edu.tw/",
       "group": "events",
-      "examined": 669,
-      "matches": 5,
-      "issues": [],
-      "status": "ok"
+      "examined": 0,
+      "matches": 0,
+      "issues": [
+        "ValueError"
+      ],
+      "status": "error"
     },
     {
       "sourceKey": "ntu-creta",
       "source": "台大 CRETA",
       "url": "https://www.creta.org.tw/",
       "group": "events",
-      "examined": 25,
+      "examined": 0,
       "matches": 0,
-      "issues": [],
-      "status": "ok"
+      "issues": [
+        "ValueError"
+      ],
+      "status": "error"
     },
     {
       "sourceKey": "ntu-gil",
@@ -3812,7 +3831,7 @@
       "source": "RePEc NEP · Game Theory",
       "url": "https://nep.repec.org/nep-gth",
       "group": "papers",
-      "examined": 18,
+      "examined": 19,
       "matches": 14,
       "issues": [],
       "status": "ok"
@@ -3896,6 +3915,6 @@
     "應用個經",
     "語言學"
   ],
-  "last_scan_attempt": "2026-12-19T16:52:18.887295Z",
-  "run_id": "50513458382"
+  "last_scan_attempt": "2026-12-20T05:24:07.294975Z",
+  "run_id": "50585613473"
 }

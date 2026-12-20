@@ -1,12 +1,12 @@
 {
-  "last_scan_attempt": "2026-12-19T16:52:12.780597Z",
-  "last_successful_scan": "2026-12-19T16:52:12.780597Z",
+  "last_scan_attempt": "2026-12-20T05:24:03.106462Z",
+  "last_successful_scan": "2026-12-20T05:24:03.106462Z",
   "interval_days": 1,
   "scan_status": "partial",
   "job_count": 33,
   "review_count": 51,
   "archive_count": 83,
-  "records_examined": 4178,
+  "records_examined": 4169,
   "new_count": 0,
   "new_ids": [],
   "recent_ids": [
@@ -65,10 +65,12 @@
       "source": "台大經濟系實習與就業公告",
       "sourceKey": "rss:ntu-econ",
       "url": "https://econ.ntu.edu.tw/archives/category/%E5%AF%A6%E7%BF%92%E8%88%87%E5%B0%B1%E6%A5%AD",
-      "status": "ok",
-      "examined": 10,
+      "status": "error",
+      "examined": 0,
       "matches": 0,
-      "issues": [],
+      "issues": [
+        "ValueError"
+      ],
       "active": 0,
       "review": 1
     },
@@ -247,7 +249,7 @@
       "sourceKey": "greenhouse:agoda",
       "url": "https://job-boards.greenhouse.io/agoda",
       "status": "ok",
-      "examined": 299,
+      "examined": 300,
       "matches": 0,
       "issues": [],
       "active": 0,
@@ -258,7 +260,7 @@
       "sourceKey": "greenhouse:anthropic",
       "url": "https://job-boards.greenhouse.io/anthropic",
       "status": "ok",
-      "examined": 726,
+      "examined": 727,
       "matches": 0,
       "issues": [],
       "active": 0,
@@ -443,13 +445,14 @@
       "source": "台大行資中心｜實習合作公告",
       "sourceKey": "watch:ntu-bdsrc",
       "url": "https://bdsrc.ntu.edu.tw/zh_tw/news",
-      "status": "ok",
-      "examined": 1,
+      "status": "error",
+      "examined": 0,
       "matches": 0,
-      "issues": [],
+      "issues": [
+        "ValueError"
+      ],
       "watch": true,
       "note": "往年有中經院、台經院、露天與企業資料科學專案。2026 年合作案多在 1 月中旬收件。",
-      "announcements": [],
       "active": 0,
       "review": 0
     },
@@ -470,6 +473,17 @@
   ],
   "winter_year": 2027,
   "history": [
+    {
+      "id": "50585613473",
+      "event": "schedule",
+      "finished": "2026-12-20T05:24:03.106462Z",
+      "scan_date": "2026-12-20",
+      "examined": 4169,
+      "new": 0,
+      "status": "partial",
+      "academic_status": "partial",
+      "academic_examined": 243
+    },
     {
       "id": "50513458382",
       "event": "repository_dispatch",
@@ -596,41 +610,28 @@
       "timer_run_id": "49136486584",
       "academic_status": "ok",
       "academic_examined": 941
-    },
-    {
-      "id": "49310725460",
-      "event": "schedule",
-      "finished": "2026-12-14T14:36:42.230010Z",
-      "scan_date": "2026-12-14",
-      "examined": 4259,
-      "new": 0,
-      "status": "partial",
-      "academic_status": "ok",
-      "academic_examined": 941
     }
   ],
   "run": {
-    "id": "50513458382",
-    "event": "repository_dispatch",
-    "finished": "2026-12-19T16:52:12.780597Z",
+    "id": "50585613473",
+    "event": "schedule",
+    "finished": "2026-12-20T05:24:03.106462Z",
     "scan_date": "2026-12-20",
-    "examined": 4178,
+    "examined": 4169,
     "new": 0,
     "status": "partial",
-    "timer_run_id": "50342481641",
-    "academic_status": "ok",
-    "academic_examined": 936
+    "academic_status": "partial",
+    "academic_examined": 243
   },
   "last_schedule": {
-    "id": "50513458382",
-    "event": "repository_dispatch",
-    "finished": "2026-12-19T16:52:12.780597Z",
+    "id": "50585613473",
+    "event": "schedule",
+    "finished": "2026-12-20T05:24:03.106462Z",
     "scan_date": "2026-12-20",
-    "examined": 4178,
+    "examined": 4169,
     "new": 0,
     "status": "partial",
-    "timer_run_id": "50342481641",
-    "academic_status": "ok",
-    "academic_examined": 936
+    "academic_status": "partial",
+    "academic_examined": 243
   }
 }
