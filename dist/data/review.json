@@ -1,58 +1,5 @@
 [
   {
-    "id": "himalayas-66a6c294859449feb0ca",
-    "sourceKey": "himalayas:tw",
-    "sourceName": "Himalayas 遠端職缺",
-    "source": "https://himalayas.app/companies/binance/jobs/binance-accelerator-program-data-analyst",
-    "title": "Binance Accelerator Program - Data Analyst",
-    "company": "Binance",
-    "location": "Remote — Taiwan",
-    "locationPolicy": "taipei-taiwan-remote-v1",
-    "locationDisposition": "eligible",
-    "locationKey": "remote",
-    "locationReason": "職缺明列台灣或全球全遠端；仍需確認聘僱、時區與學籍資格",
-    "locationEvidence": [
-      "招募地點：Remote — Taiwan",
-      "工作模式：remote"
-    ],
-    "rawLocation": "Remote — Taiwan",
-    "workplaceType": "remote",
-    "jobType": "實習",
-    "track": "industry",
-    "winterStatus": "unknown",
-    "winterYear": 2027,
-    "period": "",
-    "note": "",
-    "applicationUrl": "",
-    "startup": false,
-    "flexibleWork": false,
-    "score": 96,
-    "priority": "待查核",
-    "priorityType": "watch",
-    "fit": "實習 · 資料分析、實驗／評估、SQL、Python、R",
-    "skills": [
-      "資料分析",
-      "實驗／評估",
-      "SQL",
-      "Python",
-      "R"
-    ],
-    "timing": "平台刊登到期：2027-01-12；雇主可能已先下架。",
-    "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
-    "risk": "從台灣全程線上仍須符合雇主的聘僱、工時與時區要求。",
-    "checked": "2026-12-10",
-    "checkedManually": false,
-    "postedAt": null,
-    "sourceUpdatedAt": "2026-11-13",
-    "deadline": "2027-01-12",
-    "deadlineTime": "",
-    "verificationStatus": "pending",
-    "verificationNote": "已不在本輪近期公告範圍內，是否仍收件請見原公告。",
-    "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-10",
-    "status": "review"
-  },
-  {
     "id": "ntu-econ-18559",
     "sourceKey": "rss:ntu-econ",
     "sourceName": "台大經濟系實習與就業公告",
@@ -99,7 +46,7 @@
     "deadline": null,
     "deadlineTime": "",
     "verificationStatus": "pending",
-    "verificationNote": "本輪來源未能完整讀取，保留前次結果供確認。",
+    "verificationNote": "已不在本輪近期公告範圍內，是否仍收件請見原公告。",
     "firstSeen": "2026-11-13",
     "lastSeen": "2026-12-15",
     "status": "review"
@@ -144,7 +91,7 @@
     "timing": "平台刊登到期：2027-01-31；雇主可能已先下架。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "從台灣全程線上仍須符合雇主的聘僱、工時與時區要求。",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "checkedManually": false,
     "postedAt": null,
     "sourceUpdatedAt": "2026-12-02",
@@ -153,7 +100,7 @@
     "verificationStatus": "pending",
     "verificationNote": "遠端平台標記接受台灣、UTC+8；原雇主刊登與地區限制仍需確認。",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-20",
+    "lastSeen": "2026-12-21",
     "status": "review"
   },
   {
@@ -193,7 +140,7 @@
     "timing": "公告採隨到隨審或額滿為止，投遞前確認尚有名額。",
     "eligibility": "不限科系，熟悉或願意學習 Stata／R，需附研究作品或課堂報告。",
     "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "checkedManually": false,
     "postedAt": null,
     "sourceUpdatedAt": null,
@@ -202,7 +149,7 @@
     "verificationStatus": "pending",
     "verificationNote": "正式公告仍可讀取，原訂起聘已過，尚未確認仍有名額。",
     "firstSeen": "2026-12-05",
-    "lastSeen": "2026-12-20",
+    "lastSeen": "2026-12-21",
     "status": "review"
   },
   {
@@ -242,7 +189,7 @@
     "timing": "本輪仍列於招募清單，來源未提供明確截止日。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "checkedManually": false,
     "postedAt": "2026-06-17",
     "sourceUpdatedAt": null,
@@ -251,7 +198,7 @@
     "verificationStatus": "pending",
     "verificationNote": "系所仍列 2026/6/17 公告，未列截止日，尚未確認目前名額。",
     "firstSeen": "2026-12-05",
-    "lastSeen": "2026-12-20",
+    "lastSeen": "2026-12-21",
     "status": "review"
   },
   {
@@ -343,7 +290,7 @@
     "timing": "本輪仍列於招募清單，來源未提供明確截止日。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "checkedManually": false,
     "postedAt": "2026-03-11",
     "sourceUpdatedAt": null,
@@ -352,7 +299,7 @@
     "verificationStatus": "pending",
     "verificationNote": "近期求才公告未列明截止日或隨到隨審，請確認是否仍收件。",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-20",
+    "lastSeen": "2026-12-21",
     "status": "review"
   },
   {
@@ -440,7 +387,7 @@
     "timing": "公告採隨到隨審或額滿為止，投遞前確認尚有名額。",
     "eligibility": "大學部或研究所在學生，有研究法與統計基礎。",
     "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "checkedManually": false,
     "postedAt": "2026-04-17",
     "sourceUpdatedAt": null,
@@ -449,7 +396,7 @@
     "verificationStatus": "pending",
     "verificationNote": "公告為 2026 年 4 月刊登，採隨到隨審，尚未確認目前名額。",
     "firstSeen": "2026-12-05",
-    "lastSeen": "2026-12-20",
+    "lastSeen": "2026-12-21",
     "status": "review"
   },
   {
@@ -490,7 +437,7 @@
     "timing": "本輪仍列於招募清單，來源未提供明確截止日。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "checkedManually": false,
     "postedAt": "2026-03-11",
     "sourceUpdatedAt": null,
@@ -499,7 +446,7 @@
     "verificationStatus": "pending",
     "verificationNote": "近期求才公告未列明截止日或隨到隨審，請確認是否仍收件。",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-20",
+    "lastSeen": "2026-12-21",
     "status": "review"
   },
   {
@@ -691,7 +638,7 @@
     "timing": "平台刊登到期：2027-02-11；雇主可能已先下架。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "從台灣全程線上仍須符合雇主的聘僱、工時與時區要求。",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "checkedManually": false,
     "postedAt": null,
     "sourceUpdatedAt": "2026-12-13",
@@ -700,7 +647,7 @@
     "verificationStatus": "pending",
     "verificationNote": "遠端平台標記接受台灣、UTC+8；原雇主刊登與地區限制仍需確認。",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-20",
+    "lastSeen": "2026-12-21",
     "status": "review"
   },
   {
@@ -740,7 +687,7 @@
     "timing": "平台刊登到期：2027-01-31；雇主可能已先下架。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "從台灣全程線上仍須符合雇主的聘僱、工時與時區要求。",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "checkedManually": false,
     "postedAt": null,
     "sourceUpdatedAt": "2026-12-02",
@@ -749,7 +696,7 @@
     "verificationStatus": "pending",
     "verificationNote": "遠端平台標記接受台灣、UTC+8；原雇主刊登與地區限制仍需確認。",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-20",
+    "lastSeen": "2026-12-21",
     "status": "review"
   },
   {
@@ -788,7 +735,7 @@
     "timing": "本輪仍列於招募清單，來源未提供明確截止日。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "checkedManually": false,
     "postedAt": "2026-11-05",
     "sourceUpdatedAt": null,
@@ -797,56 +744,7 @@
     "verificationStatus": "pending",
     "verificationNote": "近期求才公告未列明截止日或隨到隨審，請確認是否仍收件。",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-20",
-    "status": "review"
-  },
-  {
-    "id": "himalayas-7346788e2b18456bbd8a",
-    "sourceKey": "himalayas:tw",
-    "sourceName": "Himalayas 遠端職缺",
-    "source": "https://himalayas.app/companies/bybit/jobs/animator-intern",
-    "title": "Animator Intern",
-    "company": "Bybit",
-    "location": "Remote — Taiwan",
-    "locationPolicy": "taipei-taiwan-remote-v1",
-    "locationDisposition": "eligible",
-    "locationKey": "remote",
-    "locationReason": "職缺明列台灣或全球全遠端；仍需確認聘僱、時區與學籍資格",
-    "locationEvidence": [
-      "招募地點：Remote — Taiwan",
-      "工作模式：remote"
-    ],
-    "rawLocation": "Remote — Taiwan",
-    "workplaceType": "remote",
-    "jobType": "實習",
-    "track": "industry",
-    "winterStatus": "unknown",
-    "winterYear": 2027,
-    "period": "",
-    "note": "",
-    "applicationUrl": "",
-    "startup": false,
-    "flexibleWork": false,
-    "score": 68,
-    "priority": "待查核",
-    "priorityType": "watch",
-    "fit": "實習 · 實驗／評估",
-    "skills": [
-      "實驗／評估"
-    ],
-    "timing": "平台刊登到期：2027-01-13；雇主可能已先下架。",
-    "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
-    "risk": "從台灣全程線上仍須符合雇主的聘僱、工時與時區要求。",
-    "checked": "2026-12-10",
-    "checkedManually": false,
-    "postedAt": null,
-    "sourceUpdatedAt": "2026-11-20",
-    "deadline": "2027-01-13",
-    "deadlineTime": "",
-    "verificationStatus": "pending",
-    "verificationNote": "已不在本輪近期公告範圍內，是否仍收件請見原公告。",
-    "firstSeen": "2026-11-15",
-    "lastSeen": "2026-12-10",
+    "lastSeen": "2026-12-21",
     "status": "review"
   },
   {
@@ -888,7 +786,7 @@
     "timing": "平台刊登到期：2027-02-03；雇主可能已先下架。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "從台灣全程線上仍須符合雇主的聘僱、工時與時區要求。",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "checkedManually": false,
     "postedAt": null,
     "sourceUpdatedAt": "2026-12-05",
@@ -897,7 +795,7 @@
     "verificationStatus": "pending",
     "verificationNote": "遠端平台標記接受台灣、UTC+8；原雇主刊登與地區限制仍需確認。",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-20",
+    "lastSeen": "2026-12-21",
     "status": "review"
   },
   {
@@ -938,7 +836,7 @@
     "timing": "平台刊登到期：2027-01-31；雇主可能已先下架。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "從台灣全程線上仍須符合雇主的聘僱、工時與時區要求。",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "checkedManually": false,
     "postedAt": null,
     "sourceUpdatedAt": "2026-12-02",
@@ -947,7 +845,7 @@
     "verificationStatus": "pending",
     "verificationNote": "遠端平台標記接受台灣、UTC+8；原雇主刊登與地區限制仍需確認。",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-20",
+    "lastSeen": "2026-12-21",
     "status": "review"
   },
   {
@@ -985,7 +883,7 @@
     "timing": "平台刊登到期：2027-02-12；雇主可能已先下架。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "從台灣全程線上仍須符合雇主的聘僱、工時與時區要求。",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "checkedManually": false,
     "postedAt": null,
     "sourceUpdatedAt": "2026-12-14",
@@ -994,7 +892,7 @@
     "verificationStatus": "pending",
     "verificationNote": "遠端平台標記接受台灣、UTC+8；原雇主刊登與地區限制仍需確認。",
     "firstSeen": "2026-12-16",
-    "lastSeen": "2026-12-20",
+    "lastSeen": "2026-12-21",
     "status": "review"
   },
   {
@@ -1228,7 +1126,7 @@
     "timing": "平台刊登到期：2027-01-30；雇主可能已先下架。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "從台灣全程線上仍須符合雇主的聘僱、工時與時區要求。",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "checkedManually": false,
     "postedAt": null,
     "sourceUpdatedAt": "2026-12-01",
@@ -1237,7 +1135,7 @@
     "verificationStatus": "pending",
     "verificationNote": "遠端平台標記接受台灣、UTC+8；原雇主刊登與地區限制仍需確認。",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-20",
+    "lastSeen": "2026-12-21",
     "status": "review"
   },
   {
@@ -1277,7 +1175,7 @@
     "timing": "平台刊登到期：2027-01-31；雇主可能已先下架。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "從台灣全程線上仍須符合雇主的聘僱、工時與時區要求。",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "checkedManually": false,
     "postedAt": null,
     "sourceUpdatedAt": "2026-12-02",
@@ -1286,7 +1184,7 @@
     "verificationStatus": "pending",
     "verificationNote": "遠端平台標記接受台灣、UTC+8；原雇主刊登與地區限制仍需確認。",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-20",
+    "lastSeen": "2026-12-21",
     "status": "review"
   },
   {
@@ -1326,7 +1224,7 @@
     "timing": "平台刊登到期：2027-01-14；雇主可能已先下架。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "從台灣全程線上仍須符合雇主的聘僱、工時與時區要求。",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "checkedManually": false,
     "postedAt": null,
     "sourceUpdatedAt": "2026-11-20",
@@ -1335,7 +1233,7 @@
     "verificationStatus": "pending",
     "verificationNote": "遠端平台標記接受台灣、UTC+8；原雇主刊登與地區限制仍需確認。",
     "firstSeen": "2026-11-16",
-    "lastSeen": "2026-12-20",
+    "lastSeen": "2026-12-21",
     "status": "review"
   },
   {
@@ -1419,7 +1317,7 @@
     "timing": "公告截止：2027-01-31。如提前額滿，以原公告為準。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "checkedManually": false,
     "postedAt": "2026-11-13",
     "sourceUpdatedAt": null,
@@ -1428,7 +1326,7 @@
     "verificationStatus": "pending",
     "verificationNote": "公告同時列出外縣市，請在投遞前核對所選職缺的實際辦公地點。",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-20",
+    "lastSeen": "2026-12-21",
     "status": "review"
   },
   {
@@ -1466,7 +1364,7 @@
     "timing": "平台刊登到期：2027-02-17；雇主可能已先下架。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "從台灣全程線上仍須符合雇主的聘僱、工時與時區要求。",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "checkedManually": false,
     "postedAt": null,
     "sourceUpdatedAt": "2026-12-19",
@@ -1475,7 +1373,7 @@
     "verificationStatus": "pending",
     "verificationNote": "遠端平台標記接受台灣、UTC+8；原雇主刊登與地區限制仍需確認。",
     "firstSeen": "2026-12-19",
-    "lastSeen": "2026-12-20",
+    "lastSeen": "2026-12-21",
     "status": "review"
   },
   {
@@ -1513,7 +1411,7 @@
     "timing": "平台刊登到期：2026-12-24；雇主可能已先下架。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "從台灣全程線上仍須符合雇主的聘僱、工時與時區要求。",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "checkedManually": false,
     "postedAt": null,
     "sourceUpdatedAt": "2026-11-20",
@@ -1522,7 +1420,7 @@
     "verificationStatus": "pending",
     "verificationNote": "遠端平台標記接受台灣、UTC+8；原雇主刊登與地區限制仍需確認。",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-20",
+    "lastSeen": "2026-12-21",
     "status": "review"
   },
   {
@@ -1606,7 +1504,7 @@
     "timing": "平台刊登到期：2027-02-13；雇主可能已先下架。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "從台灣全程線上仍須符合雇主的聘僱、工時與時區要求。",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "checkedManually": false,
     "postedAt": null,
     "sourceUpdatedAt": "2026-12-15",
@@ -1615,7 +1513,7 @@
     "verificationStatus": "pending",
     "verificationNote": "遠端平台標記接受台灣、UTC+8；原雇主刊登與地區限制仍需確認。",
     "firstSeen": "2026-12-16",
-    "lastSeen": "2026-12-20",
+    "lastSeen": "2026-12-21",
     "status": "review"
   },
   {
@@ -1653,7 +1551,7 @@
     "timing": "平台刊登到期：2027-02-18；雇主可能已先下架。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "從台灣全程線上仍須符合雇主的聘僱、工時與時區要求。",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "checkedManually": false,
     "postedAt": null,
     "sourceUpdatedAt": "2026-12-20",
@@ -1662,7 +1560,7 @@
     "verificationStatus": "pending",
     "verificationNote": "遠端平台標記接受台灣、UTC+8；原雇主刊登與地區限制仍需確認。",
     "firstSeen": "2026-12-02",
-    "lastSeen": "2026-12-20",
+    "lastSeen": "2026-12-21",
     "status": "review"
   },
   {
@@ -1700,7 +1598,7 @@
     "timing": "平台刊登到期：2027-02-08；雇主可能已先下架。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "從台灣全程線上仍須符合雇主的聘僱、工時與時區要求。",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "checkedManually": false,
     "postedAt": null,
     "sourceUpdatedAt": "2026-12-10",
@@ -1709,7 +1607,7 @@
     "verificationStatus": "pending",
     "verificationNote": "遠端平台標記接受台灣、UTC+8；原雇主刊登與地區限制仍需確認。",
     "firstSeen": "2026-12-10",
-    "lastSeen": "2026-12-20",
+    "lastSeen": "2026-12-21",
     "status": "review"
   },
   {
@@ -1840,7 +1738,7 @@
     "timing": "公告截止：2026-12-31。如提前額滿，以原公告為準。",
     "eligibility": "兼任須為在學學生，具統計、數學、資訊背景或修過高等／數理統計等課程，熟悉 R 者佳。",
     "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "checkedManually": false,
     "postedAt": "2026-04-14",
     "sourceUpdatedAt": null,
@@ -1849,7 +1747,7 @@
     "verificationStatus": "pending",
     "verificationNote": "公告有兼任名額。若希望寒假到職，請先詢問起聘時間與每週工時。",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-20",
+    "lastSeen": "2026-12-21",
     "status": "review"
   },
   {
@@ -1886,7 +1784,7 @@
     "timing": "本輪仍列於招募清單，來源未提供明確截止日。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "checkedManually": false,
     "postedAt": "2026-03-11",
     "sourceUpdatedAt": null,
@@ -1895,7 +1793,53 @@
     "verificationStatus": "pending",
     "verificationNote": "近期求才公告未列明截止日或隨到隨審，請確認是否仍收件。",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-20",
+    "lastSeen": "2026-12-21",
+    "status": "review"
+  },
+  {
+    "id": "nccu-career-4075",
+    "sourceKey": "campus:nccu-career",
+    "sourceName": "政大職涯平台｜國內實習職缺",
+    "source": "https://cd.nccu.edu.tw/job/view/4075",
+    "title": "視覺設計",
+    "company": "台灣大哥大股份有限公司",
+    "location": "台北市信義區",
+    "locationPolicy": "taipei-taiwan-remote-v1",
+    "locationDisposition": "eligible",
+    "locationKey": "taipei",
+    "locationReason": "招募地點明列台北；實體或混合辦公皆納入",
+    "locationEvidence": [
+      "招募地點：台北市信義區"
+    ],
+    "rawLocation": "台北市信義區",
+    "workplaceType": "",
+    "jobType": "實習",
+    "track": "industry",
+    "winterStatus": "unknown",
+    "winterYear": 2027,
+    "period": "",
+    "note": "",
+    "applicationUrl": "",
+    "startup": false,
+    "flexibleWork": false,
+    "score": 59,
+    "priority": "待查核",
+    "priorityType": "watch",
+    "fit": "實習 · 相關領域，工作內容請見原公告",
+    "skills": [],
+    "timing": "本輪仍列於招募清單，來源未提供明確截止日。",
+    "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
+    "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
+    "checked": "2026-12-21",
+    "checkedManually": false,
+    "postedAt": "2026-03-09",
+    "sourceUpdatedAt": null,
+    "deadline": null,
+    "deadlineTime": "",
+    "verificationStatus": "pending",
+    "verificationNote": "近期求才公告未列明截止日或隨到隨審，請確認是否仍收件。",
+    "firstSeen": "2026-12-01",
+    "lastSeen": "2026-12-21",
     "status": "review"
   },
   {
@@ -1932,7 +1876,7 @@
     "timing": "本輪仍列於招募清單，來源未提供明確截止日。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "checkedManually": false,
     "postedAt": "2026-05-19",
     "sourceUpdatedAt": null,
@@ -1941,7 +1885,7 @@
     "verificationStatus": "pending",
     "verificationNote": "近期求才公告未列明截止日或隨到隨審，請確認是否仍收件。",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-20",
+    "lastSeen": "2026-12-21",
     "status": "review"
   },
   {
@@ -1978,7 +1922,7 @@
     "timing": "本輪仍列於招募清單，來源未提供明確截止日。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "checkedManually": false,
     "postedAt": "2026-05-19",
     "sourceUpdatedAt": null,
@@ -1987,7 +1931,7 @@
     "verificationStatus": "pending",
     "verificationNote": "近期求才公告未列明截止日或隨到隨審，請確認是否仍收件。",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-20",
+    "lastSeen": "2026-12-21",
     "status": "review"
   },
   {
@@ -2024,7 +1968,7 @@
     "timing": "本輪仍列於招募清單，來源未提供明確截止日。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "checkedManually": false,
     "postedAt": "2026-05-19",
     "sourceUpdatedAt": null,
@@ -2033,7 +1977,7 @@
     "verificationStatus": "pending",
     "verificationNote": "近期求才公告未列明截止日或隨到隨審，請確認是否仍收件。",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-20",
+    "lastSeen": "2026-12-21",
     "status": "review"
   },
   {
@@ -2070,7 +2014,7 @@
     "timing": "本輪仍列於招募清單，來源未提供明確截止日。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "checkedManually": false,
     "postedAt": "2026-05-19",
     "sourceUpdatedAt": null,
@@ -2079,7 +2023,7 @@
     "verificationStatus": "pending",
     "verificationNote": "近期求才公告未列明截止日或隨到隨審，請確認是否仍收件。",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-20",
+    "lastSeen": "2026-12-21",
     "status": "review"
   },
   {
@@ -2209,7 +2153,7 @@
     "timing": "本輪仍列於招募清單，來源未提供明確截止日。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "checkedManually": false,
     "postedAt": "2026-09-09",
     "sourceUpdatedAt": null,
@@ -2218,7 +2162,7 @@
     "verificationStatus": "pending",
     "verificationNote": "近期求才公告未列明截止日或隨到隨審，請確認是否仍收件。",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-20",
+    "lastSeen": "2026-12-21",
     "status": "review"
   },
   {
@@ -2305,7 +2249,7 @@
     "timing": "平台刊登到期：2027-01-30；雇主可能已先下架。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "從台灣全程線上仍須符合雇主的聘僱、工時與時區要求。",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "checkedManually": false,
     "postedAt": null,
     "sourceUpdatedAt": "2026-12-01",
@@ -2314,7 +2258,7 @@
     "verificationStatus": "pending",
     "verificationNote": "遠端平台標記接受台灣、UTC+8；原雇主刊登與地區限制仍需確認。",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-20",
+    "lastSeen": "2026-12-21",
     "status": "review"
   },
   {
@@ -2354,7 +2298,7 @@
     "timing": "平台刊登到期：2027-01-31；雇主可能已先下架。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "從台灣全程線上仍須符合雇主的聘僱、工時與時區要求。",
-    "checked": "2026-12-20",
+    "checked": "2026-12-21",
     "checkedManually": false,
     "postedAt": null,
     "sourceUpdatedAt": "2026-12-02",
@@ -2363,7 +2307,7 @@
     "verificationStatus": "pending",
     "verificationNote": "遠端平台標記接受台灣、UTC+8；原雇主刊登與地區限制仍需確認。",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-20",
+    "lastSeen": "2026-12-21",
     "status": "review"
   },
   {

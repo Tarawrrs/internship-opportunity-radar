@@ -66,8 +66,7 @@
       "sourceName": "台大經濟系",
       "topics": [
         "賽局理論"
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "6358dc60e08a18f4f78e",
@@ -119,8 +118,7 @@
       "sourceName": "台大經濟系",
       "topics": [
         "其他學術活動"
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "5209d7861f8b73900415",
@@ -137,8 +135,7 @@
       "sourceName": "台大經濟系",
       "topics": [
         "其他學術活動"
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "35534dfe99dd7eb9c105",
@@ -172,8 +169,7 @@
       "sourceName": "台大經濟系",
       "topics": [
         "應用個經"
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "b317d7ac0e82570c7c1f",
@@ -191,8 +187,7 @@
       "topics": [
         "個體經濟",
         "應用個經"
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "bf077a131546b9f83ea5",
@@ -3747,24 +3742,20 @@
       "source": "台大經濟系",
       "url": "https://econ.ntu.edu.tw/",
       "group": "events",
-      "examined": 0,
-      "matches": 0,
-      "issues": [
-        "ValueError"
-      ],
-      "status": "error"
+      "examined": 669,
+      "matches": 5,
+      "issues": [],
+      "status": "ok"
     },
     {
       "sourceKey": "ntu-creta",
       "source": "台大 CRETA",
       "url": "https://www.creta.org.tw/",
       "group": "events",
-      "examined": 0,
+      "examined": 25,
       "matches": 0,
-      "issues": [
-        "ValueError"
-      ],
-      "status": "error"
+      "issues": [],
+      "status": "ok"
     },
     {
       "sourceKey": "ntu-gil",
@@ -3915,6 +3906,6 @@
     "應用個經",
     "語言學"
   ],
-  "last_scan_attempt": "2026-12-20T05:24:07.294975Z",
-  "run_id": "50585613473"
+  "last_scan_attempt": "2026-12-20T16:52:28.383901Z",
+  "run_id": "50652835017"
 }
