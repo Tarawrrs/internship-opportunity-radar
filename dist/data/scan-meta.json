@@ -1,16 +1,14 @@
 {
-  "last_scan_attempt": "2026-12-21T05:58:24.999108Z",
-  "last_successful_scan": "2026-12-21T05:58:24.999108Z",
+  "last_scan_attempt": "2026-12-21T16:52:47.741164Z",
+  "last_successful_scan": "2026-12-21T16:52:47.741164Z",
   "interval_days": 1,
   "scan_status": "partial",
   "job_count": 32,
   "review_count": 50,
   "archive_count": 86,
-  "records_examined": 4160,
-  "new_count": 1,
-  "new_ids": [
-    "nccu-career-4426"
-  ],
+  "records_examined": 4128,
+  "new_count": 0,
+  "new_ids": [],
   "recent_ids": [
     "gh-appier-8491017",
     "gh-appier-6612688",
@@ -25,7 +23,7 @@
       "sourceKey": "taiwanjobs:taipei",
       "url": "https://data.gov.tw/dataset/44062",
       "status": "ok",
-      "examined": 2104,
+      "examined": 2081,
       "matches": 3,
       "issues": [],
       "active": 3,
@@ -124,11 +122,11 @@
       "sourceKey": "campus:nccu-career",
       "url": "https://cd.nccu.edu.tw/domestic_internship/job",
       "status": "ok",
-      "examined": 16,
-      "matches": 15,
+      "examined": 11,
+      "matches": 10,
       "issues": [],
       "active": 6,
-      "review": 11
+      "review": 12
     },
     {
       "source": "渣打銀行｜官方職缺",
@@ -210,7 +208,7 @@
       "matches": 17,
       "issues": [],
       "active": 0,
-      "review": 19
+      "review": 18
     },
     {
       "source": "Appier",
@@ -228,7 +226,7 @@
       "sourceKey": "greenhouse:point72",
       "url": "https://job-boards.greenhouse.io/point72",
       "status": "ok",
-      "examined": 200,
+      "examined": 199,
       "matches": 0,
       "issues": [],
       "active": 0,
@@ -261,7 +259,7 @@
       "sourceKey": "greenhouse:anthropic",
       "url": "https://job-boards.greenhouse.io/anthropic",
       "status": "ok",
-      "examined": 724,
+      "examined": 721,
       "matches": 0,
       "issues": [],
       "active": 0,
@@ -474,6 +472,18 @@
   "winter_year": 2027,
   "history": [
     {
+      "id": "50850840708",
+      "event": "repository_dispatch",
+      "finished": "2026-12-21T16:52:47.741164Z",
+      "scan_date": "2026-12-22",
+      "examined": 4128,
+      "new": 0,
+      "status": "partial",
+      "timer_run_id": "50652834777",
+      "academic_status": "partial",
+      "academic_examined": 936
+    },
+    {
       "id": "50739013203",
       "event": "schedule",
       "finished": "2026-12-21T05:58:24.999108Z",
@@ -598,38 +608,29 @@
       "status": "partial",
       "academic_status": "ok",
       "academic_examined": 941
-    },
-    {
-      "id": "49630265614",
-      "event": "schedule",
-      "finished": "2026-12-15T19:42:34.818721Z",
-      "scan_date": "2026-12-16",
-      "examined": 4229,
-      "new": 0,
-      "status": "partial",
-      "academic_status": "ok",
-      "academic_examined": 940
     }
   ],
   "run": {
-    "id": "50739013203",
-    "event": "schedule",
-    "finished": "2026-12-21T05:58:24.999108Z",
-    "scan_date": "2026-12-21",
-    "examined": 4160,
-    "new": 1,
+    "id": "50850840708",
+    "event": "repository_dispatch",
+    "finished": "2026-12-21T16:52:47.741164Z",
+    "scan_date": "2026-12-22",
+    "examined": 4128,
+    "new": 0,
     "status": "partial",
+    "timer_run_id": "50652834777",
     "academic_status": "partial",
     "academic_examined": 936
   },
   "last_schedule": {
-    "id": "50739013203",
-    "event": "schedule",
-    "finished": "2026-12-21T05:58:24.999108Z",
-    "scan_date": "2026-12-21",
-    "examined": 4160,
-    "new": 1,
+    "id": "50850840708",
+    "event": "repository_dispatch",
+    "finished": "2026-12-21T16:52:47.741164Z",
+    "scan_date": "2026-12-22",
+    "examined": 4128,
+    "new": 0,
     "status": "partial",
+    "timer_run_id": "50652834777",
     "academic_status": "partial",
     "academic_examined": 936
   }

@@ -1,41 +1,6 @@
 {
   "events": [
     {
-      "id": "58a8e3afdae950db1bad",
-      "title": "A historical analysis of the Western Plains languages",
-      "date": "2026-12-21",
-      "time": "10:00",
-      "endTime": "12:00",
-      "venue": "中央研究院人文社會科學館(南棟5樓519會議室)",
-      "speaker": "柴田海 助研究員",
-      "url": "https://www.ling.sinica.edu.tw/main/zh-tw?/sign/1221",
-      "type": "演講",
-      "institution": "中研院",
-      "sourceKey": "sinica-ling-seminars",
-      "sourceName": "中研院語言所",
-      "topics": [
-        "語言學"
-      ],
-      "stale": true
-    },
-    {
-      "id": "e2ffd3ea3b325831dfbc",
-      "title": "On the Optimal Quantity of Stablecoins",
-      "date": "2026-12-21",
-      "time": "14:30",
-      "endTime": "",
-      "venue": "Conference Room B110",
-      "speaker": "Professor Wei Cui (崔 巍)",
-      "url": "https://www.econ.sinica.edu.tw/4d49b1b1-d551-4956-84a5-6bbf392d8417/posts/8382",
-      "type": "演講／研討會",
-      "institution": "中研院",
-      "sourceKey": "sinica-econ-seminars",
-      "sourceName": "中研院經濟所",
-      "topics": [
-        "其他學術活動"
-      ]
-    },
-    {
       "id": "796ed23fb92eb0e0d2b7",
       "title": "社會經濟史研究群講論會：臺灣糖業鐵路的黃昏歲月（The Twilight Years of Taiwan’s Sugar Railways）",
       "date": "2026-12-22",
@@ -58,7 +23,7 @@
       "date": "2026-12-22",
       "time": "13:30",
       "endTime": "15:00",
-      "venue": "TBA",
+      "venue": "社科608",
       "speaker": "個/Li, Hao (University of British Columbia)",
       "url": "https://econ.ntu.edu.tw/archives/18955",
       "type": "演講／研討會",
@@ -122,13 +87,13 @@
       ]
     },
     {
-      "id": "da5e318260084e12eaba",
-      "title": "The Reach of One Rule: Coarse Targeting in Social Networks",
+      "id": "5209d7861f8b73900415",
+      "title": "Why savings nudges in the U.S. fade: Opt-outs, catch-up, and leakage",
       "date": "2026-12-24",
       "time": "13:30",
       "endTime": "15:00",
-      "venue": "社科608",
-      "speaker": "個/Wei Li (University of British Columbia)",
+      "venue": "社科302",
+      "speaker": "全/David Laibson (Harvard University)",
       "url": "https://econ.ntu.edu.tw/archives/18955",
       "type": "演講／研討會",
       "institution": "台大",
@@ -139,13 +104,13 @@
       ]
     },
     {
-      "id": "5209d7861f8b73900415",
-      "title": "Why savings nudges in the U.S. fade: Opt-outs, catch-up, and leakage",
+      "id": "da5e318260084e12eaba",
+      "title": "The Reach of One Rule: Coarse Targeting in Social Networks",
       "date": "2026-12-24",
-      "time": "13:30",
-      "endTime": "15:00",
-      "venue": "社科302",
-      "speaker": "全/David Labison (Havard University)",
+      "time": "15:30",
+      "endTime": "17:00",
+      "venue": "社科607",
+      "speaker": "個/Wei Li (University of British Columbia)",
       "url": "https://econ.ntu.edu.tw/archives/18955",
       "type": "演講／研討會",
       "institution": "台大",
@@ -170,6 +135,23 @@
       "sourceName": "中研院語言所",
       "topics": [
         "語言學"
+      ]
+    },
+    {
+      "id": "4b58038db8970bfe6910",
+      "title": "Optimal Stake-Share Issuance Rule in Proof-of-Stake Blockchains",
+      "date": "2027-01-20",
+      "time": "09:00",
+      "endTime": "10:30",
+      "venue": "HKBU\nMacro",
+      "speaker": "Prof. Yang LU (Hong Kong University of Science and Technology)",
+      "url": "https://econ.ntu.edu.tw/archives/18955",
+      "type": "演講／研討會",
+      "institution": "台大",
+      "sourceKey": "ntu-econ-seminars",
+      "sourceName": "台大經濟系",
+      "topics": [
+        "其他學術活動"
       ]
     },
     {
@@ -3760,8 +3742,8 @@
       "source": "台大經濟系",
       "url": "https://econ.ntu.edu.tw/",
       "group": "events",
-      "examined": 669,
-      "matches": 5,
+      "examined": 670,
+      "matches": 6,
       "issues": [],
       "status": "ok"
     },
@@ -3790,8 +3772,8 @@
       "source": "中研院經濟所",
       "url": "https://www.econ.sinica.edu.tw/pages/29",
       "group": "events",
-      "examined": 15,
-      "matches": 3,
+      "examined": 14,
+      "matches": 2,
       "issues": [],
       "status": "ok"
     },
@@ -3926,6 +3908,6 @@
     "應用個經",
     "語言學"
   ],
-  "last_scan_attempt": "2026-12-21T05:58:32.306874Z",
-  "run_id": "50739013203"
+  "last_scan_attempt": "2026-12-21T16:53:03.660911Z",
+  "run_id": "50850840708"
 }
