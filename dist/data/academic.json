@@ -15,7 +15,8 @@
       "sourceName": "中研院語言所",
       "topics": [
         "語言學"
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "e2ffd3ea3b325831dfbc",
@@ -100,6 +101,23 @@
       "sourceName": "中研院經濟所",
       "topics": [
         "個體經濟",
+        "應用個經"
+      ]
+    },
+    {
+      "id": "fe9381c33ea0bae902b0",
+      "title": "Atomic nuclei as a laboratory for chiral symmetry breaking at finite density: A view from isospin symmetry breaking",
+      "date": "2026-12-23",
+      "time": "11:00",
+      "endTime": "12:30",
+      "venue": "",
+      "speaker": "",
+      "url": "https://www.sinica.edu.tw/calendar_content/57/7760",
+      "type": "演講／研討會",
+      "institution": "中研院",
+      "sourceKey": "sinica-calendar",
+      "sourceName": "中研院近期活動",
+      "topics": [
         "應用個經"
       ]
     },
@@ -3782,10 +3800,12 @@
       "source": "中研院語言所",
       "url": "https://www.ling.sinica.edu.tw/main/zh-tw",
       "group": "events",
-      "examined": 3,
-      "matches": 3,
-      "issues": [],
-      "status": "ok"
+      "examined": 2,
+      "matches": 2,
+      "issues": [
+        "演講列表 · ValueError"
+      ],
+      "status": "partial"
     },
     {
       "sourceKey": "sinica-calendar",
@@ -3793,7 +3813,7 @@
       "url": "https://www.sinica.edu.tw/#Calendars",
       "group": "events",
       "examined": 12,
-      "matches": 1,
+      "matches": 2,
       "issues": [],
       "status": "ok"
     },
@@ -3906,6 +3926,6 @@
     "應用個經",
     "語言學"
   ],
-  "last_scan_attempt": "2026-12-20T16:52:28.383901Z",
-  "run_id": "50652835017"
+  "last_scan_attempt": "2026-12-21T05:58:32.306874Z",
+  "run_id": "50739013203"
 }
