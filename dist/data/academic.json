@@ -1,23 +1,6 @@
 {
   "events": [
     {
-      "id": "796ed23fb92eb0e0d2b7",
-      "title": "社會經濟史研究群講論會：臺灣糖業鐵路的黃昏歲月（The Twilight Years of Taiwan’s Sugar Railways）",
-      "date": "2026-12-22",
-      "time": "11:00",
-      "endTime": "13:00",
-      "venue": "",
-      "speaker": "",
-      "url": "https://www.sinica.edu.tw/calendar_content/57/7676",
-      "type": "演講／研討會",
-      "institution": "中研院",
-      "sourceKey": "sinica-calendar",
-      "sourceName": "中研院近期活動",
-      "topics": [
-        "應用個經"
-      ]
-    },
-    {
       "id": "1f200f461e8e69a90d21",
       "title": "Unobserved Auctions",
       "date": "2026-12-22",
@@ -94,6 +77,23 @@
       "endTime": "15:00",
       "venue": "社科302",
       "speaker": "全/David Laibson (Harvard University)",
+      "url": "https://econ.ntu.edu.tw/archives/18955",
+      "type": "演講／研討會",
+      "institution": "台大",
+      "sourceKey": "ntu-econ-seminars",
+      "sourceName": "台大經濟系",
+      "topics": [
+        "其他學術活動"
+      ]
+    },
+    {
+      "id": "d9752e282ca6649a2a64",
+      "title": "Identification and Estimation of Team Production Functions from Rotation Designs",
+      "date": "2026-12-24",
+      "time": "15:15",
+      "endTime": "16:15",
+      "venue": "Room 515-G",
+      "speaker": "Young Ahn",
       "url": "https://econ.ntu.edu.tw/archives/18955",
       "type": "演講／研討會",
       "institution": "台大",
@@ -3173,6 +3173,26 @@
       "stale": false
     },
     {
+      "id": "430cb613d947fb2ccb11",
+      "title": "Understanding Migration Responses to Local Shocks",
+      "date": "2026-11-23",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:crm:wpaper:26280",
+      "type": "工作論文",
+      "authors": [
+        "Kirill Borusyak",
+        "Rafael Dix-Carneiro",
+        "Brian Kovak"
+      ],
+      "sourceName": "RePEc NEP · Labor Economics",
+      "sourceKeys": [
+        "nep-lab"
+      ],
+      "topics": [
+        "應用個經"
+      ]
+    },
+    {
       "id": "dc298d5356de3d9b820a",
       "title": "Transparency in Team Contracts",
       "date": "2026-11-23",
@@ -3195,6 +3215,64 @@
       "stale": false
     },
     {
+      "id": "05721a39d62cbb78a6d1",
+      "title": "To Discriminate, or Not to Discriminate, in Online Job Ads",
+      "date": "2026-11-23",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:iza:izadps:dp19024",
+      "type": "工作論文",
+      "authors": [
+        "Pham, Tho",
+        "Schaefer, Daniel",
+        "Singleton, Carl"
+      ],
+      "sourceName": "RePEc NEP · Labor Economics",
+      "sourceKeys": [
+        "nep-lab"
+      ],
+      "topics": [
+        "應用個經"
+      ]
+    },
+    {
+      "id": "6c0bdbb0622340a9c904",
+      "title": "The motherhood trap: how the first child shapes couples' labour trajectories",
+      "date": "2026-11-23",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:unu:wpaper:wp-2026-102",
+      "type": "工作論文",
+      "authors": [
+        "Martina Querejeta"
+      ],
+      "sourceName": "RePEc NEP · Labor Economics",
+      "sourceKeys": [
+        "nep-lab"
+      ],
+      "topics": [
+        "應用個經"
+      ]
+    },
+    {
+      "id": "382264e0cfd3ceb72df4",
+      "title": "The evolution of gender in the labor market",
+      "date": "2026-11-23",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:ehl:lserod:141587",
+      "type": "工作論文",
+      "authors": [
+        "Olivetti, Claudia",
+        "Pan, Jessica",
+        "Petrongolo, Barbara"
+      ],
+      "sourceName": "RePEc NEP · Labor Economics",
+      "sourceKeys": [
+        "nep-lab"
+      ],
+      "topics": [
+        "應用個經"
+      ]
+    },
+    {
       "id": "0c0af39c5c4ce895df94",
       "title": "The Welfare Limits of Market Segmentation with Captive Consumers",
       "date": "2026-11-23",
@@ -3212,6 +3290,26 @@
         "個體經濟"
       ],
       "stale": false
+    },
+    {
+      "id": "924214d4e0da93950ce5",
+      "title": "The Social Costs of Juvenile Incarceration: Long-Run Effects and Family Spillovers",
+      "date": "2026-11-23",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:crm:wpaper:26260",
+      "type": "工作論文",
+      "authors": [
+        "Ozkan Eren",
+        "Randi Hjalmarsson",
+        "Orgul Ozturk"
+      ],
+      "sourceName": "RePEc NEP · Labor Economics",
+      "sourceKeys": [
+        "nep-lab"
+      ],
+      "topics": [
+        "應用個經"
+      ]
     },
     {
       "id": "fbeb836b0015169c8580",
@@ -3483,6 +3581,25 @@
       "stale": false
     },
     {
+      "id": "c3774f1693437ffa9106",
+      "title": "Life-Cycle Effects of Public Childcare: Evidence on Children and Their Parents",
+      "date": "2026-11-23",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:iza:izadps:dp19055",
+      "type": "工作論文",
+      "authors": [
+        "Silliman, Mikko",
+        "Mäkinen, Juuso"
+      ],
+      "sourceName": "RePEc NEP · Labor Economics",
+      "sourceKeys": [
+        "nep-lab"
+      ],
+      "topics": [
+        "應用個經"
+      ]
+    },
+    {
       "id": "5a7d882721443eeb84b3",
       "title": "Labor Market Returns to Education and Intra-family Educational Inequality: Theory and Experimental Evidence",
       "date": "2026-11-23",
@@ -3502,6 +3619,26 @@
         "應用個經"
       ],
       "stale": false
+    },
+    {
+      "id": "2c723a2fe5ebbb95d8c3",
+      "title": "Integrated vs. Separated Schooling for Refugee Children: Long-Term Effects on Education and Assimilation",
+      "date": "2026-11-23",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:crm:wpaper:26264",
+      "type": "工作論文",
+      "authors": [
+        "Caterina Pavese",
+        "Simon ter Meulen",
+        "Ludger Woessmann"
+      ],
+      "sourceName": "RePEc NEP · Labor Economics",
+      "sourceKeys": [
+        "nep-lab"
+      ],
+      "topics": [
+        "應用個經"
+      ]
     },
     {
       "id": "9558d0bd6adf0e485621",
@@ -3586,154 +3723,6 @@
         "賽局理論"
       ],
       "stale": false
-    },
-    {
-      "id": "7281c88965418d9a2428",
-      "title": "Extending Mechanisms",
-      "date": "2026-11-23",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:arx:papers:2610.27839",
-      "type": "工作論文",
-      "authors": [
-        "Sergiu Hart",
-        "Noam Nisan"
-      ],
-      "sourceName": "RePEc NEP · Microeconomics",
-      "sourceKeys": [
-        "nep-mic"
-      ],
-      "topics": [
-        "個體經濟"
-      ],
-      "stale": false
-    },
-    {
-      "id": "e0c4b1673062a0cf23fc",
-      "title": "Experimentally Validated Digital Twins: Evaluating Workforce Training Programs in the Age of Big Data",
-      "date": "2026-11-23",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:cen:wpaper:26-69",
-      "type": "工作論文",
-      "authors": [
-        "Raj Chetty",
-        "Jamie Fogel",
-        "Lawrence F. Katz",
-        "Kadeem Noray",
-        "Sonya Porter",
-        "James Reisinger"
-      ],
-      "sourceName": "RePEc NEP · Experimental Economics",
-      "sourceKeys": [
-        "nep-exp"
-      ],
-      "topics": [
-        "實驗／行為經濟"
-      ],
-      "stale": false
-    },
-    {
-      "id": "c619e711cf1a0fdf9559",
-      "title": "Equilibria and Learning in Competitive Market Making",
-      "date": "2026-11-23",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:arx:papers:2610.30891",
-      "type": "工作論文",
-      "authors": [
-        "Matteo Onger",
-        "Luigi Foscari"
-      ],
-      "sourceName": "RePEc NEP · Game Theory",
-      "sourceKeys": [
-        "nep-gth"
-      ],
-      "topics": [
-        "賽局理論"
-      ],
-      "stale": false
-    },
-    {
-      "id": "31c525f574fa5659ace5",
-      "title": "Entry, Exit, and Technological Progress in Markov-Perfect Duopoly",
-      "date": "2026-11-23",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:arx:papers:2610.28440",
-      "type": "工作論文",
-      "authors": [
-        "Jaap H. Abbring",
-        "Jeffrey R. Campbell",
-        "Nan Yang"
-      ],
-      "sourceName": "RePEc NEP · Game Theory",
-      "sourceKeys": [
-        "nep-gth"
-      ],
-      "topics": [
-        "賽局理論"
-      ],
-      "stale": false
-    },
-    {
-      "id": "7f31aacd8151f27adf99",
-      "title": "Enforcing Vote-Buying: Experimental Evidence from Angola",
-      "date": "2026-11-23",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:hic:wpaper:461",
-      "type": "工作論文",
-      "authors": [
-        "Wolfgang Stojetz",
-        "Andrej Smirnov",
-        "Pedro C. Vicente"
-      ],
-      "sourceName": "RePEc NEP · Experimental Economics",
-      "sourceKeys": [
-        "nep-exp"
-      ],
-      "topics": [
-        "實驗／行為經濟"
-      ],
-      "stale": false
-    },
-    {
-      "id": "c25a062e443886010e21",
-      "title": "Efficient Equilibrium Computation in Colonel Blotto Games",
-      "date": "2026-11-23",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:arx:papers:2611.05221",
-      "type": "工作論文",
-      "authors": [
-        "Martin Bichler",
-        "Abheek Ghosh"
-      ],
-      "sourceName": "RePEc NEP · Game Theory",
-      "sourceKeys": [
-        "nep-gth"
-      ],
-      "topics": [
-        "賽局理論"
-      ],
-      "stale": false
-    },
-    {
-      "id": "bbcf2e3f7b76fe3eca00",
-      "title": "Disruption in the Classroom: Experimental Evidence from Ecuador",
-      "date": "2026-11-23",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:crm:wpaper:26268",
-      "type": "工作論文",
-      "authors": [
-        "Pedro Carneiro",
-        "Yyannú Cruz-Aguayo",
-        "Francesca Salvati",
-        "Norbert Schady"
-      ],
-      "sourceName": "RePEc NEP · Experimental Economics",
-      "sourceKeys": [
-        "nep-exp"
-      ],
-      "topics": [
-        "實驗／行為經濟"
-      ],
-      "stale": false
     }
   ],
   "sources": [
@@ -3743,7 +3732,7 @@
       "url": "https://econ.ntu.edu.tw/",
       "group": "events",
       "examined": 670,
-      "matches": 6,
+      "matches": 7,
       "issues": [],
       "status": "ok"
     },
@@ -3795,7 +3784,7 @@
       "url": "https://www.sinica.edu.tw/#Calendars",
       "group": "events",
       "examined": 12,
-      "matches": 2,
+      "matches": 1,
       "issues": [],
       "status": "ok"
     },
@@ -3844,7 +3833,7 @@
       "source": "RePEc NEP · Labor Economics",
       "url": "https://nep.repec.org/nep-lab",
       "group": "papers",
-      "examined": 26,
+      "examined": 29,
       "matches": 14,
       "issues": [],
       "status": "ok"
@@ -3908,6 +3897,6 @@
     "應用個經",
     "語言學"
   ],
-  "last_scan_attempt": "2026-12-21T16:53:03.660911Z",
-  "run_id": "50850840708"
+  "last_scan_attempt": "2026-12-22T06:53:55.296894Z",
+  "run_id": "50994408673"
 }
