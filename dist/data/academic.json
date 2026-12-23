@@ -1,23 +1,6 @@
 {
   "events": [
     {
-      "id": "fe9381c33ea0bae902b0",
-      "title": "Atomic nuclei as a laboratory for chiral symmetry breaking at finite density: A view from isospin symmetry breaking",
-      "date": "2026-12-23",
-      "time": "11:00",
-      "endTime": "12:30",
-      "venue": "",
-      "speaker": "",
-      "url": "https://www.sinica.edu.tw/calendar_content/57/7760",
-      "type": "演講／研討會",
-      "institution": "中研院",
-      "sourceKey": "sinica-calendar",
-      "sourceName": "中研院近期活動",
-      "topics": [
-        "應用個經"
-      ]
-    },
-    {
       "id": "5209d7861f8b73900415",
       "title": "Why savings nudges in the U.S. fade: Opt-outs, catch-up, and leakage",
       "date": "2026-12-24",
@@ -777,7 +760,8 @@
       ],
       "topics": [
         "語言學"
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "83219ccef5026fd26d3f",
@@ -2423,7 +2407,8 @@
       ],
       "topics": [
         "語言學"
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "ab758df5535866629fe8",
@@ -2528,6 +2513,29 @@
       "type": "期刊紀錄",
       "authors": [
         "Keiichi Morimoto"
+      ],
+      "sourceName": "Journal of Mathematical Economics",
+      "sourceKeys": [
+        "0304-4068"
+      ],
+      "topics": [
+        "數理經濟",
+        "個體經濟"
+      ],
+      "stale": false
+    },
+    {
+      "id": "ca11700c4507809e69ee",
+      "title": "Exponential bandits under present-biased preferences",
+      "date": "2026-12-01",
+      "dateLabel": "出版月份",
+      "url": "https://doi.org/10.1016/j.jmateco.2026.103345",
+      "type": "期刊紀錄",
+      "authors": [
+        "Huiwen Chen",
+        "Yaoyao Wu",
+        "Jinping Zhang",
+        "Zhentao Zou"
       ],
       "sourceName": "Journal of Mathematical Economics",
       "sourceKeys": [
@@ -3521,7 +3529,8 @@
       ],
       "topics": [
         "語言學"
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "00df800bc2ec365b54cf",
@@ -3591,7 +3600,8 @@
       ],
       "topics": [
         "語言學"
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "9a9148ad08978e912937",
@@ -3648,28 +3658,6 @@
       ],
       "topics": [
         "賽局理論"
-      ],
-      "stale": false
-    },
-    {
-      "id": "6e074177879da94197cb",
-      "title": "When Is Prosocial Behavior Intuitive? The Moderating Role of Empathic Perspective Taking",
-      "date": "2026-11-23",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:arx:papers:2611.10155",
-      "type": "工作論文",
-      "authors": [
-        "Enrico D'Ecclesiis",
-        "Francesca Pancotto",
-        "Barbara Luppi",
-        "Simone Righi"
-      ],
-      "sourceName": "RePEc NEP · Experimental Economics",
-      "sourceKeys": [
-        "nep-exp"
-      ],
-      "topics": [
-        "實驗／行為經濟"
       ],
       "stale": false
     }
@@ -3733,7 +3721,7 @@
       "url": "https://www.sinica.edu.tw/#Calendars",
       "group": "events",
       "examined": 12,
-      "matches": 1,
+      "matches": 0,
       "issues": [],
       "status": "ok"
     },
@@ -3742,7 +3730,7 @@
       "source": "中研院資訊所",
       "url": "https://www.iis.sinica.edu.tw/zh/page/Events/seminar.html",
       "group": "events",
-      "examined": 67,
+      "examined": 68,
       "matches": 0,
       "issues": [],
       "status": "ok"
@@ -3822,10 +3810,12 @@
       "source": "Language",
       "url": "https://www.cambridge.org/core/journals/language",
       "group": "papers",
-      "examined": 5,
-      "matches": 5,
-      "issues": [],
-      "status": "ok"
+      "examined": 0,
+      "matches": 0,
+      "issues": [
+        "TimeoutError"
+      ],
+      "status": "error"
     },
     {
       "sourceKey": "glossa",
@@ -3846,6 +3836,6 @@
     "應用個經",
     "語言學"
   ],
-  "last_scan_attempt": "2026-12-22T16:53:21.570390Z",
-  "run_id": "51114993081"
+  "last_scan_attempt": "2026-12-23T06:21:42.553944Z",
+  "run_id": "51264560541"
 }
