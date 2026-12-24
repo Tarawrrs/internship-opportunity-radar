@@ -15,8 +15,7 @@
       "sourceName": "台大經濟系",
       "topics": [
         "其他學術活動"
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "d9752e282ca6649a2a64",
@@ -33,8 +32,7 @@
       "sourceName": "台大經濟系",
       "topics": [
         "其他學術活動"
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "da5e318260084e12eaba",
@@ -51,8 +49,7 @@
       "sourceName": "台大經濟系",
       "topics": [
         "其他學術活動"
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "35534dfe99dd7eb9c105",
@@ -86,8 +83,7 @@
       "sourceName": "台大經濟系",
       "topics": [
         "其他學術活動"
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "d1255e5fc6ddfcc9a57d",
@@ -104,8 +100,7 @@
       "sourceName": "台大經濟系",
       "topics": [
         "應用個經"
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "b317d7ac0e82570c7c1f",
@@ -123,8 +118,7 @@
       "topics": [
         "個體經濟",
         "應用個經"
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "bf077a131546b9f83ea5",
@@ -265,12 +259,32 @@
       "authors": [
         "Riedel, Frank"
       ],
-      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceName": "RePEc NEP · Game Theory",
       "sourceKeys": [
+        "nep-gth",
         "nep-mic"
       ],
       "topics": [
-        "個體經濟",
+        "賽局理論",
+        "個體經濟"
+      ]
+    },
+    {
+      "id": "21bce03a66265e249f76",
+      "title": "The Evolution of Moral Codes of Behavior",
+      "date": "2026-12-21",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:grz:wpaper:2026-31",
+      "type": "工作論文",
+      "authors": [
+        "Christoph Kuzmics",
+        "Carlos Rodriguez-Sickert"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
         "賽局理論"
       ]
     },
@@ -296,6 +310,63 @@
       ]
     },
     {
+      "id": "568800246c345bb9282f",
+      "title": "Robust Network Design under Node Elimination",
+      "date": "2026-12-21",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:cam:camdae:26100",
+      "type": "工作論文",
+      "authors": [
+        "Li, Y."
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論"
+      ]
+    },
+    {
+      "id": "788e2e18d98abccc2bf2",
+      "title": "Robust Nash Equilibria in Competitive Investment and Consumption Games with Relative Performance",
+      "date": "2026-12-21",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2611.36589",
+      "type": "工作論文",
+      "authors": [
+        "Kai Du",
+        "Gechun Liang",
+        "Zhen Wu"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論"
+      ]
+    },
+    {
+      "id": "40427c1c45138a49ccaf",
+      "title": "Robust Downward Reasoning and Rationalizability",
+      "date": "2026-12-21",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2611.41416",
+      "type": "工作論文",
+      "authors": [
+        "Shuige Liu",
+        "Gabriel Ziegler"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論"
+      ]
+    },
+    {
       "id": "eeacd40164734ed85f9f",
       "title": "Reputation with Frequent Actions",
       "date": "2026-12-21",
@@ -306,11 +377,13 @@
         "Allen Vong",
         "Jiashun Yang"
       ],
-      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceName": "RePEc NEP · Game Theory",
       "sourceKeys": [
+        "nep-gth",
         "nep-mic"
       ],
       "topics": [
+        "賽局理論",
         "個體經濟"
       ]
     },
@@ -338,6 +411,44 @@
       ]
     },
     {
+      "id": "27717e8f95dd03bce493",
+      "title": "Random Group Rerouting in Network-Design Games",
+      "date": "2026-12-21",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2612.09624",
+      "type": "工作論文",
+      "authors": [
+        "Akaki Mamageishvili"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論"
+      ]
+    },
+    {
+      "id": "78c0a431d1c2c07f5515",
+      "title": "Public Firms and Private Investment in Network Industries",
+      "date": "2026-12-21",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:ces:ceswps:_13189",
+      "type": "工作論文",
+      "authors": [
+        "Marc Bourreau",
+        "Jean-Marc Zogheib"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論",
+        "個體經濟"
+      ]
+    },
+    {
       "id": "3a9a03e2c87089f285ed",
       "title": "Platform tying and its effects",
       "date": "2026-12-21",
@@ -355,6 +466,26 @@
       ],
       "topics": [
         "個體經濟"
+      ]
+    },
+    {
+      "id": "d6b0420302274bc87f0b",
+      "title": "Perfect Bayesian equilibrium in a zero-sum stopping game with asymmetric foresight",
+      "date": "2026-12-21",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:arx:papers:2611.37163",
+      "type": "工作論文",
+      "authors": [
+        "Tiziano De Angelis",
+        "David Hobson",
+        "Jan Palczewski"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論"
       ]
     },
     {
@@ -408,13 +539,14 @@
         "William Fuchs",
         "Caio Lorecchio"
       ],
-      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceName": "RePEc NEP · Game Theory",
       "sourceKeys": [
+        "nep-gth",
         "nep-mic"
       ],
       "topics": [
-        "個體經濟",
-        "賽局理論"
+        "賽局理論",
+        "個體經濟"
       ]
     },
     {
@@ -503,11 +635,13 @@
         "Frédéric Koessler",
         "Vasiliki Skreta"
       ],
-      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceName": "RePEc NEP · Game Theory",
       "sourceKeys": [
+        "nep-gth",
         "nep-mic"
       ],
       "topics": [
+        "賽局理論",
         "個體經濟"
       ]
     },
@@ -722,11 +856,13 @@
       "authors": [
         "Giacomo Weber"
       ],
-      "sourceName": "RePEc NEP · Microeconomics",
+      "sourceName": "RePEc NEP · Game Theory",
       "sourceKeys": [
+        "nep-gth",
         "nep-mic"
       ],
       "topics": [
+        "賽局理論",
         "個體經濟"
       ]
     },
@@ -747,6 +883,45 @@
       ],
       "topics": [
         "實驗／行為經濟"
+      ]
+    },
+    {
+      "id": "0f81122faac77b72185c",
+      "title": "Approximating Bimatrix Nash Equilibria: A Polynomial-Time Bound below 0.2985 and Two Guarantees at 0.28",
+      "date": "2026-12-21",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:zbw:esprep:344808",
+      "type": "工作論文",
+      "authors": [
+        "Gondauri, Davit"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論"
+      ]
+    },
+    {
+      "id": "30ebf70eb1d2ad870ae4",
+      "title": "A network approach to geopolitics",
+      "date": "2026-12-21",
+      "dateLabel": "選刊日期",
+      "url": "https://econpapers.repec.org/RePEc:cep:cepdps:dp2222",
+      "type": "工作論文",
+      "authors": [
+        "Ernest Liu",
+        "Stephen J. Redding",
+        "Bennett Smith-Worthington",
+        "David Y. Yang"
+      ],
+      "sourceName": "RePEc NEP · Game Theory",
+      "sourceKeys": [
+        "nep-gth"
+      ],
+      "topics": [
+        "賽局理論"
       ]
     },
     {
@@ -1047,7 +1222,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "84c6f1b1eeda207320ec",
@@ -1067,7 +1243,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "aef30ed961fc4bf6edd1",
@@ -1087,7 +1264,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "0cbe357ac71d41dcc460",
@@ -1106,7 +1284,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "742fe1d78eda0568638a",
@@ -1124,7 +1303,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "df47924ec8df7bb85a51",
@@ -1143,7 +1323,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "61dfd11ff4c2e22876e5",
@@ -1162,7 +1343,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "cd61c6024aed01feaee6",
@@ -1225,7 +1407,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "20c442d2478445b969fe",
@@ -1331,7 +1514,8 @@
         "賽局理論",
         "數理經濟",
         "應用個經"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "c7343987cd13aabdb958",
@@ -1391,7 +1575,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "0b089dbc42f82321d2f3",
@@ -1432,7 +1617,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "27500da13a84c17d3ac7",
@@ -1514,7 +1700,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "aca5fde5159e77c9ece2",
@@ -1533,7 +1720,8 @@
       "topics": [
         "賽局理論",
         "數理經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "da19980d260de905cc6e",
@@ -1573,7 +1761,8 @@
       ],
       "topics": [
         "賽局理論"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "4f04852b449947359062",
@@ -2410,7 +2599,8 @@
       ],
       "topics": [
         "語言學"
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "19720a8bf7998e3e9831",
@@ -2516,7 +2706,8 @@
       ],
       "topics": [
         "語言學"
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "540877f820d13224d8d6",
@@ -2575,7 +2766,8 @@
       "topics": [
         "數理經濟",
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "ca11700c4507809e69ee",
@@ -2757,8 +2949,7 @@
       "topics": [
         "數理經濟",
         "個體經濟"
-      ],
-      "stale": false
+      ]
     },
     {
       "id": "70aaa4372ed3a314c4c1",
@@ -3065,7 +3256,8 @@
       ],
       "topics": [
         "語言學"
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "1d222bd32872bdf1e35a",
@@ -3478,182 +3670,6 @@
         "實驗／行為經濟"
       ],
       "stale": false
-    },
-    {
-      "id": "36ff2ea592f0f854fb52",
-      "title": "Artificial Intelligence and Support for Labor Market Policies: Evidence from a Survey Experiment",
-      "date": "2026-11-30",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:iza:izadps:dp19062",
-      "type": "工作論文",
-      "authors": [
-        "Angei, Fabio",
-        "Balia, Silvia",
-        "Brau, Rinaldo",
-        "Sulis, Giovanni"
-      ],
-      "sourceName": "RePEc NEP · Experimental Economics",
-      "sourceKeys": [
-        "nep-exp"
-      ],
-      "topics": [
-        "實驗／行為經濟",
-        "應用個經"
-      ],
-      "stale": false
-    },
-    {
-      "id": "2114956596e5e1faa9be",
-      "title": "Analysis of Supply Information, Code Bidding, and Efficiency in Repetitive Simultaneous Ascending Online Auctions: A Study of India's eNAM Digital Agricultural Market",
-      "date": "2026-11-30",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:arx:papers:2611.10068",
-      "type": "工作論文",
-      "authors": [
-        "Dipankar Das",
-        "Kingshuk Sarkar",
-        "Vivek Jadhav"
-      ],
-      "sourceName": "RePEc NEP · Game Theory",
-      "sourceKeys": [
-        "nep-gth"
-      ],
-      "topics": [
-        "賽局理論"
-      ],
-      "stale": false
-    },
-    {
-      "id": "b5fb91eb4cd2f235719f",
-      "title": "Accuracy Is Not Welfare: Evaluating AI Buyers under Strategic Price Complexity in a Synthetic Duopoly",
-      "date": "2026-11-30",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:arx:papers:2611.16471",
-      "type": "工作論文",
-      "authors": [
-        "Ning Jiaqu"
-      ],
-      "sourceName": "RePEc NEP · Game Theory",
-      "sourceKeys": [
-        "nep-gth"
-      ],
-      "topics": [
-        "賽局理論"
-      ],
-      "stale": false
-    },
-    {
-      "id": "af89e3f8e5626f935202",
-      "title": "(Mis)Perceptions of the Labor Market",
-      "date": "2026-11-30",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:crm:wpaper:26298",
-      "type": "工作論文",
-      "authors": [
-        "Pierre Deschamps",
-        "Morgane Hoffmann",
-        "Morgane Laouénan",
-        "Louis-Pierre Lepage",
-        "Charles Pébereau"
-      ],
-      "sourceName": "RePEc NEP · Experimental Economics",
-      "sourceKeys": [
-        "nep-exp"
-      ],
-      "topics": [
-        "實驗／行為經濟",
-        "應用個經"
-      ],
-      "stale": false
-    },
-    {
-      "id": "97690d538d73714e4a3d",
-      "title": "Making inferences: What do participants take away from being in linguistics experiments?",
-      "date": "2026-11-27",
-      "dateLabel": "出版日期",
-      "url": "https://doi.org/10.1017/s0097850726000202",
-      "type": "期刊紀錄",
-      "authors": [
-        "Charlotte Vaughn",
-        "Abby Walker"
-      ],
-      "sourceName": "Language",
-      "sourceKeys": [
-        "0097-8507"
-      ],
-      "topics": [
-        "語言學"
-      ]
-    },
-    {
-      "id": "00df800bc2ec365b54cf",
-      "title": "An emergent noun–verb distinction in Zinacantec Family Sign Language",
-      "date": "2026-11-27",
-      "dateLabel": "出版日期",
-      "url": "https://doi.org/10.1017/s0022226726101509",
-      "type": "期刊紀錄",
-      "authors": [
-        "Austin German",
-        "Diane Brentari"
-      ],
-      "sourceName": "Journal of Linguistics",
-      "sourceKeys": [
-        "0022-2267"
-      ],
-      "topics": [
-        "語言學"
-      ]
-    },
-    {
-      "id": "550836698bbf8ee39191",
-      "title": "LIN volume 62 issue 4 Cover and Front matter",
-      "date": "2026-11-26",
-      "dateLabel": "出版日期",
-      "url": "https://doi.org/10.1017/s0022226725100911",
-      "type": "期刊紀錄",
-      "authors": [],
-      "sourceName": "Journal of Linguistics",
-      "sourceKeys": [
-        "0022-2267"
-      ],
-      "topics": [
-        "語言學"
-      ]
-    },
-    {
-      "id": "9f871570202fe94d4d10",
-      "title": "LIN volume 62 issue 4 Cover and Back matter",
-      "date": "2026-11-26",
-      "dateLabel": "出版日期",
-      "url": "https://doi.org/10.1017/s0022226725100923",
-      "type": "期刊紀錄",
-      "authors": [],
-      "sourceName": "Journal of Linguistics",
-      "sourceKeys": [
-        "0022-2267"
-      ],
-      "topics": [
-        "語言學"
-      ]
-    },
-    {
-      "id": "e2105b22543233975e8f",
-      "title": "Who did what to whom? Marking event participants in Lengua de Señas Nicaragüense (LSN)",
-      "date": "2026-11-24",
-      "dateLabel": "出版日期",
-      "url": "https://doi.org/10.1017/s0097850726000196",
-      "type": "期刊紀錄",
-      "authors": [
-        "Annemarie Kocab",
-        "Jesse Snedeker"
-      ],
-      "sourceName": "Language",
-      "sourceKeys": [
-        "0097-8507"
-      ],
-      "topics": [
-        "語言學"
-      ]
     }
   ],
   "sources": [
@@ -3662,24 +3678,20 @@
       "source": "台大經濟系",
       "url": "https://econ.ntu.edu.tw/",
       "group": "events",
-      "examined": 0,
-      "matches": 0,
-      "issues": [
-        "ValueError"
-      ],
-      "status": "error"
+      "examined": 670,
+      "matches": 6,
+      "issues": [],
+      "status": "ok"
     },
     {
       "sourceKey": "ntu-creta",
       "source": "台大 CRETA",
       "url": "https://www.creta.org.tw/",
       "group": "events",
-      "examined": 0,
+      "examined": 25,
       "matches": 0,
-      "issues": [
-        "ValueError"
-      ],
-      "status": "error"
+      "issues": [],
+      "status": "ok"
     },
     {
       "sourceKey": "ntu-gil",
@@ -3696,7 +3708,7 @@
       "source": "中研院經濟所",
       "url": "https://www.econ.sinica.edu.tw/pages/29",
       "group": "events",
-      "examined": 12,
+      "examined": 17,
       "matches": 0,
       "issues": [],
       "status": "ok"
@@ -3748,7 +3760,7 @@
       "source": "RePEc NEP · Game Theory",
       "url": "https://nep.repec.org/nep-gth",
       "group": "papers",
-      "examined": 19,
+      "examined": 20,
       "matches": 14,
       "issues": [],
       "status": "ok"
@@ -3798,10 +3810,12 @@
       "source": "Journal of Linguistics",
       "url": "https://www.cambridge.org/core/journals/journal-of-linguistics",
       "group": "papers",
-      "examined": 11,
-      "matches": 11,
-      "issues": [],
-      "status": "ok"
+      "examined": 0,
+      "matches": 0,
+      "issues": [
+        "TimeoutError"
+      ],
+      "status": "error"
     },
     {
       "sourceKey": "0097-8507",
@@ -3832,6 +3846,6 @@
     "應用個經",
     "語言學"
   ],
-  "last_scan_attempt": "2026-12-23T16:53:58.414843Z",
-  "run_id": "51386911159"
+  "last_scan_attempt": "2026-12-24T06:30:04.454677Z",
+  "run_id": "51526674866"
 }
