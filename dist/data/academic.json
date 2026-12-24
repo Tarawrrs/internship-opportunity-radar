@@ -1,54 +1,20 @@
 {
   "events": [
     {
-      "id": "5209d7861f8b73900415",
-      "title": "Why savings nudges in the U.S. fade: Opt-outs, catch-up, and leakage",
-      "date": "2026-12-24",
-      "time": "13:30",
-      "endTime": "15:00",
-      "venue": "社科302",
-      "speaker": "全/David Laibson (Harvard University)",
+      "id": "bfbf068d9a74401303b8",
+      "title": "Applied Economics Workshop -Econometrics, Labor Economics Keynote: “The Incredible Shrinking Instruments: Using Empirical Bayes to Increase Efficiency in IV Designs with Many Instruments”",
+      "date": "2027-01-05",
+      "time": "08:30",
+      "endTime": "10:30",
+      "venue": "線上｜活動公告",
+      "speaker": "All/ Brigham Frandsen (Brigham Young University)",
       "url": "https://econ.ntu.edu.tw/archives/18955",
       "type": "演講／研討會",
       "institution": "台大",
       "sourceKey": "ntu-econ-seminars",
       "sourceName": "台大經濟系",
       "topics": [
-        "其他學術活動"
-      ]
-    },
-    {
-      "id": "d9752e282ca6649a2a64",
-      "title": "Identification and Estimation of Team Production Functions from Rotation Designs",
-      "date": "2026-12-24",
-      "time": "15:15",
-      "endTime": "16:15",
-      "venue": "Room 515-G",
-      "speaker": "Young Ahn",
-      "url": "https://econ.ntu.edu.tw/archives/18955",
-      "type": "演講／研討會",
-      "institution": "台大",
-      "sourceKey": "ntu-econ-seminars",
-      "sourceName": "台大經濟系",
-      "topics": [
-        "其他學術活動"
-      ]
-    },
-    {
-      "id": "da5e318260084e12eaba",
-      "title": "The Reach of One Rule: Coarse Targeting in Social Networks",
-      "date": "2026-12-24",
-      "time": "15:30",
-      "endTime": "17:00",
-      "venue": "社科607",
-      "speaker": "個/Wei Li (University of British Columbia)",
-      "url": "https://econ.ntu.edu.tw/archives/18955",
-      "type": "演講／研討會",
-      "institution": "台大",
-      "sourceKey": "ntu-econ-seminars",
-      "sourceName": "台大經濟系",
-      "topics": [
-        "其他學術活動"
+        "應用個經"
       ]
     },
     {
@@ -75,7 +41,7 @@
       "time": "09:00",
       "endTime": "10:30",
       "venue": "HKBU\nMacro",
-      "speaker": "Prof. Yang LU (Hong Kong University of Science and Technology)",
+      "speaker": "Joint/ Prof. Yang LU (Hong Kong University of Science and Technology)",
       "url": "https://econ.ntu.edu.tw/archives/18955",
       "type": "演講／研討會",
       "institution": "台大",
@@ -2599,8 +2565,7 @@
       ],
       "topics": [
         "語言學"
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "19720a8bf7998e3e9831",
@@ -2706,8 +2671,7 @@
       ],
       "topics": [
         "語言學"
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "540877f820d13224d8d6",
@@ -2766,8 +2730,7 @@
       "topics": [
         "數理經濟",
         "個體經濟"
-      ],
-      "stale": false
+      ]
     },
     {
       "id": "ca11700c4507809e69ee",
@@ -2789,7 +2752,8 @@
       "topics": [
         "數理經濟",
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "1d7631354319e37884f4",
@@ -3256,8 +3220,7 @@
       ],
       "topics": [
         "語言學"
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "1d222bd32872bdf1e35a",
@@ -3678,8 +3641,8 @@
       "source": "台大經濟系",
       "url": "https://econ.ntu.edu.tw/",
       "group": "events",
-      "examined": 670,
-      "matches": 6,
+      "examined": 668,
+      "matches": 4,
       "issues": [],
       "status": "ok"
     },
@@ -3810,12 +3773,10 @@
       "source": "Journal of Linguistics",
       "url": "https://www.cambridge.org/core/journals/journal-of-linguistics",
       "group": "papers",
-      "examined": 0,
-      "matches": 0,
-      "issues": [
-        "TimeoutError"
-      ],
-      "status": "error"
+      "examined": 10,
+      "matches": 10,
+      "issues": [],
+      "status": "ok"
     },
     {
       "sourceKey": "0097-8507",
@@ -3846,6 +3807,6 @@
     "應用個經",
     "語言學"
   ],
-  "last_scan_attempt": "2026-12-24T06:30:04.454677Z",
-  "run_id": "51526674866"
+  "last_scan_attempt": "2026-12-24T16:53:49.807368Z",
+  "run_id": "51628744169"
 }
