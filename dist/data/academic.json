@@ -2636,6 +2636,27 @@
       ]
     },
     {
+      "id": "5e055263ed578a70eda3",
+      "title": "To bubble or not to bubble: Asset price dynamics and optimality in OLG economies",
+      "date": "2026-12-01",
+      "dateLabel": "出版月份",
+      "url": "https://doi.org/10.1016/j.jmateco.2026.103347",
+      "type": "期刊紀錄",
+      "authors": [
+        "Stefano Bosi",
+        "Cuong Le Van",
+        "Ngoc-Sang Pham"
+      ],
+      "sourceName": "Journal of Mathematical Economics",
+      "sourceKeys": [
+        "0304-4068"
+      ],
+      "topics": [
+        "數理經濟",
+        "個體經濟"
+      ]
+    },
+    {
       "id": "68e1b009f2a18200f96d",
       "title": "The trade-off between minimal instability and larger improvements over deferred acceptance",
       "date": "2026-12-01",
@@ -2730,7 +2751,8 @@
       "topics": [
         "數理經濟",
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "ca11700c4507809e69ee",
@@ -2765,6 +2787,25 @@
       "authors": [
         "Christian W. Bach",
         "Andrés Perea"
+      ],
+      "sourceName": "Journal of Mathematical Economics",
+      "sourceKeys": [
+        "0304-4068"
+      ],
+      "topics": [
+        "數理經濟",
+        "個體經濟"
+      ]
+    },
+    {
+      "id": "a96ae433e83058aa0648",
+      "title": "Debt rollover and term structure in an overlapping generations economy",
+      "date": "2026-12-01",
+      "dateLabel": "出版月份",
+      "url": "https://doi.org/10.1016/j.jmateco.2026.103344",
+      "type": "期刊紀錄",
+      "authors": [
+        "Keiichi Morimoto"
       ],
       "sourceName": "Journal of Mathematical Economics",
       "sourceKeys": [
@@ -2913,7 +2954,8 @@
       "topics": [
         "數理經濟",
         "個體經濟"
-      ]
+      ],
+      "stale": false
     },
     {
       "id": "70aaa4372ed3a314c4c1",
@@ -3587,52 +3629,6 @@
         "賽局理論"
       ],
       "stale": false
-    },
-    {
-      "id": "f393267ddb3d8ef37319",
-      "title": "Beliefs About Breastfeeding: Informing (Future) Mothers",
-      "date": "2026-11-30",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:iza:izadps:dp19064",
-      "type": "工作論文",
-      "authors": [
-        "Pavan, Ronni",
-        "Romiti, Agnese",
-        "Shi, Zhan"
-      ],
-      "sourceName": "RePEc NEP · Experimental Economics",
-      "sourceKeys": [
-        "nep-exp"
-      ],
-      "topics": [
-        "實驗／行為經濟",
-        "應用個經"
-      ],
-      "stale": false
-    },
-    {
-      "id": "3c6249ac22a60a6d0440",
-      "title": "Behavioral Interventions to Improve Work Search Among UI Claimants",
-      "date": "2026-11-30",
-      "dateLabel": "選刊日期",
-      "url": "https://econpapers.repec.org/RePEc:mpr:mprres:cf1c7ce0b0db419097f213404f17a98e",
-      "type": "工作論文",
-      "authors": [
-        "Samia Amin",
-        "Greg Chojnacki",
-        "Jonah Deutsch",
-        "Ariella Spitzer",
-        "Erin Welch",
-        "Amy Johnson"
-      ],
-      "sourceName": "RePEc NEP · Experimental Economics",
-      "sourceKeys": [
-        "nep-exp"
-      ],
-      "topics": [
-        "實驗／行為經濟"
-      ],
-      "stale": false
     }
   ],
   "sources": [
@@ -3807,6 +3803,6 @@
     "應用個經",
     "語言學"
   ],
-  "last_scan_attempt": "2026-12-24T16:53:49.807368Z",
-  "run_id": "51628744169"
+  "last_scan_attempt": "2026-12-25T06:36:42.425004Z",
+  "run_id": "51740464271"
 }
