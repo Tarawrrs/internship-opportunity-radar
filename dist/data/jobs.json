@@ -39,7 +39,7 @@
     "timing": "公告截止：2026-12-31。如提前額滿，以原公告為準。",
     "eligibility": "全職職缺，需核對到職日、學位要求與能否配合目前課業。",
     "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "checkedManually": false,
     "postedAt": "2026-11-13",
     "sourceUpdatedAt": null,
@@ -48,7 +48,7 @@
     "verificationStatus": "confirmed",
     "verificationNote": "",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-25",
+    "lastSeen": "2026-12-26",
     "status": "active"
   },
   {
@@ -88,7 +88,7 @@
     "timing": "本輪仍列於招募清單，來源未提供明確截止日。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "checkedManually": false,
     "postedAt": "2026-12-01",
     "sourceUpdatedAt": null,
@@ -97,7 +97,7 @@
     "verificationStatus": "confirmed",
     "verificationNote": "",
     "firstSeen": "2026-12-05",
-    "lastSeen": "2026-12-25",
+    "lastSeen": "2026-12-26",
     "status": "active"
   },
   {
@@ -139,7 +139,7 @@
     "timing": "公告截止：2027-02-28。如提前額滿，以原公告為準。",
     "eligibility": "全職職缺，需核對到職日、學位要求與能否配合目前課業。",
     "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "checkedManually": false,
     "postedAt": "2026-12-09",
     "sourceUpdatedAt": null,
@@ -148,7 +148,7 @@
     "verificationStatus": "confirmed",
     "verificationNote": "",
     "firstSeen": "2026-12-09",
-    "lastSeen": "2026-12-25",
+    "lastSeen": "2026-12-26",
     "status": "active"
   },
   {
@@ -190,7 +190,7 @@
     "timing": "公告截止：2027-01-31。如提前額滿，以原公告為準。",
     "eligibility": "全職職缺，需核對到職日、學位要求與能否配合目前課業。",
     "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "checkedManually": false,
     "postedAt": "2026-12-08",
     "sourceUpdatedAt": null,
@@ -199,7 +199,7 @@
     "verificationStatus": "confirmed",
     "verificationNote": "",
     "firstSeen": "2026-12-08",
-    "lastSeen": "2026-12-25",
+    "lastSeen": "2026-12-26",
     "status": "active"
   },
   {
@@ -238,7 +238,7 @@
     "timing": "公告截止：2027-05-31。如提前額滿，以原公告為準。",
     "eligibility": "兼任為大學生以上。具程式或機器學習相關背景，投遞時註明兼任與可到職日。",
     "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "checkedManually": false,
     "postedAt": "2026-07-14",
     "sourceUpdatedAt": null,
@@ -247,7 +247,7 @@
     "verificationStatus": "confirmed",
     "verificationNote": "",
     "firstSeen": "2026-12-05",
-    "lastSeen": "2026-12-25",
+    "lastSeen": "2026-12-26",
     "status": "active"
   },
   {
@@ -287,7 +287,7 @@
     "timing": "本輪仍列於招募清單，來源未提供明確截止日。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "checkedManually": false,
     "postedAt": "2022-08-26",
     "sourceUpdatedAt": "2026-09-16",
@@ -296,7 +296,56 @@
     "verificationStatus": "confirmed",
     "verificationNote": "",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-25",
+    "lastSeen": "2026-12-26",
+    "status": "active"
+  },
+  {
+    "id": "workday-dbs-WD89299",
+    "sourceKey": "workday:dbs",
+    "sourceName": "星展銀行",
+    "source": "https://dbs.wd3.myworkdayjobs.com/DBS_Careers/job/Taipei/DBS-Taiwan-Tech-Semester-Internship--_WD89299-1",
+    "title": "DBS Taiwan Tech Semester Internship 星展科技人才實習計畫-學期實習",
+    "company": "星展銀行",
+    "location": "Taipei",
+    "locationPolicy": "taipei-taiwan-remote-v1",
+    "locationDisposition": "eligible",
+    "locationKey": "taipei",
+    "locationReason": "招募地點明列台北；實體或混合辦公皆納入",
+    "locationEvidence": [
+      "招募地點：Taipei"
+    ],
+    "rawLocation": "Taipei",
+    "workplaceType": "",
+    "jobType": "實習",
+    "track": "finance",
+    "winterStatus": "other",
+    "winterYear": 2027,
+    "period": "2027/2/22(一)~2027/6/18(五)",
+    "note": "",
+    "applicationUrl": "",
+    "startup": false,
+    "flexibleWork": false,
+    "score": 76,
+    "priority": "值得看看",
+    "priorityType": "watch",
+    "fit": "實習 · 資料分析、Python",
+    "skills": [
+      "資料分析",
+      "Python"
+    ],
+    "timing": "本輪仍列於招募清單，來源未提供明確截止日。",
+    "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
+    "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
+    "checked": "2026-12-26",
+    "checkedManually": false,
+    "postedAt": "2026-11-20",
+    "sourceUpdatedAt": null,
+    "deadline": null,
+    "deadlineTime": "",
+    "verificationStatus": "confirmed",
+    "verificationNote": "",
+    "firstSeen": "2026-12-17",
+    "lastSeen": "2026-12-26",
     "status": "active"
   },
   {
@@ -336,7 +385,7 @@
     "timing": "本輪仍列於招募清單，來源未提供明確截止日。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "checkedManually": false,
     "postedAt": "2026-05-20",
     "sourceUpdatedAt": "2026-11-26",
@@ -345,7 +394,7 @@
     "verificationStatus": "confirmed",
     "verificationNote": "",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-25",
+    "lastSeen": "2026-12-26",
     "status": "active"
   },
   {
@@ -385,7 +434,7 @@
     "timing": "公告截止：2026-12-31。如提前額滿，以原公告為準。",
     "eligibility": "全職職缺，需核對到職日、學位要求與能否配合目前課業。",
     "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "checkedManually": false,
     "postedAt": "2026-02-13",
     "sourceUpdatedAt": null,
@@ -394,7 +443,56 @@
     "verificationStatus": "confirmed",
     "verificationNote": "",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-25",
+    "lastSeen": "2026-12-26",
+    "status": "active"
+  },
+  {
+    "id": "sinica-11438",
+    "sourceKey": "sinica:research",
+    "sourceName": "中央研究院人才招募",
+    "source": "https://www.sinica.edu.tw/recruitment_content/53/11438",
+    "title": "專任研究助理（生態系統服務）",
+    "company": "中研院｜環境變遷研究中心",
+    "location": "台北｜中央研究院環境變遷研究中心",
+    "locationPolicy": "taipei-taiwan-remote-v1",
+    "locationDisposition": "eligible",
+    "locationKey": "taipei",
+    "locationReason": "招募地點明列台北；實體或混合辦公皆納入",
+    "locationEvidence": [
+      "招募地點：台北｜中央研究院環境變遷研究中心"
+    ],
+    "rawLocation": "台北｜中央研究院環境變遷研究中心",
+    "workplaceType": "",
+    "jobType": "全職研究助理",
+    "track": "research",
+    "winterStatus": "other",
+    "winterYear": 2027,
+    "period": "",
+    "note": "",
+    "applicationUrl": "",
+    "startup": false,
+    "flexibleWork": false,
+    "score": 68,
+    "priority": "備選",
+    "priorityType": "watch",
+    "fit": "全職研究助理 · 資料分析、GIS",
+    "skills": [
+      "資料分析",
+      "GIS"
+    ],
+    "timing": "公告截止：2027-01-31。如提前額滿，以原公告為準。",
+    "eligibility": "全職職缺，需核對到職日、學位要求與能否配合目前課業。",
+    "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
+    "checked": "2026-12-26",
+    "checkedManually": false,
+    "postedAt": "2026-11-13",
+    "sourceUpdatedAt": null,
+    "deadline": "2027-01-31",
+    "deadlineTime": "",
+    "verificationStatus": "confirmed",
+    "verificationNote": "",
+    "firstSeen": "2026-11-13",
+    "lastSeen": "2026-12-26",
     "status": "active"
   },
   {
@@ -431,7 +529,7 @@
     "timing": "本輪仍列於招募清單，來源未提供明確截止日。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "checkedManually": false,
     "postedAt": null,
     "sourceUpdatedAt": null,
@@ -440,7 +538,7 @@
     "verificationStatus": "confirmed",
     "verificationNote": "",
     "firstSeen": "2026-12-05",
-    "lastSeen": "2026-12-25",
+    "lastSeen": "2026-12-26",
     "status": "active"
   },
   {
@@ -479,7 +577,7 @@
     "timing": "公告截止：2027-03-31。如提前額滿，以原公告為準。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "checkedManually": false,
     "postedAt": "2026-11-24",
     "sourceUpdatedAt": null,
@@ -488,7 +586,7 @@
     "verificationStatus": "confirmed",
     "verificationNote": "",
     "firstSeen": "2026-11-24",
-    "lastSeen": "2026-12-25",
+    "lastSeen": "2026-12-26",
     "status": "active"
   },
   {
@@ -527,7 +625,7 @@
     "timing": "公告截止：2027-03-31。如提前額滿，以原公告為準。",
     "eligibility": "全職職缺，需核對到職日、學位要求與能否配合目前課業。",
     "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "checkedManually": false,
     "postedAt": "2026-06-16",
     "sourceUpdatedAt": null,
@@ -536,7 +634,7 @@
     "verificationStatus": "confirmed",
     "verificationNote": "",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-25",
+    "lastSeen": "2026-12-26",
     "status": "active"
   },
   {
@@ -575,7 +673,7 @@
     "timing": "本輪仍列於招募清單，來源未提供明確截止日。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "checkedManually": false,
     "postedAt": "2019-02-19",
     "sourceUpdatedAt": "2026-09-03",
@@ -584,7 +682,7 @@
     "verificationStatus": "confirmed",
     "verificationNote": "",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-25",
+    "lastSeen": "2026-12-26",
     "status": "active"
   },
   {
@@ -623,7 +721,7 @@
     "timing": "公告截止：2026-12-31。如提前額滿，以原公告為準。",
     "eligibility": "全職職缺，需核對到職日、學位要求與能否配合目前課業。",
     "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "checkedManually": false,
     "postedAt": "2026-11-13",
     "sourceUpdatedAt": null,
@@ -632,7 +730,7 @@
     "verificationStatus": "confirmed",
     "verificationNote": "",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-25",
+    "lastSeen": "2026-12-26",
     "status": "active"
   },
   {
@@ -669,7 +767,7 @@
     "timing": "本輪仍列於招募清單，來源未提供明確截止日。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "checkedManually": false,
     "postedAt": "2026-12-15",
     "sourceUpdatedAt": "2026-12-15",
@@ -678,7 +776,7 @@
     "verificationStatus": "confirmed",
     "verificationNote": "",
     "firstSeen": "2026-12-16",
-    "lastSeen": "2026-12-25",
+    "lastSeen": "2026-12-26",
     "status": "active"
   },
   {
@@ -715,7 +813,7 @@
     "timing": "本輪仍列於招募清單，來源未提供明確截止日。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "checkedManually": false,
     "postedAt": "2025-02-06",
     "sourceUpdatedAt": "2026-12-15",
@@ -724,7 +822,7 @@
     "verificationStatus": "confirmed",
     "verificationNote": "",
     "firstSeen": "2026-12-16",
-    "lastSeen": "2026-12-25",
+    "lastSeen": "2026-12-26",
     "status": "active"
   },
   {
@@ -761,7 +859,7 @@
     "timing": "本輪仍列於招募清單，來源未提供明確截止日。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "checkedManually": false,
     "postedAt": "2026-11-12",
     "sourceUpdatedAt": "2026-11-12",
@@ -770,7 +868,7 @@
     "verificationStatus": "confirmed",
     "verificationNote": "",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-25",
+    "lastSeen": "2026-12-26",
     "status": "active"
   },
   {
@@ -807,7 +905,7 @@
     "timing": "公告採隨到隨審或額滿為止，投遞前確認尚有名額。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "checkedManually": false,
     "postedAt": "2026-11-23",
     "sourceUpdatedAt": null,
@@ -816,7 +914,7 @@
     "verificationStatus": "confirmed",
     "verificationNote": "",
     "firstSeen": "2026-11-24",
-    "lastSeen": "2026-12-25",
+    "lastSeen": "2026-12-26",
     "status": "active"
   },
   {
@@ -853,7 +951,7 @@
     "timing": "公告採隨到隨審或額滿為止，投遞前確認尚有名額。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "checkedManually": false,
     "postedAt": "2026-11-23",
     "sourceUpdatedAt": null,
@@ -862,7 +960,7 @@
     "verificationStatus": "confirmed",
     "verificationNote": "",
     "firstSeen": "2026-11-24",
-    "lastSeen": "2026-12-25",
+    "lastSeen": "2026-12-26",
     "status": "active"
   },
   {
@@ -899,7 +997,7 @@
     "timing": "本輪仍列於招募清單，來源未提供明確截止日。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "checkedManually": false,
     "postedAt": "2026-11-11",
     "sourceUpdatedAt": null,
@@ -908,7 +1006,7 @@
     "verificationStatus": "confirmed",
     "verificationNote": "",
     "firstSeen": "2026-12-05",
-    "lastSeen": "2026-12-25",
+    "lastSeen": "2026-12-26",
     "status": "active"
   },
   {
@@ -945,7 +1043,7 @@
     "timing": "公告採隨到隨審或額滿為止，投遞前確認尚有名額。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "checkedManually": false,
     "postedAt": null,
     "sourceUpdatedAt": null,
@@ -954,7 +1052,7 @@
     "verificationStatus": "confirmed",
     "verificationNote": "",
     "firstSeen": "2026-12-05",
-    "lastSeen": "2026-12-25",
+    "lastSeen": "2026-12-26",
     "status": "active"
   },
   {
@@ -991,7 +1089,7 @@
     "timing": "公告截止：2027-01-31。如提前額滿，以原公告為準。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "checkedManually": false,
     "postedAt": null,
     "sourceUpdatedAt": "2026-12-24",
@@ -1000,7 +1098,7 @@
     "verificationStatus": "confirmed",
     "verificationNote": "",
     "firstSeen": "2026-12-24",
-    "lastSeen": "2026-12-25",
+    "lastSeen": "2026-12-26",
     "status": "active"
   },
   {
@@ -1037,7 +1135,7 @@
     "timing": "公告截止：2027-03-31。如提前額滿，以原公告為準。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "checkedManually": false,
     "postedAt": "2026-12-21",
     "sourceUpdatedAt": null,
@@ -1046,7 +1144,7 @@
     "verificationStatus": "confirmed",
     "verificationNote": "",
     "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-25",
+    "lastSeen": "2026-12-26",
     "status": "active"
   },
   {
@@ -1084,7 +1182,7 @@
     "timing": "本輪仍列於招募清單，來源未提供明確截止日。",
     "eligibility": "須居住在台灣並符合工作資格。申請需有至少六個月台灣 Google Maps 使用紀錄的常用 Gmail。",
     "risk": "從台灣全程線上仍須符合雇主的聘僱、工時與時區要求。",
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "checkedManually": false,
     "postedAt": null,
     "sourceUpdatedAt": null,
@@ -1093,7 +1191,7 @@
     "verificationStatus": "confirmed",
     "verificationNote": "",
     "firstSeen": "2026-12-05",
-    "lastSeen": "2026-12-25",
+    "lastSeen": "2026-12-26",
     "status": "active"
   },
   {
@@ -1130,7 +1228,7 @@
     "timing": "公告截止：2027-06-20。如提前額滿，以原公告為準。",
     "eligibility": "請在原公告核對學籍、所需技能與每週工時。",
     "risk": "請核對每週工時、到班要求和實際分析／研究工作比重。",
-    "checked": "2026-12-25",
+    "checked": "2026-12-26",
     "checkedManually": false,
     "postedAt": "2026-12-21",
     "sourceUpdatedAt": null,
@@ -1139,7 +1237,7 @@
     "verificationStatus": "confirmed",
     "verificationNote": "",
     "firstSeen": "2026-11-13",
-    "lastSeen": "2026-12-25",
+    "lastSeen": "2026-12-26",
     "status": "active"
   }
 ]
