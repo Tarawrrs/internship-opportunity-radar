@@ -1,12 +1,12 @@
 {
-  "last_scan_attempt": "2026-12-25T16:53:52.038868Z",
-  "last_successful_scan": "2026-12-25T16:53:52.038868Z",
+  "last_scan_attempt": "2026-12-26T06:20:05.813865Z",
+  "last_successful_scan": "2026-12-26T06:20:05.813865Z",
   "interval_days": 1,
   "scan_status": "partial",
-  "job_count": 26,
-  "review_count": 62,
+  "job_count": 25,
+  "review_count": 63,
   "archive_count": 93,
-  "records_examined": 4063,
+  "records_examined": 4029,
   "new_count": 0,
   "new_ids": [],
   "recent_ids": [
@@ -141,12 +141,14 @@
       "source": "星展銀行",
       "sourceKey": "workday:dbs",
       "url": "https://dbs.wd3.myworkdayjobs.com/DBS_Careers",
-      "status": "ok",
-      "examined": 40,
-      "matches": 1,
-      "issues": [],
-      "active": 1,
-      "review": 0
+      "status": "error",
+      "examined": 0,
+      "matches": 0,
+      "issues": [
+        "HTTPError"
+      ],
+      "active": 0,
+      "review": 1
     },
     {
       "source": "資誠 PwC",
@@ -165,12 +167,10 @@
       "source": "Mastercard",
       "sourceKey": "workday:mastercard",
       "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers",
-      "status": "error",
-      "examined": 0,
+      "status": "ok",
+      "examined": 6,
       "matches": 0,
-      "issues": [
-        "HTTPError"
-      ],
+      "issues": [],
       "active": 0,
       "review": 0
     },
@@ -470,6 +470,17 @@
   "winter_year": 2027,
   "history": [
     {
+      "id": "51908268603",
+      "event": "schedule",
+      "finished": "2026-12-26T06:20:05.813865Z",
+      "scan_date": "2026-12-26",
+      "examined": 4029,
+      "new": 0,
+      "status": "partial",
+      "academic_status": "partial",
+      "academic_examined": 950
+    },
+    {
       "id": "51817555252",
       "event": "repository_dispatch",
       "finished": "2026-12-25T16:53:52.038868Z",
@@ -595,40 +606,27 @@
       "timer_run_id": "50513458240",
       "academic_status": "ok",
       "academic_examined": 937
-    },
-    {
-      "id": "50585613473",
-      "event": "schedule",
-      "finished": "2026-12-20T05:24:03.106462Z",
-      "scan_date": "2026-12-20",
-      "examined": 4169,
-      "new": 0,
-      "status": "partial",
-      "academic_status": "partial",
-      "academic_examined": 243
     }
   ],
   "run": {
-    "id": "51817555252",
-    "event": "repository_dispatch",
-    "finished": "2026-12-25T16:53:52.038868Z",
+    "id": "51908268603",
+    "event": "schedule",
+    "finished": "2026-12-26T06:20:05.813865Z",
     "scan_date": "2026-12-26",
-    "examined": 4063,
+    "examined": 4029,
     "new": 0,
     "status": "partial",
-    "timer_run_id": "51628744143",
     "academic_status": "partial",
     "academic_examined": 950
   },
   "last_schedule": {
-    "id": "51817555252",
-    "event": "repository_dispatch",
-    "finished": "2026-12-25T16:53:52.038868Z",
+    "id": "51908268603",
+    "event": "schedule",
+    "finished": "2026-12-26T06:20:05.813865Z",
     "scan_date": "2026-12-26",
-    "examined": 4063,
+    "examined": 4029,
     "new": 0,
     "status": "partial",
-    "timer_run_id": "51628744143",
     "academic_status": "partial",
     "academic_examined": 950
   }
